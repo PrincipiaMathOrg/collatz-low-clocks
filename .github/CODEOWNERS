@@ -1,0 +1,9 @@
+# Changes to the statement, the main theorem, the build and CI need a maintainer.
+/Challenge.lean          @antoshashakov
+/Collatz/LowClocks.lean  @antoshashakov
+/Axioms.lean             @antoshashakov
+/lakefile.toml           @antoshashakov
+/lake-manifest.json      @antoshashakov
+/lean-toolchain          @antoshashakov
+/.github/                @antoshashakov
+/scripts/                @antoshashakov

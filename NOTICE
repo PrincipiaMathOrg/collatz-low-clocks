@@ -1,0 +1,11 @@
+Collatz from the low clocks
+
+Challenge.lean is adapted from FormalConjectures/Wikipedia/CollatzConjecture.lean in google-deepmind/formal-conjectures
+(https://github.com/google-deepmind/formal-conjectures), licensed under the Apache License 2.0; its header lists the two
+edits (imports and metadata), which do not change the statement. Copyright 2025 The Formal Conjectures Authors.
+
+The files under Erdos1135/ and FormalConjectures/ are ports of upstream Lean sources for Lean 4.36.0. Their upstream
+license notices, the list of ported files and the source archive digests are in mazur-upstream-notices/.
+
+All other files are the work of the authors listed in AUTHORS.md, contributed through Principia
+(https://principia-math.com).

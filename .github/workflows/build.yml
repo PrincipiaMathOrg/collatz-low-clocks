@@ -1,0 +1,65 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Official statement unchanged
+        run: echo "3f95de509caf1979ee02639c15c6eb28db2ba72050067cbecbf73202e195f463  Challenge.lean" | sha256sum -c -
+
+      - name: Prefilter the Lean files this change adds or edits
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="${{ github.event.pull_request.base.sha }}"
+          else
+            base="$(git rev-parse HEAD~1 2>/dev/null || git hash-object -t tree /dev/null)"
+          fi
+          files=$(git diff --name-only --diff-filter=AM "$base" HEAD -- '*.lean' || true)
+          python3 scripts/prefilter.py $files
+
+      - name: Swap space (several modules need 8 to 18 GB each)
+        run: |
+          sudo fallocate -l 40G /mnt/swapfile2 && sudo chmod 600 /mnt/swapfile2 && sudo mkswap /mnt/swapfile2 && sudo swapon /mnt/swapfile2
+          free -g
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Restore the build of main
+        uses: actions/cache/restore@v4
+        with:
+          path: .lake/build
+          key: build-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}
+          restore-keys: build-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+
+      - name: Mathlib cache
+        run: lake exe cache get
+
+      - name: Build
+        run: lake build
+
+      - name: Axioms of the main theorems
+        run: bash scripts/check_axioms.sh
+
+      - name: Save the build of main
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/cache/save@v4
+        with:
+          path: .lake/build
+          key: build-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}

@@ -1,0 +1,24 @@
+name = "collatz"
+defaultTargets = ["Challenge", "Collatz"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+# The official statement (DeepMind formal-conjectures). Never edited.
+[[lean_lib]]
+name = "Challenge"
+
+# The reduction: root module Collatz.lean imports Collatz.LowClocks, the main theorem.
+[[lean_lib]]
+name = "Collatz"
+
+# Source dependencies of Mazur's predecessor-density theorem (see mazur-upstream-notices/).
+[[lean_lib]]
+name = "FormalConjectures"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Erdos1135"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }

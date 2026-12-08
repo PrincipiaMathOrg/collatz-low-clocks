@@ -1,0 +1,145 @@
+import Collatz.Community.Ledger.TriplingClockTenHalfParent
+
+namespace CollatzConjecture.TriplingClockTenScopedHalfParent
+open TriplingAffineRoute
+open private avoid from Collatz.Community.Ledger.TriplingClockTenEvenProfiles
+open private link from Collatz.Community.Ledger.TriplingLowerFirstShortCofactor
+open private coordinate paid_v from Collatz.Community.Ledger.TriplingClockTenZeroRawReturn
+private abbrev rank := TriplingClockElevenPriceBank.rank
+set_option maxHeartbeats 2500000
+set_option maxRecDepth 12000
+open private even_price from Collatz.Community.Ledger.TriplingClockTenHalfParent
+
+theorem nine_with_local_prices {P : ℕ → Prop} {base V : ℕ → ℕ}
+    (hp : ∀ n, P n ↔ P (shortcutStep n)) (hb : TriplingRaisedWeightCompatible base)
+    {B v q : ℕ} (odd : Odd v) (adm : B%9=1) (shape : 27*B=1+1024*v)
+    (qv : 3*q=v+1) (low : q%32≠0) (bin : (2*q)%1099511627776≠1099511627768)
+    (pole : (B+35)%4782969≠0)
+    (floor : extendedTriplingWeight B ≤ V B)
+    (evenPrice : ∀ n, n%2=0 → rank base n ≤ n → n%9216≠550 → V n ≤ 2*n ∧ (n%8≠4 → V n ≤ n))
+    (interval : ∀ n : ℕ, 0<n → 38*n<V B → (P n ↔ P 1))
+    (rawReturn : ∀ c : ℕ, 3*c=4*v+1 → c%177147=1 → (P B ↔ P (9*B-1)))
+    (below : TriplingAgreementBelowWith V P B) :
+    (P (9*v) ↔ P 1) ∨ (P B ↔ P (9*B-1)) := by
+  obtain ⟨k,vk,bk⟩ := coordinate odd adm shape
+  let m:=6922+9216*k
+  let c:=487+648*k
+  have qk : q=122+162*k := by clear * -qv vk; omega
+  have ck : 3*c=4*v+1 := by dsimp [c];clear * -vk;omega
+  have mk : 2*m=B+1 := by dsimp [m];clear * -bk;omega
+  have cap := (extendedTriplingWeight_ge B).trans floor
+  by_cases rc : c%177147=1
+  · exact Or.inr (rawReturn c ck rc)
+  by_cases central : m%4782969=1
+  · have bc : B%4782969=1 := by clear * -central mk;omega
+    have raw : extendedTriplingWeight B=1048576*B := by simp [extendedTriplingWeight,bc]
+    have money : 1048576*B≤V B := raw ▸ floor
+    have spend (n : ℕ) (pos : 0<n) (lt : 38*n<1048576*B) :=
+      interval n pos (lt.trans_le money)
+    exact Or.inr ((spend B (by clear * -bk;omega) (by clear * -bk;omega)).trans
+      (spend (9*B-1) (by clear * -bk;omega) (by clear * -bk;omega)).symm)
+  left
+  have pr1 : rank base (2*q)≤2*q := by
+    apply even_price hb (by omega) (by clear * -low;omega) bin
+    · intro eq;apply rc;dsimp [c];clear * -eq qk;omega
+    · clear * -qk;omega
+  have pr2 : rank base m ≤ m := by
+    apply even_price hb (by dsimp [m];omega) (by dsimp [m];omega) (by dsimp [m];omega) central
+    clear * -mk pole;omega
+  have e1 := below (2*q) (by clear * -qk;omega) (by clear * -qk;omega)
+    (((evenPrice _ (by omega) pr1 (by clear * -qk;omega)).1).trans_lt ((show 2*(2*q)<B by clear * -qk bk;omega).trans_le cap))
+  have e2 := below m (by dsimp [m];omega) (by dsimp [m];omega)
+    (((evenPrice _ (by dsimp [m];omega) pr2 (by dsimp [m];omega)).2 (by dsimp [m];omega)).trans_lt ((show m<B by dsimp [m];clear * -bk;omega).trans_le cap))
+  have pv : P v ↔ P 1 := by
+    have source := link hp (243,324) (365,486) 1 0 (by decide) k
+    dsimp only [value] at source
+    rw [vk]
+    exact source.symm.trans (interval _ (by omega) ((show 38*(243+324*k)<B by clear * -bk;omega).trans_le cap))
+  have pq := interval q
+    (show 0<q by clear * -qk;omega) ((show 38*q<B by clear * -qk bk;omega).trans_le cap)
+  have i1 := link hp (2195,2916) (3293,4374) 1 0 (by decide) k
+  have i2 := link hp (487,648) (1097,1458) 2 0 (by decide) k
+  have i3 := link hp (6922,9216) (487,648) 7 0 (by decide) k
+  have i4 := link hp (62297,82944) (3285,4374) 10 1 (by decide) k
+  have hq := link hp (244,324) (122,162) 1 0 (by decide) k
+  dsimp only [value] at i1 i2 i3 i4 hq
+  rw [show 2*q=244+324*k by omega,show 9*(244+324*k)-1=2195+2916*k by omega] at e1
+  rw [qk] at pq
+  have p27 := (i1.symm.trans (e1.symm.trans hq)).trans pq
+  have p9 : P (1097+1458*k) ↔ P 1 := by
+    rcases TriplingLowerFirstHeightOneSandwich.neighbors hp (z:=3*q) (by omega) with h|h
+    · rw [show 3*q-1=v by omega,show 3*(3*q)-1=1097+1458*k by omega] at h
+      exact h.symm.trans pv
+    · rw [show 9*(3*q)-1=3293+4374*k by omega,show 3*(3*q)-1=1097+1458*k by omega] at h
+      exact h.symm.trans p27
+  change P (6922+9216*k) ↔ P (9*(6922+9216*k)-1) at e2
+  rw [show 9*(6922+9216*k)-1=62297+82944*k by omega] at e2
+  rw [show 9*v=3285+4374*k by omega]
+  exact i4.symm.trans (e2.symm.trans (i3.trans (i2.trans p9)))
+
+
+
+
+theorem high_with_local_prices {P : ℕ → Prop} {base V : ℕ → ℕ}
+    (hp : ∀ n, P n ↔ P (shortcutStep n)) (hb : TriplingRaisedWeightCompatible base)
+    {B v : ℕ} (odd : Odd v) (adm : B%9=1) (shape : 27*B=1+1024*v)
+    (high : 8∣v+1) (pole : (B+35)%4782969≠0)
+    (floor : extendedTriplingWeight B ≤ V B)
+    (evenPrice : ∀ n, n%2=0 → rank base n ≤ n → n%9216≠550 → V n ≤ 2*n ∧ (n%8≠4 → V n ≤ n))
+    (interval : ∀ n : ℕ, 0<n → 38*n<V B → (P n ↔ P 1))
+    (rawReturn : ∀ c : ℕ, 3*c=4*v+1 → c%177147=1 → (P B ↔ P (9*B-1)))
+    (edge32 : P (32*v+3) ↔ P (9*(32*v+3)-1))
+    (below : TriplingAgreementBelowWith V P B) : P B ↔ P (9*B-1) := by
+  obtain ⟨k,vk,bk⟩ := coordinate odd adm shape
+  have cap := (extendedTriplingWeight_ge B).trans floor
+  have v8 := Nat.mod_eq_zero_of_dvd high
+  let j:=v/24
+  have vj : v=23+24*j := by dsimp [j];clear * -v8 vk;omega
+  have p3 : P (3*v) ↔ P 1 := by
+    have l := link hp (69,72) (7,8) 3 3 (by decide) j
+    dsimp only [value] at l
+    rw [show 3*v=69+72*j by clear * -vj;omega]
+    exact l.trans (interval _ (by omega) ((show 38*(7+8*j)<B by clear * -vj shape;omega).trans_le cap))
+  have paid81 : P (81*v+8) ↔ P 1 := by
+    have hi := link hp (105146,139968) (29573,39366) 5 0 (by decide) k
+    have lo := link hp (11683,15552) (1095,1458) 6 1 (by decide) k
+    dsimp only [value] at hi lo
+    rw [show 32*v+3=11683+15552*k by omega,show 9*(11683+15552*k)-1=105146+139968*k by omega] at edge32
+    rw [show 3*v=1095+1458*k by omega] at p3
+    rw [show 81*v+8=29573+39366*k by omega]
+    exact hi.symm.trans (edge32.symm.trans (lo.trans p3))
+  have finish (p : P (27*v+2) ↔ P 1) : P B ↔ P (9*B-1) := by
+    have lo := link hp (13843,18432) (9857,13122) 10 0 (by decide) k
+    have up := link hp (124586,165888) (243,324) 10 1 (by decide) k
+    dsimp only [value] at lo up
+    rw [show 27*v+2=9857+13122*k by omega] at p
+    rw [bk,show 9*(13843+18432*k)-1=124586+165888*k by omega]
+    exact lo.trans (p.trans ((interval _ (by omega) ((show 38*(243+324*k)<B by clear * -bk;omega).trans_le cap)).symm.trans up.symm))
+  by_cases long : 32∣v+1
+  · let j' := v/96
+    have vc : v=95+96*j' := by dsimp [j'];have t:=Nat.mod_eq_zero_of_dvd long;clear * -t vk;omega
+    have merge := link hp (2567,2592) (7703,7776) 5 5 (by decide) j'
+    dsimp only [value] at merge
+    apply finish
+    rw [show 27*v+2=2567+2592*j' by rw [vc];omega]
+    rw [show 81*v+8=7703+7776*j' by rw [vc];omega] at paid81
+    exact merge.trans paid81
+  let q:=122+162*k
+  have qv : 3*q=v+1 := by dsimp [q];clear * -vk;omega
+  have short : (v+1)%32≠0 := fun h=>long (Nat.dvd_of_mod_eq_zero h)
+  rcases nine_with_local_prices hp hb odd adm shape qv (by clear * -short qv;omega)
+      (by clear * -v8 qv;omega) pole floor evenPrice interval rawReturn below with p9 | done
+  · apply finish
+    clear * -hp v p9 paid81
+    rcases TriplingLowerFirstHeightOneSandwich.neighbors hp (z:=9*v+1) (by omega) with h|h
+    · rw [show 9*v+1-1=9*v by omega,show 3*(9*v+1)-1=27*v+2 by omega] at h
+      exact h.symm.trans p9
+    · rw [show 9*(9*v+1)-1=81*v+8 by omega,show 3*(9*v+1)-1=27*v+2 by omega] at h
+      exact h.symm.trans paid81
+  · exact done
+
+
+
+#print axioms nine_with_local_prices
+#print axioms high_with_local_prices
+end CollatzConjecture.TriplingClockTenScopedHalfParent
