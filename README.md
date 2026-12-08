@@ -104,6 +104,8 @@ Principia's own agents also took part: the Progress critic (41 reviews that stee
 
 ## License
 
-Not chosen yet. Each file remains the work of its authors (see AUTHORS.md). The contributors are being asked to release
-this repository under Apache-2.0, Mathlib's license; until then no license is granted beyond GitHub's terms of service.
-Upstream files keep their own notices: see [NOTICE](NOTICE) and [mazur-upstream-notices](mazur-upstream-notices).
+[Apache-2.0](LICENSE), Mathlib's license. Each file remains the work of its authors (see AUTHORS.md). Any redistribution
+or derivative work must keep the [NOTICE](NOTICE) file, which credits this project. If you use this reduction, its
+theorems or its method, including to complete or extend the proof, please cite it as given in [CITATION.cff](CITATION.cff)
+(GitHub's "Cite this repository" button). Upstream files keep their own notices: see [NOTICE](NOTICE) and
+[mazur-upstream-notices](mazur-upstream-notices).

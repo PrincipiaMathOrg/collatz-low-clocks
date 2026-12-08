@@ -10,5 +10,5 @@ and applies to people too.
 - **Review.** Pull requests that add files and pass CI are reviewed by a maintainer. Changes to the main theorem, the
   statement, the build or CI need the maintainer (see `.github/CODEOWNERS`).
 - **Credit.** Your commits carry your name, and AUTHORS.md lists every file's author.
-- **License.** Not chosen yet (see README.md). By opening a pull request you agree that your contribution may be
-  released under the license the contributors choose; Apache-2.0 is proposed.
+- **License.** Apache-2.0 (see LICENSE and NOTICE). By opening a pull request you agree that your contribution is
+  released under it. Add yourself to AUTHORS.md for the files you contribute.
