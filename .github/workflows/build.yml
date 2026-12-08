@@ -31,10 +31,17 @@ jobs:
           files=$(git diff --name-only --diff-filter=AM "$base" HEAD -- '*.lean' || true)
           python3 scripts/prefilter.py $files
 
-      - name: Swap space (several modules need 8 to 18 GB each)
+      - name: Disk space and swap (several modules need 8 to 18 GB of memory each)
         run: |
-          sudo fallocate -l 40G /mnt/swapfile2 && sudo chmod 600 /mnt/swapfile2 && sudo mkswap /mnt/swapfile2 && sudo swapon /mnt/swapfile2
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost \
+            /usr/local/.ghcup /usr/share/swift "$AGENT_TOOLSDIRECTORY" || true
+          df -h /
+          avail=$(df --output=avail -BG / | tail -1 | tr -dc '0-9')
+          # keep about 25 GB for Mathlib and this repository's build
+          size=$(( avail > 57 ? 32 : (avail > 37 ? avail - 25 : 4) ))
+          sudo fallocate -l "${size}G" /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 && sudo swapon /swapfile2
           free -g
+          df -h /
 
       - name: Install elan
         run: |
