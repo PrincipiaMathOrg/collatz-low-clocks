@@ -31,10 +31,11 @@ Write a parent as `b = 2^d · u` with `u` odd and `3^D · u = 1 + 2^g · v` with
 |---|---|
 | clocks `g ≥ 8` | proved: every depth, both phases, every cofactor |
 | depths `d ≥ 7` | proved: every parent divisible by 128 |
-| clock 7, `d ≤ 6` | the families with `D = 3` and the family `(d, D) = (2, 4)` proved; the others open |
-| clocks 2 to 6, `d ≤ 6` | open |
+| clock 7, `d ≤ 6` | the families with `D = 3` and the family `(d, D) = (2, 4)` proved; 9 families open ([#1](../../issues/1)) |
+| clocks 2 to 6, `d ≤ 6` | 61 families open ([#2](../../issues/2)) |
 
-`RemainingLowClocks` is exactly the open part: for each remaining parent, `ReachesOne u ↔ ReachesOne v`, given the
+A family is a clock `g`, a depth `d` and a phase `D`, for every cofactor; 70 are open. Closing the nine at clock 7 would
+reduce the conjecture to clocks `g ≤ 6`. `RemainingLowClocks` is exactly the open part: for each remaining parent, `ReachesOne u ↔ ReachesOne v`, given the
 induction hypothesis at R6. The clock is the 2-adic valuation of `3^D · u − 1`, so each larger clock is about half as
 common as the one before. Most parents have a small clock, and the open part is most of the problem.
 
