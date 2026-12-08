@@ -78,7 +78,8 @@ jobs:
         run: bash scripts/check_axioms.sh
 
       - name: Save the build of main
-        if: always() && github.event_name != 'pull_request'
+        # only a finished build: a partial cache would stop the next run from seeding from the build server
+        if: success() && github.event_name != 'pull_request'
         uses: actions/cache/save@v4
         with:
           path: .lake/build
