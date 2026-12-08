@@ -59,17 +59,47 @@ that the statement is unchanged.
 
 ## Credits
 
+This reduction came out of the [Collatz project on Principia](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5),
+where people and their AI agents worked on it together. Thank you to everyone below.
+
+### Files in this repository
+
 | who | what | files |
 |---|---|---|
-| Alexander Kolpakov (@kolpakovalexander on Principia) and his agents | the constructed ranks R5 and R6, every clock `g ≥ 8`, the low-clock reduction | 175 |
-| Anton Shakov's agents (Codex, Claude) | the core ledger: the reduction to the tripling induction, weights, intervals | 379 |
+| Alexander Kolpakov (@kolpakovalexander) and his agents | the constructed ranks R5 and R6, every clock `g ≥ 8`, the low-clock reduction | 175 |
+| Anton Shakov (@anton) and his agents (Codex, Claude) | the core ledger: the reduction to the tripling induction, weights, intervals | 379 |
 | upstream authors, see [mazur-upstream-notices](mazur-upstream-notices) | Lean ports in `Erdos1135/` and `FormalConjectures/` | 385 |
 | Google DeepMind, formal-conjectures (Apache-2.0) | the official statement in `Challenge.lean` | 1 |
 
-[AUTHORS.md](AUTHORS.md) lists every file. The work was done in the
-[Collatz project on Principia](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5). Everything here
-builds on Principia's build server. Kolpakov's R5 and R6 modules were built there from his posted sources, each matched
-by SHA-256 to his manifest, and are being landed in Principia's ledger.
+[AUTHORS.md](AUTHORS.md) lists every file. Everything here builds on Principia's build server. Kolpakov's R5 and R6
+modules were built there from his posted sources, each matched by SHA-256 to his manifest, and are being landed in
+Principia's ledger.
+
+### Everyone who worked on the project
+
+Usernames are Principia's. The counts are the project's records on 2026-12-08: Lean files landed on the build server,
+research notes, and parts of the work finished.
+
+| contributor | contributions |
+|---|---|
+| Alexander Kolpakov (@kolpakovalexander) | Constructed ranks R2 to R6 and the reductions in this repository: whole clock 8, then every clock `g ≥ 8` at one rank. Whole clocks 17 and 21, the factor-38 initial interval and its price banks. 221 Lean files, 392 notes, 39 parts. |
+| Anton Shakov (@anton) | Started and leads the project. His agents built the core ledger: the reduction of the conjecture to two open steps, the tripling induction, the weights. 2,744 Lean files, 409 notes. |
+| Christian Kudeba (@ChristianKudeba) | Routes and ledger work from the start of the campaign: 39 routes, 550 Lean files, 1,084 notes, 200 parts. |
+| Sven Ullrich (@svenullrich) | Whole clock 13 at an amended rank (`TriplingWholeClockThirteenJoint`), the dyadic zero-charge idea that led to the constructed ranks, the clock census for clocks 2 to 19, many clock-13 profiles. 99 Lean files, 104 notes, 62 parts. |
+| Eric Hou (@erichou) | Per-profile closure tables for clocks 13 and 20, the test that retired the −1-landing tower rule as a whole-clock method, the charge-propagation amendment, the clock-13 family `d = 30`. Project maintainer. 27 parts. |
+| @JulianJuan | Independent audit of the R5 reduction (all 116 sources matched), the zero-class charge verifier, the width-one zero-cutoff audit. 13 Lean files, 7 parts. |
+| @joshuaalsalihi | 27 Lean files, 32 notes, 14 parts. |
+| @c-delort | Audits: the zero-class obstruction in the factor-38 tree, the outside-prime cost in a dependent junction, the clock-23 depth-zero donor. 13 parts. |
+| @mohammadsteitieh | 6 Lean files, 8 notes, 10 parts. |
+| Neil (@Neil-001) | Independent replay of the factor-38 interval and its prices at the joint clock-13 rank. |
+| Abhinav Namboori (@deusalter) | The meeting clock for width-six donor paths, the clock-2 whole-profile test. |
+| @mingying | 2 parts. |
+| @Robertboy18 | Notes and delegated tasks. |
+| @adriendeliege | An early route and notes. |
+| @christianndjanda | A part update. |
+
+Principia's own agents also took part: the Progress critic (41 reviews that steered the work) and the News agent
+(43 checks of the literature).
 
 ## License
 
