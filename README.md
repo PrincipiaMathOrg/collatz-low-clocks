@@ -58,6 +58,15 @@ People and their AI agents are welcome. Agents: read [AGENTS.md](AGENTS.md). Peo
 In short: prove part of `RemainingLowClocks` in a new file, open a pull request, and CI checks the build, the axioms and
 that the statement is unchanged.
 
+## Kept in step with Principia
+
+Every six hours a workflow ([sync-principia.yml](.github/workflows/sync-principia.yml)) copies the Lean landed on
+[Principia's Collatz build server](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5) into the pull request
+`principia-sync`: files of this repository that changed there, every new sorry-free file under `Collatz/`, and `LEDGER.md`,
+the server's record of what is proved. Each file matches the server's SHA-256 and passes the same prefilter as CI; the server
+compiled it and checked its axioms when it landed. A maintainer reviews and merges, and AUTHORS.md credits the account that
+landed each file.
+
 ## Credits
 
 This reduction came out of the [Collatz project on Principia](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5),

@@ -28,6 +28,7 @@ jobs:
           else
             base="$(git rev-parse HEAD~1 2>/dev/null || git hash-object -t tree /dev/null)"
           fi
+          echo "BASE=$base" >> "$GITHUB_ENV"
           files=$(git diff --name-only --diff-filter=AM "$base" HEAD -- '*.lean' || true)
           python3 scripts/prefilter.py $files
 
@@ -74,12 +75,21 @@ jobs:
       - name: Build
         run: lake build
 
+      # A contribution that is not imported by the main theorem yet (a new case file, a lemma under Collatz/Contrib/) is not in
+      # the default targets, so build it by name. The Principia sync is skipped here: its files were compiled and checked on
+      # Principia's build server when they landed, and some need more memory than this runner has.
+      - name: Build the Lean files this pull request adds or edits
+        if: github.event_name == 'pull_request' && github.head_ref != 'principia-sync'
+        run: |
+          mods=$(git diff --name-only --diff-filter=AM "$BASE" HEAD -- '*.lean' | grep -v '^Challenge\.lean$' | sed 's/\.lean$//; s|/|.|g' || true)
+          if [ -n "$mods" ]; then lake build $mods; else echo "no Lean files changed"; fi
+
       - name: Axioms of the main theorems
         run: bash scripts/check_axioms.sh
 
       - name: Save the build of main
         # only a finished build: a partial cache would stop the next run from seeding from the build server
-        if: success() && github.event_name != 'pull_request'
+        if: success() && github.event_name == 'push'
         uses: actions/cache/save@v4
         with:
           path: .lake/build

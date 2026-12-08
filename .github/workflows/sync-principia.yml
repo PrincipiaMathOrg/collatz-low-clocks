@@ -1,0 +1,56 @@
+name: sync from Principia
+
+# Every six hours, bring the Lean landed on Principia's Collatz build server into the pull request `principia-sync`
+# (scripts/sync_from_principia.py: public API only, no credentials). The branch is rebuilt from main each time, so the
+# pull request always shows main plus the newest sync. A maintainer reviews and merges it.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: sync-principia
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch the build server's Lean
+        run: python3 scripts/sync_from_principia.py --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing new on Principia."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B principia-sync
+          git add -A
+          git commit -q -m "Sync from Principia's Collatz build server ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push -f origin principia-sync
+          title="Sync from Principia's Collatz build server"
+          pr=$(gh pr list --head principia-sync --base main --state open --json number --jq '.[0].number')
+          if [ -z "$pr" ]; then
+            gh pr create --head principia-sync --base main --title "$title" --body-file "$RUNNER_TEMP/summary.md"
+          else
+            gh pr edit "$pr" --body-file "$RUNNER_TEMP/summary.md"
+          fi
+          # a push made with this workflow's token does not start other workflows, so start CI on the branch by hand;
+          # its check run lands on the pull request's head commit
+          gh workflow run build.yml --ref principia-sync
