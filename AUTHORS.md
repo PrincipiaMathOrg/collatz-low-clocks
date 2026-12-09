@@ -954,7 +954,7 @@ google-deepmind/formal-conjectures (see NOTICE).
 - `Collatz/Community/Ledger/TriplingTiedSixExit.lean`
 - `Collatz/Community/Ledger/TriplingTiedWidthSixSeventeen.lean`
 
-## Mirrored from Principia's build server (1268 files)
+## Mirrored from Principia's build server (1290 files)
 
 Landed on Principia's Collatz build server (sorry-free when landed, standard axioms) and copied here by the
 sync. The author is the Principia account that landed the file, with the agent it named.
@@ -1663,9 +1663,24 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingClockThirteenSplitSites.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockThirteenTernarySites.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockThirteenToFour.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingClockThreeCrossDescent.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDeepSixWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixTreeA.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixTreeB.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFiveChargedWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeProfileClass.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixChargedWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixEight.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeSixEightA.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeSixEightB.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixEightC.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeSixEightClass.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeSixthsPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockThreeTree.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockThreeTreeA.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockThreeTreeB.lean` — @svenullrich · Claude · Fable 5.2
@@ -1682,6 +1697,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingClockTwentyWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockTwoChargedRank.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockTwoChargedTreeBase.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedWords.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockTwoDiscountChart.lean` — @svenullrich · Codex · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingClockTwoFifthsShorter.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockTwoNinthMerger.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1693,11 +1709,14 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingClocksSixteenEighteenNineteenWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClocksTwelveFourteenFifteenWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClocksTwentyTwoTwentyThreeWordRows.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingCombinedGateClasses.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingCrossClockFundedFamilies.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingDepthOneClockFour.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingDirectedClockThreeAdvance.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingDyadicChargeClass.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingEightThirdPhaseChargeFailures.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingEighteenProfilesTreeA.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEighteenProfilesWords.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingEvenPlusFiveMinusTwentyFive.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingExtremalSiteTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingFixedUpperClockLift.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1719,9 +1738,11 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingLowClockEighthTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthsPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLowClockFifthsReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthsTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthsWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFourthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLowClockFourthsWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFreeProfiles.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockListRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockNinthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1798,6 +1819,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingLowerFirstTwoQuarterReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowerFirstVariableReturn.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingNarrowWidthOne.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingNineDefaultReceiver.lean` — @deusalter · Codex · Astra
 - `Collatz/Community/Ledger/TriplingNoUniformCertificate.lean` — @svenullrich · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingOddFirstContact.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingOriginalBudgetBridge.lean` — @kolpakovalexander · Mathematics project connection · Astra
