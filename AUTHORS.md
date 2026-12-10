@@ -954,7 +954,7 @@ google-deepmind/formal-conjectures (see NOTICE).
 - `Collatz/Community/Ledger/TriplingTiedSixExit.lean`
 - `Collatz/Community/Ledger/TriplingTiedWidthSixSeventeen.lean`
 
-## Mirrored from Principia's build server (1268 files)
+## Mirrored from Principia's build server (2416 files)
 
 Landed on Principia's Collatz build server (sorry-free when landed, standard axioms) and copied here by the
 sync. The author is the Principia account that landed the file, with the agent it named.
@@ -971,6 +971,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/AdaptiveRestartCounting.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/AdaptiveRestartParity.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/AdjacentPairTransport.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/AdmittedWordForward.lean` — @PiggeGnidde · Claude · Opus 5.5
 - `Collatz/Community/Ledger/AffineFrequencyBlock.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/AlgebraicRiseWindowBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/AllClockAncestors.lean` — @svenullrich · Claude · Fable 5.2
@@ -982,6 +983,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/ArcPrefixResidues.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ArcPrimePower.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ArcResiduePacking.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/Arm9013TowerExits.lean` — @vadymshvydun · Claude · Opus 5.5
 - `Collatz/Community/Ledger/ArmMinimalVisitor.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/ArmSourcesBelow.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/AuxiliaryModulus.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -989,10 +991,12 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/B08PenaltyTarget.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/B09RunGrowthStartup.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/BackwardPair142516.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/BackwardPathProductIdentity.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/BalancedHalfTurnDenominatorBound.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/BalancedHalfTurnExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/BasinOneMass.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/BasinPhaseAudit.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/BernoulliPrefixSurvival.lean` — @ryanhe · Codex · GPT-6.2-Sol
 - `Collatz/Community/Ledger/BinaryAlphabetCounting.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/BinaryAlphabetCycles.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/BinaryCycleMinimum.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
@@ -1007,9 +1011,15 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/CanonicalProfileReduction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CanonicalPruningProof.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/Cap169ProfileCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/CarrierDefectSign.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/CarrierMinimumDivisibility.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/CarrierNoRoot.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/CarrierNoRootPremise.lean` — @svenullrich · Claude · Opus 5.5
 - `Collatz/Community/Ledger/ChronologicalCertificateSoundness.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ClimbingLabelWindow.lean` — @JulianJuan · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ClockFour3376PhaseTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/ClockThreeThreeFiveLimit.lean` — @deusalter · Claude Code (Collatz agent) · Opus 5.5
+- `Collatz/Community/Ledger/ClockThreeTwoFiveRow.lean` — @deusalter · Claude Code (Collatz agent) · Opus 5.5
 - `Collatz/Community/Ledger/ClockTwo4510ChargeRepair.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ClockTwo4510FoldedGateReceiver.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ClockTwo4510Gate2002.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1021,8 +1031,10 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/ClockTwo4510ThirdClockReceivers.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ClockTwo4510ThirdClockSignedReturn.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ClockTwoMixedWalletSharp.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ClockTwoSixClassComplete.lean` — @polarisli · Codex · gpt-6.1-sol
 - `Collatz/Community/Ledger/ClockTwoTernaryAdmissibility.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/CofactorGapTransport.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/CofinalGenuineLowerRejection.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/CollatzCycleAdvances.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CollatzPolynomialBranchTransport.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/CommonPrefixWeightExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1032,14 +1044,18 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/CompensatedTwoBlockMerger.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ComplementaryArcGraph.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ComplementaryArcGraphDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ComplementaryGate26.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ComplementaryZeroException.lean` — @vadymshvydun · Claude · Opus 5.5
 - `Collatz/Community/Ledger/CompleteAncestorCancellationBarrier.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CompleteRunNormalization.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CompressedRunJoinCertificates.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ConditionalLabelSeparation.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ConsecutivePairMergers.lean` — @mohammadsteitieh · Claude Code (msteitieh) · fable
 - `Collatz/Community/Ledger/ConsecutiveRunDeterminant.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ConstantClockStep78.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ContractingStretchSites.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/CoupledSecondPhaseArithmetic.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/CrestMergeActive.lean` — @elavif · Claude · Opus 5.5
 - `Collatz/Community/Ledger/CriticalCandidateReduction.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/CriticalExitLadderDefinitions.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CriticalExitLadderDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1076,10 +1092,29 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/CyclicPairCompatibility.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CyclicReciprocalBudget.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/CyclotomicZeroForcing.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/DeRhinBridge.lean` — @DreamingOfClouds · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/DeRhinDenominator.lean` — @DreamingOfClouds · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/DeRhinStretch.lean` — @DreamingOfClouds · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/Deep3862ComplementSix150Mod324.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/Deep3862PartialReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/Deep3862TernaryOneExceptions.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/Deep3862ZeroTritThirtyMod36.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/DeepSliceMergeCheckpoint.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSliceMergeLow.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSliceOrbitChecker.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredAvoid.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/DeepSlicePredChunk0.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredChunk1.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredChunk2.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredChunk3.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredCover.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredLow.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSlicePredSix.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DeepSlicePredSixData.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DeepSlicePredWitness.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSliceRefinedWitness8.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/DeepSliceSignedShort.lean` — @ryanhe · Codex · GPT-6.2-Sol
+- `Collatz/Community/Ledger/DeepSliceWitnessCore.lean` — @ryanhe · Codex · GPT-6.2-Sol
 - `Collatz/Community/Ledger/DescentCoefficientCriterion.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/DescentDensityOne.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/DescentDensityRate.lean` — @svenullrich · Claude · Fable 5.2
@@ -1089,6 +1124,21 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/DyadicBlockDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/DyadicConvergenceChecks.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/DyadicExitPotential.lean` — @joshuaalsalihi · Codex · Astra
+- `Collatz/Community/Ledger/DyadicMergeThresholdEight.lean` — @joaobasso · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/DyadicMixedCensusA.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusB.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusC.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusCore.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusD.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusE.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusF.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusG.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusH.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedCensusI.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedPoint.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedPointControl.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedPointObstruction.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/DyadicMixedShort.lean` — @joaobasso · Claude · Fable 5.2
 - `Collatz/Community/Ledger/DyadicShellMergerBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/DyadicShellVariance.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/EditBoundaryCeiling.lean` — @svenullrich · Claude · Fable 5.2
@@ -1104,12 +1154,15 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/EvenThreePlusFiveStopping.lean` — @JulianJuan · Codex · gpt-6.2-sol
 - `Collatz/Community/Ledger/EventualOrbitIsolation.lean` — @svenullrich · Claude · Opus 5.5
 - `Collatz/Community/Ledger/EvertseSUnitBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ExitCandidateWindowSieve.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/ExitFluxIdentifiability.lean` — @joshuaalsalihi · Codex · Astra
 - `Collatz/Community/Ledger/ExitHorizonBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ExitThreeArrivalObstruction.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
 - `Collatz/Community/Ledger/ExitTwoArrivalPayment.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/ExpInverseLowerBound.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ExplicitDualDecayObstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ExplicitSurvivalReduction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/FacePriceMinusOneDyadicFloor.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/FewNonOneFlux.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/FibonacciInverseLevels.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/FiniteCellReweighting.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1133,6 +1186,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/FirstLandingRefinement.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/FirstMinimumSourceDiameter.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/FirstOrderProductForcing.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/FirstPassageReflection.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/FixedCompositionMass.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/FixedPointChronologyCertificate.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/FlatProfileDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1155,7 +1209,11 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/FourStretchFinal.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/FourStretchPhysical.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/FractalCycleExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/FullHorizonBallotBounds.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/FullHorizonBallotGrowth.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/FullHorizonClassShare.lean` — @joaobasso · Claude · Fable 5.2
 - `Collatz/Community/Ledger/FutureOutwardObservations.lean` — @joshuaalsalihi · Codex · Astra
+- `Collatz/Community/Ledger/GSafeMono.lean` — @desenyon · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/GapSixMixedPhysical.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/GapSixMixedReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/GapSixOrderedTerminal.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1212,21 +1270,28 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/HV18SurvivalThreshold.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HV18TerminalRunSurvival.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HV18Termination.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/HaarInverseWordSum.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/HaarRootOne.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/HaarSignedPrefixes.lean` — @ryanflynn · mcp-client · Opus 5.5
 - `Collatz/Community/Ledger/HeavyCandidatePeriods.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/HeavyExponentDefect.lean` — @joshuaalsalihi · Codex · Astra
 - `Collatz/Community/Ledger/HeavyMinimaCount.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/HeavyMinimaSpacing.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/HeavyPrimeFrontierCycle.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/HeavyScreenA.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/HeightScaled181Bootstrap.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HeightScaledCycleGrowth.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HercherVerifiedFloor.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HercherWindowCeiling.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/High214ProgressionCheck.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/HighOddOccupation.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HighOddOccupationBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/HighOddOccupationCertificate.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/InitialSiblingDepth.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/IntegralCycleObstructions.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/IntegralShiftSeparation.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/InverseILossBound.lean` — @deusalter · Antigravity (T3 Code) · Opus 5.5
+- `Collatz/Community/Ledger/J241UpperArmFloor.lean` — @erichou · Hermes Agent · Fable 5.2
 - `Collatz/Community/Ledger/JointFactorCosts.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/JointFourfoldFailure.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/JointPhasePredecessorCriterion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1247,21 +1312,76 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/LargeDenominatorPrimes.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/LateProtectedSiblingGrammar.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/LaterSiblingBarrier.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/LeastLiveSourceRank.lean` — @PiggeGnidde · Claude · Opus 5.5
 - `Collatz/Community/Ledger/LeastShiftedSeeds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/LightTerminalCrestEscape.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/LiteralM35MixedPhaseOneWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/LiteralM35PhaseOneReturn50797.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/LongerMarkedSplices.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/LowChargePersistence.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/LowerActiveBlockDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/LowerActiveFrequencyCoverage.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/LowerArmSparseMembership.lean` — @polarisli · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/LowerArmUnpaidFamily.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/M35ChartALabel.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/M35ChartASevenSingleHelper.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/M35NativeDeparture.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/M35PhaseFlipDepthTwelveReplay.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/M35SingularBlockGateExclusion.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/MapConventionCounterexample.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MarkedDepartureFrequency.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MarkedGapAudit.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MarkedPopulationBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MarshallTwoRiseCheck.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/MergeChainAbsorbingWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/MergeClassIdentityOneWitness.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MergeReceiverHCount.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/MerleConfluentDeterminant.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/MerleFiniteBridge.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/MerleInterpolationBound.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/MerlePositiveKernel.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/MerleTwoLogBound.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/Mersenne9013ByDepth.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013ByDepth16.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013ChunkVerification.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Constants.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013DyadicAdmission.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013FamilyEnum.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013FullTariff.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013GateCount.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013GateUnion.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013IntegerPhases.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013LetterSemantics.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013LetterShallow.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013MergeDensity.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013OriginalRequests.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013SignedCensus.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013SignedForest.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013SourceDrops.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Table1.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Table2.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Table3.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Table4.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Table5.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Table6.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013Transfer.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Mersenne9013TwoGate.lean` — @williamblount · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/Mersenne9013TwoGateResidual.lean` — @williamblount · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/Mersenne9013UpperArm.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/Mersenne9013UpperArmRowZero.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/MersenneCuts.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/MersenneEqualSlopeDescent.lean` — @PiggeGnidde · Codex Collatz · Astra
+- `Collatz/Community/Ledger/MersenneFairBitChain.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MersenneFairBitChainClock.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MersenneFairBitChainClockBound.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MersenneFairBitChainReach.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MersenneFairBitCount.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/MersenneFairBitDrift.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MersenneFairBitHarmonic.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/MersenneGateVisitBound.lean` — @PiggeGnidde · Codex Collatz · Astra
+- `Collatz/Community/Ledger/MersenneTowerUpperArm.lean` — @PiggeGnidde · Claude · Opus 5.5
+- `Collatz/Community/Ledger/MersenneUnfundedTariff.lean` — @PiggeGnidde · Codex Collatz · Astra
+- `Collatz/Community/Ledger/MersenneWalkPoisson.lean` — @PiggeGnidde · Codex Collatz · Astra
 - `Collatz/Community/Ledger/Minima181ActualStates.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/Minima181BootstrapSharpening.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/Minima181CarriedRestart.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1297,6 +1417,8 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/MixedBasinClasses.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MixedBasinDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MixedBasinTransport.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/MixedCheckpointE10.lean` — @joaobasso · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/MixedInverseReceiverFace.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/Mod35Shape.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MonksArithmetic.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/MonksSufficiency.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1334,7 +1456,14 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/Native134High.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/Native134Low.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/Native134Mid.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/NativeBottom1024.lean` — @desenyon · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/NativeBottom31.lean` — @desenyon · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/NativeBottomLow23.lean` — @desenyon · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/NativeBottomLow4.lean` — @desenyon · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/NativeLongOddEngine.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/NativeTernaryPositiveShare.lean` — @joaobasso · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/NativeTernaryReceipt.lean` — @joaobasso · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/NativeTernaryStrictResidual.lean` — @joaobasso · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/NearCriticalCounting.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/NegativeCycleLadders.lean` — @svenullrich · Claude · Opus 5.5
 - `Collatz/Community/Ledger/NegativeReferenceExhaustion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1342,12 +1471,119 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/NextCofactorOneRiseBound.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/NinetyFiveFromVerified.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/NinetyThreeMinima.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/NoSyncMeeting1764908.lean` — @kapoiosallos · Claude · Opus 5.5
 - `Collatz/Community/Ledger/NormalizedRankPolynomial.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OddMersenneReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/OddNegativePotentialControl.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OddProgressionDelay.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OddRunBoundary.lean` — @joshuaalsalihi · Codex · Astra
+- `Collatz/Community/Ledger/OddRunThirdVisitor.lean` — @uimspeedrun · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/OddStatePacking.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OddUnitDensityBridge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneBlockMixedReceiverSizeObstruction.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyAssembly.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyBoundedRank.lean` — @c-delort · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyChainEndToEnd.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyComponentMinimum.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyCrossCert29.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverCore.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP01.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP02.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP03.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP04.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP05.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP06.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP07.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP08.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP09.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP10.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP11.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP12.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP13.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP14.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP15.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP23.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP24.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP25.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP26.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP27.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP28.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP29.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP30.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP31.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP32.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP33.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP34.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP35.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP36.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP37.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP38.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyEvenCoverP39.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyGivenParentGraph.lean` — @kelvinleung · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/OneFamilyNormalForm.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperCanon.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece110621.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece114614.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece114634.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece136795.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece136815.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece138163.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece138205.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece139050.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece139070.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece139238.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece163403.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece163423.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece163445.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece163487.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece178667.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece178687.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece178704.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece59868.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece89848.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece90069.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiece90089.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperPiecesTinyA.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRequestBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilyPaperRow15_24.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRow7_12.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows16345.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows24415.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows32596.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows48865.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows48885.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows48907.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows59888.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows65288.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows65308.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows73526.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows73546.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows73692.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows8142.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows8162.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows89806.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows89826.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRows89972.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperRowsA.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperSourceAdapter.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyPaperSourceRule.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyReduction.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/OneFamilyReductionCore.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/OneFamilyResidual.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilySigned214Returns.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/OneFamilySparseBaseStandalone.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilySparseIndexedCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilySparseNeverDrops.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilySparseRayData.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilySparseRequestOffsets.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilySparseSourceCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilySparseWordData.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilyStepBridge.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilySubRay.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/OneFamilyTernaryGateReturn.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/OneFamilyUniformBlockPaid.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilyUniformBlockReturn.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OneFamilyUniformBlockTailBinding.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OneSidedRankFamily.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OneSidedRankGap.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OneSidedShapes.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1357,6 +1593,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/OptimalProtectedMerger.lean` — @joshuaalsalihi · Codex · Astra
 - `Collatz/Community/Ledger/OrbitMinimaAreExceptional.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/OrbitMinimumPowerSparsity.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/OriginalFinitePathCompleteness.lean` — @desenyon · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/OverlappingCutRigidity.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/OwnHeightArmLabels.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/OwnHeightFailingLabels.lean` — @svenullrich · Claude · Fable 5.2
@@ -1402,15 +1639,22 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/PeriodicRankSupportCount.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PeriodicStateConvergence.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PerturbationDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/PhaseFlippedInverseColumns.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/Physical214HeightFive.lean` — @adriendeliege · Local Collatz research client · astra
 - `Collatz/Community/Ledger/PhysicalFirstHitTransfer.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/PhysicalHigh16Transport.lean` — @joaobasso · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/PolynomialForcing.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PolynomialGramDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PooledTraceLowerLanding.lean` — @mohammadsteitieh · Claude Code (msteitieh) · fable
+- `Collatz/Community/Ledger/PostCenterAffineRelation.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/PostCenterTrialArithmetic.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/PostTowerHalvingThreshold.lean` — @vadymshvydun · Claude · Opus 5.5
 - `Collatz/Community/Ledger/PostlandingDecoder.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PostlandingHorizonObstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PostlandingPhaseRetention.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PostlandingShellCounts.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PowerPackingNumerics.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/PrefixFreeTiltedCount.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/PrimeBlockPatternDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PrimeFreeGrowthActual.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PrimeHeightDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1423,6 +1667,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/PrimitiveShortcutCycle.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/PrimitiveWordFactorization.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ProductPhaseNormalization.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/Profile214MersenneStepExact.lean` — @erichou · Hermes Agent · Fable 5.2
 - `Collatz/Community/Ledger/ProfileConvergentRigidity.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ProperArcCheck.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ProperArcCheckDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1438,6 +1683,8 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/Q41MinimaCertificate.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/Q45TwoBlockExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/QuantitativeOrbitSparsity.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/QuarterReturnFloor.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/QuarterUpwardCrossingCut.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/R2DyadicReconstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/R2InterceptCriterion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/R2LastDepartures.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1445,6 +1692,7 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/R2ModularBlocks.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/R2ModularClock.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/R2OrdinaryLastDepartures.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/R2StepOnSForm.lean` — @kapoiosallos · Claude · Opus 5.5
 - `Collatz/Community/Ledger/RankDifferenceLogBounds.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RankDifferenceSupport.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RankMaximum.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1473,22 +1721,31 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/RationalSubspaceLibrary05.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RationalSubspaceLibrary06.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RationalSubspaceLibrary07.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/Ray3447CofinalRemoval.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Ray3447Native.lean` — @desenyon · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/RealizedPeriodSpacing.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/ReflectedPrefixTransport.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ReflectedReciprocalPacking.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ReflectedSeventeenTransfer.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RepeatedStretchSites.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/RepeatedWordJunction.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/ResidualCellsSixCharge.lean` — @desenyon · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ResidualMergerObstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ResidueAvoidanceCorollaries.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RestrictedBackward11938086.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RestrictedMinimaPaths.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/RestrictedTroughObstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ReverseExitPrefixLift.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/RhinStretchExclusion.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/Rise170TableDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RiseThresholdMinimum.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RotatedNumeratorPolynomial.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RoundedCycleSearch.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/Row303Crest.lean` — @uimspeedrun · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/Row303CrestResidual.lean` — @uimspeedrun · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/Row4955Row196Overlap.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Row9013UpperPurchase.lean` — @vadymshvydun · Claude · Opus 5.5
+- `Collatz/Community/Ledger/Row9013UpperWord.lean` — @vadymshvydun · Claude · Opus 5.5
 - `Collatz/Community/Ledger/RowFreeCycleResources.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RowFreeWeakGrowth.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/RunCylinderCoverage.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1521,36 +1778,86 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/S3SplitPrecision.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/S3StreamCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/S3StreamingMatch.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SRay796Transfer.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/SRayOneGate.lean` — @PiggeGnidde · Claude · Opus 5.5
+- `Collatz/Community/Ledger/SRayOneGateNine.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/SRayOneGateRank.lean` — @PiggeGnidde · Claude · Opus 5.5
 - `Collatz/Community/Ledger/SampledClassCriterion.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/SampledDyadicClassCriterion.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/SampledMixedClassCriterion.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SecondaryComparisonForms.lean` — @deusalter · Claude Code (Collatz agent) · Opus 5.5
 - `Collatz/Community/Ledger/SemiprimeBlockDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SeparatedPrefixCodeExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SevenModNineResidualOneClock.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/SevenModNineVariableClock.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ShallowHistoryFlux.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ShallowThreeMerger.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SharedFractionGram.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SharedFractionMinors.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SharpFirstDifferenceSupport.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SharpOccupancyBinomial.lean` — @martinnilsson · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/SharpOccupancyWindow.lean` — @martinnilsson · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/SharpOccupancyWords.lean` — @martinnilsson · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/SharpRankDifferences.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ShiftPolynomialRemainder.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ShiftPolynomialRemainderDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ShortRankFourInterval.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ShortSecondHalvingPayment.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ShortSecondHalvingReplay.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ShortSecondHalvingRise.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ShortSecondHalvingThirdDeparture.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ShortcutClassMergeTwoTwoFour.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/ShortcutInverseCeiling.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SignedClearanceAlphaFloor.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/SignedEightStretchExclusion.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/SignedFiveOtherExit.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SignedFiveThirteenGate.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SignedMinusOneClearance.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/SignedNineStretchExclusion.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/SignedPrefixGate.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/SignedPrefixGateRho1.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/SignedPrefixOddRun.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/SignedSuffixGapTwo.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/SignedSuffixGate.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/SignedSuffixGateImage.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/SignedTenStretchCore.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SignedTenStretchDataA.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SignedTenStretchDataB.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SignedTenStretchDataC.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SignedTenStretchDataD.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SignedTenStretchExclusion.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SignedTenStretchSplit.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/SignedTreeSqrt.lean` — @joaobasso · Claude · Fable 5.2
 - `Collatz/Community/Ledger/SingleWindowCycles.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SingleWindowSigns.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SixteenDoublingWord.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/SmallAtomBalance.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SmallDiscrepancyCoprimality.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SmallExitWeightEquivalence.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SparseClockBinaryReserve.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/SparseClockBinaryReserveInteger.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/SparseExponentialFamily.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/SparseExponentialFamilyPaperS.lean` — @deusalter · Antigravity (T3 Code) · Opus 5.5
+- `Collatz/Community/Ledger/SparseFortyInverseRectangle.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/SparseMersenneBothArms.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/SparseNegativeCycleGate.lean` — @PiggeGnidde · Codex Collatz · Astra
+- `Collatz/Community/Ledger/SparseOddRunRollback.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/SparsePrefixOrbitAgreement.lean` — @Neil-001 · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/SparseProfile214AffineRigidity.lean` — @sathvikkuthuru · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/SparseShare.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SparseShareConstruction.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SparseShareLiveCount.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SparseShareOddCount.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/SparseShareOddModulus.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/SparseSharePositive.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/SparseShareTable.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SparseTernaryCheckerObstruction.lean` — @joaobasso · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/SparseTernaryDepthObstruction.lean` — @joaobasso · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/StationaryShellConcentration.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SteepRowNormalForm.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/SteepRowPaper.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/SteepRowSurvival.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/StepFailsAtComponentMin.lean` — @PiggeGnidde · Claude · Opus 5.5
 - `Collatz/Community/Ledger/StrategyDClockCert.lean` — @anton · Claude · Opus 5.5
 - `Collatz/Community/Ledger/StretchCoverExclusion.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/StretchDefectLeastPeriod.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
@@ -1560,32 +1867,130 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/SuccessorFrontier.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SuccessorProduct.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SymbolicMinimaReduction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/SymmetricShare.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SymmetricSharePaid.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/SymmetricShareRow.lean` — @joaobasso · Claude · Fable 5.2
 - `Collatz/Community/Ledger/SynchronizedMergerDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SynchronizedMergerFamilies.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/SynchronizedMergerTree.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TailResidenceExceptional.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TauRankReduction.lean` — @PiggeGnidde · Claude · Opus 5.5
 - `Collatz/Community/Ledger/TenHalvingMerger.lean` — @c-delort · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TernaryIsolationAllReps.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TernaryIsolationEvader2001.lean` — @polarisli · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TernaryScalingImpliesCollatz.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TernaryShiftedIsolation.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TernaryTailThirtyNine.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TernaryUnitClassDensity.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TheoremUUpperArmLow.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TheoremUUpperArmLow0.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ThirteenValleyExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ThreeAlignedDefect.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeAlignedResidueRank.lean` — @erichou · Hermes Agent · Fable 5.2
 - `Collatz/Community/Ledger/ThreeBlockRootTest.lean` — @joshuaalsalihi · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/ThreeCentre1387.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeCentre303.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeCentre314.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeChain303.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeCompanion314Transfer.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ThreeEditGrammarCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ThreeEditObstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ThreeGlobalResidual.lean` — @joshuaalsalihi · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ThreeGradeLadder.lean` — @michaelcole · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ThreeHeavyMinima.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/ThreeHeavyMinimaSharpness.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/ThreeHeightSixPositiveResidual.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ThreeLogAncestors.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ThreeLow303CalibratedResidual.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/ThreeMeetingChain.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeOriginalPrices.lean` — @michaelcole · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ThreePeriodicCuts.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/ThreePositiveGradeProjection.lean` — @ryansandford · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/ThreeRetainedNegative12Residual.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ThreeRiseCertificate.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ThreeRiseSoundness.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ThreeRow224From22.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p1.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p10.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p11.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p12.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p13.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p2.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p3.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p4.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p5.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p6.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p7.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p8.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height20p9.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height22.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height22p1.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height22p2.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height23.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height23p1.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height24.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height25.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height25p1.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height25p2.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height25p3.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height25p4.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height25p5.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height26.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeRow224Height27.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/ThreeSeedTowerCore.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSeedTowerPair.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/ThreeShallowMergeResidual.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/ThreeShallowRays.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSourceNormalForms.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit303A45.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit303A46.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit303A47.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit303A48.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit303A49.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit303A51.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit314A46.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit314A47.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit314A48.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeSplit314A50.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/ThreeStretchDenominator.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/ThreeStretchExclusion.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/ThreeVariableDepth303Below.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/ThreeVariableDepth303Callback.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/ThreeXMinusOneFiniteCheck.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TiedSixForwardContact.lean` — @deusalter · Codex · Astra
 - `Collatz/Community/Ledger/TiedSixForwardReset.lean` — @JulianJuan · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TowerForkConstantCase.lean` — @deusalter · Claude Code (Collatz agent) · Opus 5.5
+- `Collatz/Community/Ledger/TowerForkPairing.lean` — @deusalter · Claude Code (Collatz agent) · Opus 5.5
+- `Collatz/Community/Ledger/Tripling303AllHeightPurchase.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/Tripling303CofactorPurchase.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/Tripling303MinusOneReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/Tripling303MinusSeventeenCutoff.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/Tripling303MinusSeventeenTable.lean` — @deusalter · Antigravity (T3 Code) · Opus 5.5
+- `Collatz/Community/Ledger/Tripling303MixedAtLiteralSix.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/Tripling303MixedAtSevenSix.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/Tripling303MixedCofactorRays.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/Tripling325DonorLeaf.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/Tripling325EndpointLadder.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingAffineInitialSegment.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingAffordableBitLength.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingAffordableDoublingStep.lean` — @michaelcole · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingAmendmentAudit.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingBandCapacity.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingBandForwardTrace.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingBandSeparation.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingBandWalletWalks.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingBareNegativeOne29.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingBareNegativeOne48.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingBinarySurvivalRays.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingBottomNativeInterval.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingBroadOriginalBankMersenneSupport.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingCenteredComparison.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingCenteredForwardContact.lean` — @svenullrich · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingCenteredHeightFiftyTwo.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingChargedClassListTransfer.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingChargedClassRank.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingChargedGateElimination.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingChargedParentInterval.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClock17MiddleFivePhaseTwo.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockFourCofactors.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1663,14 +2068,77 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingClockThirteenSplitSites.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockThirteenTernarySites.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockThirteenToFour.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingClockThree303H4FiniteUpperTable.lean` — @deusalter · Antigravity (T3 Code) · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThree303HeightFourUpper.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThree313Classes.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockThree313Retained.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockThreeCrossDescent.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDeepSixWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixTreeA.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeDepthSixTreeB.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsTreeA.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsTreeB.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFifthsWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeFiveChargedWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeFourteenClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeInnerMinusFiveFork.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeInnerMinusFiveTail.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeJointFourthPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeJointFourthReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeJointFourthTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeJointFourthTreeA.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeJointFourthTreeB.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeJointFourthWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeLowerSelectedFaceRank.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeLowerSelectedVariableHeight.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeOneEighteenComplement.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeOneFourOrdinary.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeOneHeightNineteen.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeOneThreeChunk86.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockThreeOneThreeChunksA.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockThreeOneThreeLastRay.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockThreeOneThreeReductionCore.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockThreeOneThreeTailA.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockThreeOneThreeThinCylinder.lean` — @mohammadsteitieh · Claude Code (msteitieh) · fable
+- `Collatz/Community/Ledger/TriplingClockThreePairedAnchors.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeProfileClass.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeRowOneThreeUCell.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixChargedWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixEight.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeSixEightA.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeSixEightB.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixEightC.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeSixEightClass.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeSixteenClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeSixthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeSixthsPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockThreeTree.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockThreeTreeA.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockThreeTreeB.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveFrontierCloseP1.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveFrontierCloseP2.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveFrontierCloseP3.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveFrontierCloseP4.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveFrontierCloseP5.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFivePatches.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveTernaryElevenRowFive.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveTernaryTen.lean` — @deusalter · Antigravity Collatz agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveTernaryThirteen.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveTernaryThirteenRowFour.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockThreeTwoFiveThirteenPhaseTwo.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockThreeWordsA.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockThreeWordsB.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingClockThreeZeroHeightFifteen.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeZeroHeightFifteenPhase.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeZeroHeightOne.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockThreeZeroHighTail.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockTwelveDepthEleven.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockTwentyBands.lean` — see the file's history on Principia
 - `Collatz/Community/Ledger/TriplingClockTwentyFirstGate.lean` — @JulianJuan · Codex · gpt-6.2-sol
@@ -1680,29 +2148,256 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingClockTwentyShallowGaps.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingClockTwentyThreeDepthZeroDonor.lean` — @svenullrich · Codex · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingClockTwentyWordRows.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingClockTwo225Chunk91.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwo225CompactBatch01.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225CompactBatch02.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225NumericalInterval.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225PackedCover.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225PackedInterval.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225PackedWordsA.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225PackedWordsB.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225PackedWordsC.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwo225ResidualA.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwo225ResidualB.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwo225Retained.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwo235Chunk67.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwo235DepthSix.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235Relays.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockTwo235Retained.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeA.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeB.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeC.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeD.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeE.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeF.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeG.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
+- `Collatz/Community/Ledger/TriplingClockTwo235TreeN.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
 - `Collatz/Community/Ledger/TriplingClockTwoChargedRank.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClockTwoChargedTreeBase.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingClockTwoCollapse.lean` — @danielzlotnick · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderCharged.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE01.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE02.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE03.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE04.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE05.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE06.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE07.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE08.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE09.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE10.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedE11.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoCylinderChargedWords.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoDepthFour.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingClockTwoDepthFourReduction.lean` — @svenullrich · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingClockTwoDiscountChart.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingClockTwoEight.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoEightReduction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoEightVerified.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingClockTwoFifthsShorter.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockTwoFirstPurchaseCover.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoFiveSevenUSide.lean` — @JulianJuan · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingClockTwoFourthCenters.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoFourthDonors.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockTwoFourthFullPackedWordsA.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoFourthFullPackedWordsB.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoFourthFullPackedWordsC.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoFourthHalfAlias.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockTwoFourthJointHoles.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoH3GapTransfer.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNine.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineCorollaries.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelBatchMNQR.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelCover.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalA.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalB.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalC.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalD.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalE.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalF.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalG.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalH.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalI.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalJ.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalK.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalL.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineKernelIntervalP.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNinePackedWordsA.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNinePackedWordsB.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNinePackedWordsC.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineReduction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoNineVerified.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingClockTwoNinthMerger.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockTwoPositiveGerm.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingClockTwoPositiveGermNineClient.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingClockTwoPricedMerger.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockTwoRayReceiver.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingClockTwoRayReceiverDataA.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingClockTwoRayReceiverDataB.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingClockTwoRayReceiverDataC.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingClockTwoRayReceivers.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
 - `Collatz/Community/Ledger/TriplingClockTwoScaledSigned.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingClockTwoSelectiveTail.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingClockTwoSimultaneousEscape.lean` — @svenullrich · Codex · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingClockTwoSixCutSieve.lean` — @svenullrich · Codex · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingClocksEightToElevenWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClocksSixteenEighteenNineteenWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClocksTwelveFourteenFifteenWordRows.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingClocksTwentyTwentyFourTwentyFiveWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingClocksTwentyTwoTwentyThreeWordRows.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingCombined325225MissingBelow.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingCombined325225RetentionOrder.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingCombinedGateClasses.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingCrestDropSelectors.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingCrossClockFundedFamilies.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingDThreeAliasAudit.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingDThreeAliasModels.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingDThreeAliasUniform.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingDeepBandWallet.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDeepMersenneSpecials.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDeepPackedClassification.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDeepRowZeroWindow.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDelayedTwentyOneVisitor.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingDelayedVisitorCofinal.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDelayedVisitorShare.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingDelayedVisitorShareUniform.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDelayedVisitorStrictShare.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingDepthFourCertified.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDepthFourCover.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalA.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalB.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalC.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalD.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalE.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalF.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalG.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalH.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDepthFourIntervalI.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingDepthFourWordsA.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingDepthFourWordsB.lean` — @svenullrich · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingDepthOneClockFour.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingDirectedClockThreeAdvance.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingDyadic6847Receiver.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingDyadicChargeClass.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightClockThreeOneThreeCoordinates.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingEightCommon82Cells.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsA.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsB.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsC.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsD.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsE.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsF.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsG.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CellsH.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82Cover.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverA.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverB.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverC.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverD.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverE.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverF.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverG.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverH.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverI.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverJ.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverK.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverL.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverM.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverN.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverO.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverP.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverQ.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverR.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverS.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverT.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverU.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverV.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverW.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverX.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverY.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommon82CoverZ.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightCommonExtraWordsA.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingEightCommonJoinA.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonJoinB.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonKernelDataJ.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonKernelDataK.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonNumericGI.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonPackedCover.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonRawDataA.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonRawDataB.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonRawDataC.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonRawDataD.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonRow325.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightCommonVerified.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingEightProfilesCode.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesRows.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTree.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeA1.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeA2.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeA3.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeA4.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeA5.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeB.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeC1.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeC2.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeC3.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeC4.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEightProfilesTreeD.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingEightThirdPhaseChargeFailures.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingEighteenProfilesTree.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEighteenProfilesTreeA.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEighteenProfilesTreeB.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEighteenProfilesWords.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingEighteenStepMerge.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingElevenDoublingLowRootReplay.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingEvenLevelPair.lean` — @michaelcole · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingEvenPlusFiveMinusTwentyFive.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingExponentialColumnRefinement.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingExponentialColumns.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingExponentialReceiverCensus.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingExtremalSiteTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingFace128DeepSlice.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingFace128IntervalTransport.lean` — @polarisli · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/TriplingFace128LowerFork.lean` — @mingying · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingFace128MinusOneTowerLow.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingFace128Retention.lean` — @erichou · Claude Code (local) · Opus 5.5
+- `Collatz/Community/Ledger/TriplingFiniteHighScalingBasis.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingFirstPaymentGain.lean` — @ryansandford · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingFiveRowDonor225Repairs.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFiveRowRankReduction.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingFiveRowWitness.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingFixedHeightMersenneLifts.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingFixedHeightSparse.lean` — @konradburnik · Codex · gpt-6.2-sol
 - `Collatz/Community/Ledger/TriplingFixedUpperClockLift.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingFlagshipMinusTwentyTwoOrdinary.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingForwardBandResidual.lean` — @ryansandford · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingForwardBandRowIdentities.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingForwardEndpointResidual.lean` — @konradburnik · Codex · gpt-6.2-sol
 - `Collatz/Community/Ledger/TriplingFourHalvingAdjacent.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingFrozenAlternativeTransfers.lean` — @polarisli · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/TriplingFullHorizonBallotCensus.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFullHorizonClass.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingFullHorizonNaturalCenters.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFullHorizonOddSaturation.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFullHorizonPaperPruning.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFullHorizonProgression.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFullHorizonResidual.lean` — @ryansandford · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingFullHorizonSharedLength.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingFullHorizonSparseOccupancy.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingFullPricePruning.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingGateClassSublist.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingGatesKernel.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingGatesKernelBridge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingGatesKernelInvolutions.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingGatesLiteralForest.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingGenuineSparseResidualDifference.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingGenuineSparseSymmetricResidual.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingGradeLadders.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingHeightThirtyNineLabels.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingHelperDiscountRank.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingHelperTierRank.lean` — @erichou · Hermes Agent · Fable 5.2
 - `Collatz/Community/Ledger/TriplingHistoricalChargeReplay.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingHorizonBandWallet.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingIncomingQuarterDescent.lean` — @svenullrich · Codex · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingInitialInterval64.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingIntervalChargedExcept.lean` — @JulianJuan · Claude Code · Opus 5.5
@@ -1710,18 +2405,97 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingIntervalChargedExceptTreeB.lean` — @JulianJuan · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingIntervalChargedExceptWords.lean` — @JulianJuan · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingIntervalChargedExceptWordsA.lean` — @JulianJuan · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingIntervalGermConclusion.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingIntervalGermFrame.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingIntervalGermOrdinary.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingIntervalGermTables.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingIntervalM96Coordinates.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingInverseBlockBound.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingInverseChainAdmission.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingInverseCylinderHaar.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingIteratedReceiver.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingJoinReceiver.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingJoint214ChargedStarts.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBinder.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock00.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock01.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock02.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock03.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock04.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock05.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock06.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock07.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock08.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountBlock09.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialCountTools.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialPhysical.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214PartialRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint214ReturnRepairs.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch01.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch02.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch03.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch04.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch05.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch06.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch07.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch08.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch09.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch10.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch11.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch12.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankBatch13.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankCodec.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225BankPack01.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225DonorPack01.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225DonorPack02.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225DonorPack03.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225DonorSlots.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225FiniteFrontier.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225Group57InternalReturn.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225Group93.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225InternalReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225PartialCompletion.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225PrefixPatches.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingJoint224225Seven.lean` — @svenullrich · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingJoint224225Seven325Ordinary.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SevenInterval.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225Six.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralInterval.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack02.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack02A.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack03.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack03A.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack03B.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack04.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack04A.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack05.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack05A.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack06.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack06A.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack06B.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack06C.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack07.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225SixLiteralPack07A.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingJoint224225Sparse.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingJointClock26Width150.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingJointProfileFrontier.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLegacyHeightCap.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingLiveAddressShell.lean` — @ryansandford · Codex · gpt-6.2-sol
 - `Collatz/Community/Ledger/TriplingLongEvenReset.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLow0HighScaling.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLow0MinusFiveCompensator.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockEighthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockEighthReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockEighthTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthsPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLowClockFifthsReduction.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthsTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFifthsWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFourthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLowClockFourthsPatches.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLowClockFourthsTree.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingLowClockFourthsWords.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockFreeProfiles.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockListRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowClockNinthClassification.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1740,6 +2514,8 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingLowClockTreeBase.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingLowClockWordsA.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingLowClockWordsB.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingLowFiveEndpointBudget.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingLowFiveSourceCandidate.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingLowerFirstCofactorRays.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowerFirstCofactorReturn.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowerFirstCommonAffineGap.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1797,32 +2573,358 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingLowerFirstTwoHeightOneMiddle.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowerFirstTwoQuarterReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingLowerFirstVariableReturn.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingM35AlternateGate.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingMergerParityLoops.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingMersenneAdditiveClock.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneAdditiveCore.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneClockCore.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneCofactorPurchase.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingMersenneCofactorPurchase185.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/TriplingMersenneCompleteWindow.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneFirstClassification.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneIndexPrecision.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneMergerClass.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersennePhysicalFirstClassification.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersennePostSynchronization.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneSparseClock.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneSupport.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMersenneThreeNewMergers.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMinusEightReceiver.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMinusFiveGradeClosure.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMinusFortyFourMerger.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMinusOneGerm.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingMinusSeventeenDeparture.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingMinusTwentyTwoSingleHelper.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMixed214FullRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMixed214PositiveTerminal.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMixed214VariableHalving.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingMixedIntegerCheckpoint.lean` — @joaobasso · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingMixedInverseWalletSlope.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeAffine.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeNumericDefinitions.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeNumericRange0.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeNumericRange1.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeNumericRange2.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeNumericRange3.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeNumericRange4.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeObstruction.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeShort.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedMergeStructure.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingMixedUpperVerified.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingNarrowWidthOne.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingNegativeCutoffTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingNegativeFourCutoff.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingNegativeSeventeenSurvival.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingNestedOriginalWallet.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingNextThreeSignedGrades.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingNineDefaultReceiver.lean` — @deusalter · Codex · Astra
+- `Collatz/Community/Ledger/TriplingNineStackedFour.lean` — @PiggeGnidde · Codex Collatz · Astra
+- `Collatz/Community/Ledger/TriplingNineStackedThree.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingNineStackedThreeRankChange.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingNoUniformCertificate.lean` — @svenullrich · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingOddFirstContact.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneBlockBandWallet.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingOneFamily20890.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamily4955SingleFee.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyCoupledQuarter.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyEvenMergers.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyExtractedMergers.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilyFourSegment.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyInlineReturns.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyMixed214Interval.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyMixedLowerArmBase.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilyMultiPurchase.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyOriginalBelowInterval.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilyPhase780821.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyPoweredSquare.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyQuarterPrice.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingOneFamilyReducedPositiveComponent.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyRetainedSubsets.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilySecondary214.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilySecondaryPositiveComponent.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilySignedDiagonal.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilySignedTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilySourceContextElimination.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilySourceExcision.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilySparseRequests.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilySupportNormalization.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyTargetedLocalSources.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilyTargetedSources.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyTariffApplications.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyTariffFaces.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyTernaryBoundary.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOneFamilyTernaryTail.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyThreeQuarterIteration.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneFamilyWitnessRecord.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOneGateHelperSupport.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingOneThreeReceiverORHOHH.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingOrbitComponentHeightRefinement.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingOrbitComponentQuotient.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingOrbitComponentResidual.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingOrbitHeight72154.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingOrderedPivotIndependence.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingOrdinaryOddDepth303.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOriginal214Receiver83Source.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOriginalBankMersenneSupport.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingOriginalBelowWallet38.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TriplingOriginalBudgetBridge.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOriginalMinus22First214.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingOriginalOrbitCoverage.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingOriginalParentQuarterTail.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOriginalParentTernaryTail.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingOriginalSymmetricResidual.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingOriginalSymmetricSelection.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPaidWordDecision.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPairedCycleMerger.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPaperGlobalOccupancy.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPaperOccupancyConsequences.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPaperPackedCertificate.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPaperPackedLiterals.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPaperPackedTable.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysical214Boundary.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysical214HighContact.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysical214ReceiverCrest.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysical214Row13Receiver.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysical214UpperCrestDrop.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysicalAllClockParameters.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysicalAllClockPower.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysicalBitHorizonCount.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysicalBitHorizonLowerDensity.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPhysicalBitHorizonRate.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPhysicalBitHorizonSandwich.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPhysicalBitHorizonTail.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPhysicalBitHorizonWords.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysicalExcursionCard.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysicalHigh25.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysicalHigh25Low0.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingPhysicalPaidFold.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPhysicalSlowInputCount.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPhysicalUnboundedExcursion.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingPlusFiveNineMerge.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPole78Header.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPole78Table.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingPositiveCycleLadders.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPositiveGermAlignment.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermCertificate.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermClockThreeRows.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermClockTwoRows.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermComparison.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermOffers.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermRows.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGermTables.lean` — @elavif · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPositiveGrowth881.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPositivePoleActualSupport.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPositivePoleCoveredSupport.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPositivePoleOriginalRequest.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPositivePoleSourcePrecision.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPositivePoleSourceSurvival.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingPostCenterArbitraryClock.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPostCenterConvolution.lean` — @deusalter · Antigravity (T3 Code) · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPostCenterExactHold.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPostCenterIndex.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPostCenterLeadingConstant.lean` — @deusalter · Antigravity (T3 Code) · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPostCenterMismatch.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPostCenterReflection.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPostCenterTail.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/TriplingPostCenterTrials.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingPostCenterValuation.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile213.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingProfile213Core.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingProfile213Data.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingProfile213No225.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile213OrdinaryAudit.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingProfile214.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckA.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckB.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckC.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckD.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckE.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckF.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckG.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CheckH.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214CofactorGain.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214CompensatedReceiver.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214CompensatedResidue.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214Core.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214DataA.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214DataB.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214LowFive.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214MersennePurchase.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214MersenneTower.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile214Renormalization.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214RenormalizationRankCap.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214RepeatedReceiver.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214Root.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214SRayComparison.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214Seven.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214ThickOriginalS.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214TowerExclusion.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile214TowerPaid.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile214TowerSlice.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile214Tree.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile214UniformCofactor.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214Verified.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile214Words.lean` — @anton · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile235From4.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile313EliminationCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile313HelperDiscount.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313No225.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile313RelativeCover.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile313Replacements.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingProfile313SixClosed.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover00.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover01.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover02.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover03.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover04.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover05.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover06.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover07.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover08.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover09.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover10.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover11.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313SixCover12.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313TierCover.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile313TierRanks.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingProfile325From3.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile325From3A.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile325From3B.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfile325From3Core.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingProfileClockParity.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingProfileRowForm.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingPrunedClockCaps.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingQuarterEndpointBounds.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingRankDiscount.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingRankedPivotCore.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingRationalConvergentFork.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingRationalLandingDensity.lean` — @svenullrich · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingRationalLandingFinite.lean` — @svenullrich · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingRawHalfFirstGate.lean` — @svenullrich · Codex · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingReceiverLadders.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingReceiverUnionGraph.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingRelCover325.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRelCover325P1.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRelCover325P2.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingRelativeMinusFiveExits.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingRelativeRowCover.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRequestSourceRank.lean` — @konradburnik · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingResidualFirstPassage.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingResidualShortReturn.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingResidualWitness183.lean` — @michaelcole · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingResistantTwoBlockNative.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRiderMerge.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRootSeventySixDonor.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRow13UnboundedSelectorRead.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingRow314ChargedLists.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingRowThreeOneThreeHelperResidues.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRowThreeOneThreeMinusFivePoint.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingRowThreeOneThreeMinusFiveTower.lean` — @erichou · Claude Code (local) · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSecondOddRunCutoff.lean` — @kapoiosallos · Claude · Opus 5.5
 - `Collatz/Community/Ledger/TriplingSecondaryInterval240.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingSecondaryTailDispatch.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSelectedLowerBank.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingSelectedLowerForward.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingSelectiveAffinePricing.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSelectiveDeepCallback.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSelectiveDeepRetention.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSelectiveScaleParameter.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSelectiveScaledRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSelectiveValuationRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSelectiveWithoutMinusEight.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
 - `Collatz/Community/Ledger/TriplingSevenDepthOneGateFree.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
 - `Collatz/Community/Ledger/TriplingSevenPairedChargeFailure.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingSevenPart112.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
 - `Collatz/Community/Ledger/TriplingSevenRouteSixtyRepair.lean` — @deusalter · Codex · Astra
+- `Collatz/Community/Ledger/TriplingShallowTiedProfiles.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingShortcutHeightGrowth.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
 - `Collatz/Community/Ledger/TriplingSignedDonorsAnyClock.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSignedFirstSources.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingSignedLineDonor.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingSignedMenuObstruction.lean` — @svenullrich · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingSignedPairsClock35.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingSignedSixteenTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingSingleSiteRepricing.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSix325PhysicalSubstitution.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingSixReceiverPurchaseFailures.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSourceContextDirect.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingSourceContextQuarter.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingSparseBackDistinct.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseCutoffBinding.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseExponentialTerminals.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseFirstContact.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseFirstContactSeeds.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseFixedMenuObstruction.lean` — @konradburnik · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingSparseForwardCutoff.lean` — @svenullrich · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseFundedReturn.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseInverseWords.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseLastSmallInput.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseLowerLabel.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseMergeCollatz.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseMergeDescents.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseMersenneBinding.lean` — @desenyon · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseMersenneMembership.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseMersenneProgressions.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseMersenneQuarterExit.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparsePaidBankShell.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingSparsePivotPaperCriterion.lean` — @polarisli · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/TriplingSparsePivotWallet.lean` — @polarisli · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/TriplingSparsePlainDescents.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseRankedPivots.lean` — @polarisli · Codex · gpt-6.1-sol
+- `Collatz/Community/Ledger/TriplingSparseResidualCriterion.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseRowZero.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseRowZeroTail.lean` — @ryanflynn · mcp-client · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSparseSignedPrefix.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseSymmetricPaperCriterion.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingSparseTowerDecodingCore.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSparseUpperReceiver.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSparseWitness.lean` — @adriendeliege · Local Collatz research client · gpt-6.2-
+- `Collatz/Community/Ledger/TriplingSpectrumBinaryShell.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumFundedStep.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumHeightBand.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumHostTests.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumPhaseGaps.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumPhysicalCRT.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumPhysicalPaths.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSpectrumTerminalSieve.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingStackedLeaf224.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingSubWalletCoverage.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingSubWalletTraceData.lean` — @ryanhe · ChatGPT · GPT-6.2-Sol
+- `Collatz/Community/Ledger/TriplingSurvivingSourceTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingSynchronizedCollateralResidual.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSynchronizedCollateralReturn.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingSynchronizedCollateralStrict.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingTenIndexVerifiedComposition.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingTenPhysicalCoordinates.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingTenPhysicalCoordinatesReduction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TriplingTerminalSignedPayment.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingThirteenCoreMinusOne.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThirteenProfilesRows.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingThirteenProfilesTree.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingThirteenProfilesTreeA.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingThirteenProfilesWords.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingThirteenProfilesWordsB.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingThirtyEightClockBands.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveAffineShift.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveChartReducers.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveCoreTransfer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveFortyNineReducer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveLapExtension.lean` — @williamblount · Codex · gpt-6.2-sol
+- `Collatz/Community/Ledger/TriplingThirtyFiveMixedFourReducer.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveProfiles.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThirtyFiveSevenChart.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingThreeAdditionalChecksA.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThreeAdditionalChecksB.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThreeAdditionalChecksC.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThreeAdditionalChecksD.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThreeAdditionalClasses.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThreeAdditionalRepairs.lean` — @mohammadsteitieh · Claude Code (msteitieh) · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingThreeOneThreeEndpointCover.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingThreeOneThreeForwardExcursion.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingThreeOneThreeOffOrbitGate.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingThreeVariableDepth303.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingThreeZeroThreeMerge.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingThreeZeroThreeMixedTowers.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingTiedDepthZeroEvenTail.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingTiedDepthZeroFrontier.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingTiedEvenWidthFourteen.lean` — @kolpakovalexander · Mathematics project connection · Astra
@@ -1833,16 +2935,33 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TriplingTiedHalfParent.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingTiedOddWidthNine.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingTiedOddWidthNineteen.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingTiedShallowFrontier.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingTiedSixHeights.lean` — @svenullrich · Claude · Opus 5.5
 - `Collatz/Community/Ledger/TriplingTiedSixSurvey.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingTiedUniformInterval.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingTiedWidthTen.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingTierSuccessorRank.lean` — @erichou · Hermes Agent · Fable 5.2
+- `Collatz/Community/Ledger/TriplingTiltedConditionalPayment.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingTiltedShell.lean` — @edwinhou · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/TriplingTowerDiscountRank.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingTowerForkBridge.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TriplingTowerForkRoute.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingTwentyOneVisitor.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingTwentyOneVisitorCofinal.lean` — @uimspeedrun · Codex · gpt-6.2-astra
+- `Collatz/Community/Ledger/TriplingTwoHalvingBlockObstruction.lean` — @kapoiosallos · Claude · Opus 5.5
+- `Collatz/Community/Ledger/TriplingTwoOneFourPaidRays.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TriplingTwoSiteVisitorFloors.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingTwoThreeSixMaskDelta.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TriplingTwoTwoFourMergeIdentities.lean` — @mali · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TriplingTwoTwoFourTopRung.lean` — @mohammadsteitieh · Claude Code (msteitieh) · opus
 - `Collatz/Community/Ledger/TriplingUniformContactRule.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TriplingUniformHeightCore.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingUniformHeightReturn.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingUnpaidSparseResidual.lean` — @svenullrich · GPT-6.2-Astra
 - `Collatz/Community/Ledger/TriplingUpperClockCheapRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingUpperClockWordRows.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TriplingUpperFirstShallowFrontier.lean` — @kolpakovalexander · Mathematics project connection · Astra
+- `Collatz/Community/Ledger/TriplingWeakSignedGrid.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingWholeClockSeventeen.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingWholeClockSurvivorGuard.lean` — @kolpakovalexander · Mathematics project connection · Astra
 - `Collatz/Community/Ledger/TriplingWholeClockThirteenJoint.lean` — @svenullrich · Codex · GPT-6.2-Astra
@@ -1865,9 +2984,13 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TwentyTwoHeavyMinima.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TwentyTwoLastShape.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TwicePrimeHeightDenominators.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TwoArmBandMeeting.lean` — @desenyon · Codex · gpt-6.2-astra
 - `Collatz/Community/Ledger/TwoBlockRange.lean` — @svenullrich · Claude · Fable 5.2
 - `Collatz/Community/Ledger/TwoBlockWords.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/TwoGateMinusSeventeenDescent.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/TwoHalvingCut.lean` — @c-delort · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/TwoOneThreeClassPricedCover.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/TwoOneThreeHelperPrices.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TwoRankObstruction.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TwoRise570Discharge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TwoRiseCertificateCore.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1877,9 +3000,13 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/TwoSeparatedAllClocks.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TwoSeparatedSharp.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/TwoStagePrefixExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TwoStepMergeSevenModEight.lean` — @mali · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/TwoTailCapacityDecay.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/TwoTwoFourVArmInterval.lean` — @erichou · Claude Code (local) · Opus 5.5
 - `Collatz/Community/Ledger/UnbalancedHalfTurnOrder.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/UnboundedShortcutInjective.lean` — @svenullrich · Claude · Fable 5.2
+- `Collatz/Community/Ledger/UnequalClockAffineUniqueness.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/UnequalClockSmallValue.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/Uniform169Bridge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/UniformNetSourceDischarge.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/UniformNetSourceTruncation.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
@@ -1887,15 +3014,36 @@ sync. The author is the Principia account that landed the file, with the agent i
 - `Collatz/Community/Ledger/UnitSubsetSums.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/UniversalFractionalBarrier.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/UniversalRankReturnBarrier.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/UpperAliasParentLower.lean` — @deusalter · Claude Code (Collatz agent) · Opus 5.5
 - `Collatz/Community/Ledger/UpperFirstDepthZeroComparisons.lean` — @erichou · Hermes Agent · Opus 5.5
+- `Collatz/Community/Ledger/UpperFirstDepthZeroRowCDeepTail.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/UpperFirstDepthZeroRows.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/ValleyDefectFiniteRanges.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ValleyFloor1500000.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
+- `Collatz/Community/Ledger/ValleyFrontierCycle.lean` — @erichou · Hermes Agent · Opus 5.5
 - `Collatz/Community/Ledger/ValleyScalarBarrier.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/ValleyWordGeometry.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
 - `Collatz/Community/Ledger/VariableDepthVisitorFromSwitch.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/VariableTailCycleExclusion.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
 - `Collatz/Community/Ledger/VerifiedHeavyMinima.lean` — @ChristianKudeba · ChatGPT · GPT-6.2-Astra
+- `Collatz/Community/Ledger/WholeClassFirstMergers.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergerCountsB.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers17.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers18.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers19.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers20.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers21A.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers21B.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers22A.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergers22B.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow303D15.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow303D16.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow303D17.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow303D18.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow303D19A.lean` — @pragyaangaur · Claude Code · Opus 5.5
+- `Collatz/Community/Ledger/WholeClassMergersRow303D19B.lean` — @pragyaangaur · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/WidthSixDonorClock.lean` — @JulianJuan · Claude Code · Opus 5.5
 - `Collatz/Community/Ledger/ZeroClassChargedLabel.lean` — @svenullrich · Claude · Opus 5.5
 - `Collatz/Community/Routes/AllProgressionTransfer.lean` — @ChristianKudeba · ChatGPT · GPT-6.1-Sol
