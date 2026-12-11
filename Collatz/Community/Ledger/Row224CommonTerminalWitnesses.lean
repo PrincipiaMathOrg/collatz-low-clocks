@@ -1,0 +1,38 @@
+import Collatz.Community.Ledger.ThreeRowsTwoDonorPhysicalTest
+
+namespace CollatzConjecture.Row224CommonTerminalWitnesses
+
+open Function ThreeRowsTwoDonorPhysicalTest
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 16000000
+
+def B19 : ℕ := 8352506455438665582943254651469079593213388692837617999370664904927695571560323676416580077437738549268
+def Y19 : ℕ := 17598696729154719252950396631901929019445493871328643685916791898448477912094179927264563784560173404217
+def v19 : ℕ := 837198236565042107246703979
+
+theorem witness19 :
+    Remaining [] B19 ∧ B19%4096=20 ∧
+    243*Y19+485=512*B19 ∧
+    0<v19 ∧ 3^177*v19=2^27*Y19+1 ∧ (2^177*v19-1)%9=1 ∧
+    shortcutStep^[9] Y19=B19 ∧
+    shortcutStep^[21] (81*Y19+1)=shortcutStep^[12] (9*B19-1) := by
+  decide +kernel
+
+#print axioms witness19
+
+def B21 : ℕ := 2438668113886470893813008955065395545425201781326834320551624197100372938744176101831352860034800254189588
+def Y21 : ℕ := 5138263680287543611655393353882644112171618568063124165112887197182678784514478041718735244188550329815097
+def v21 : ℕ := 244435446462151257193734993259
+
+theorem witness21 :
+    Remaining [] B21 ∧ B21%4096=20 ∧
+    243*Y21+485=512*B21 ∧
+    0<v21 ∧ 3^177*v21=2^27*Y21+1 ∧ (2^177*v21-1)%9=1 ∧
+    shortcutStep^[9] Y21=B21 ∧
+    shortcutStep^[21] (81*Y21+1)=shortcutStep^[12] (9*B21-1) := by
+  decide +kernel
+
+#print axioms witness21
+
+end CollatzConjecture.Row224CommonTerminalWitnesses
