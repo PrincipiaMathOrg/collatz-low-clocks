@@ -1,0 +1,562 @@
+import Collatz.Community.Ledger.Row314CrossedH2All
+import Collatz.Community.Ledger.Row314ShieldFloor
+import Collatz.Community.Ledger.Row314TwoFamilyIndependentFootprints
+import Collatz.Community.Ledger.Row314ConditionalInteriorCore
+import Collatz.Community.Ledger.Row314CrossedH2NeverKept
+
+/-! Interface for the five crossed Floor cells. The hypothesis is precisely
+25 progressions in t. No emptiness outside this restricted set is required. -/
+namespace CollatzConjecture.Row314BinaryFloor
+open Original54Crossed (B)
+open Row314CrossedH2Kept
+open Row314Floor127PromotionAudit (caller buyer Retained)
+open Row314ShieldFloor (Kept' kept_subset kept_removed_iff)
+set_option maxRecDepth 30000
+set_option maxHeartbeats 10000000
+
+def rows : List (ℕ × ℕ) := [(21731426237, 2972033482752), (43636235124669, 80244904034304), (67525145214909, 240734712102912), (187763257982909, 240734712102912), (504274732400573, 2166612408926208), (1170957816158474, 3043362286338048), (71636905693665546, 82170781731127296), (16572538740922634, 246512345193381888), (68932467866589450, 246512345193381888), (928310670236965130, 2218611106740436992), (1244431601536817, 1521681143169024), (15408177181790001, 41085390865563648), (42514591960174385, 123256172596690944), (94874521085841201, 123256172596690944), (337971860472762161, 1109305553370218496), (159535530560792, 190210142896128), (3671513108630808, 5135673858195456), (6102749139750168, 15407021574586368), (15370906312428824, 15407021574586368), (95129872780807448, 138663194171277312), (334349797394783, 760840571584512), (9933051948140895, 20542695432781824), (48314004986628447, 61628086298345472), (57582162159307103, 61628086298345472), (476295603268585823, 554652776685109248)]
+
+def Cut : Prop := ∀ a d, (a,d) ∈ rows → ∀ k : ℕ,
+  Row314FootRank.Foot (buyer (a+d*k)) ∧ ¬Retained (a+d*k)
+
+theorem drop_row (h : Cut) {q r n a d x y : ℕ} (res : q%n=r%n)
+    (hr : r<n) (mem : (a,d) ∈ rows)
+    (e : x+y*r=36658+82944*a) (s : y*n=82944*d) : ¬Kept' (x+y*q) := by
+  have pin : q = r+n*(q/n) := by
+    rw [Nat.mod_eq_of_lt hr] at res
+    exact (Nat.mod_add_div q n).symm.trans (by rw [res])
+  have hc : x+y*q=caller (a+d*(q/n)) := by
+    calc x+y*q=(x+y*r)+(y*n)*(q/n) := by rw [Nat.add_assoc, Nat.mul_assoc, ←Nat.mul_add, ←pin]
+    _ = caller (a+d*(q/n)) := by
+      rw [e,s]; unfold caller Row314TariffBottom.parent; ring
+  exact (kept_removed_iff.mpr ⟨_, hc, h a d mem (q/n)⟩).2
+
+theorem cell18 (h : Cut) (q : ℕ) : ¬Kept' (B 18 q) := by
+  intro hit
+  have cls : q % 1594323 = 11657 % 1594323 ∨ q % 43046721 = 23408300 % 43046721 ∨ q % 129140163 = 36223310 % 129140163 ∨ q % 129140163 = 100724060 % 129140163 ∨ q % 1162261467 = 270514046 % 1162261467 := by
+    by_contra off
+    exact crossed_not_kept_off_18 q off (kept_subset hit)
+  rcases cls with hq|hq|hq|hq|hq
+  · exact drop_row h (x:=99802137394) (y:=154618822656) (a:=21731426237) (d:=2972033482752)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=99802137394) (y:=154618822656) (a:=43636235124669) (d:=80244904034304)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=99802137394) (y:=154618822656) (a:=67525145214909) (d:=240734712102912)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=99802137394) (y:=154618822656) (a:=187763257982909) (d:=240734712102912)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=99802137394) (y:=154618822656) (a:=504274732400573) (d:=2166612408926208)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+
+theorem cell20 (h : Cut) (q : ℕ) : ¬Kept' (B 20 q) := by
+  intro hit
+  have cls : q % 1594323 = 613428 % 1594323 ∨ q % 43046721 = 37528350 % 43046721 ∨ q % 129140163 = 8681838 % 129140163 ∨ q % 129140163 = 36111579 % 129140163 ∨ q % 1162261467 = 486313134 % 1162261467 := by
+    by_contra off
+    exact crossed_not_kept_off_20 q off (kept_subset hit)
+  rcases cls with hq|hq|hq|hq|hq
+  · exact drop_row h (x:=69595762341682) (y:=158329674399744) (a:=1170957816158474) (d:=3043362286338048)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=69595762341682) (y:=158329674399744) (a:=71636905693665546) (d:=82170781731127296)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=69595762341682) (y:=158329674399744) (a:=16572538740922634) (d:=246512345193381888)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=69595762341682) (y:=158329674399744) (a:=68932467866589450) (d:=246512345193381888)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=69595762341682) (y:=158329674399744) (a:=928310670236965130) (d:=2218611106740436992)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+
+theorem cell28 (h : Cut) (q : ℕ) : ¬Kept' (B 28 q) := by
+  intro hit
+  have cls : q % 1594323 = 1303838 % 1594323 ∨ q % 43046721 = 16143731 % 43046721 ∨ q % 129140163 = 44544149 % 129140163 ∨ q % 129140163 = 99403631 % 129140163 ∨ q % 1162261467 = 354105926 % 1162261467 := by
+    by_contra off
+    exact crossed_not_kept_off_28 q off (kept_subset hit)
+  rcases cls with hq|hq|hq|hq|hq
+  · exact drop_row h (x:=11752863077170) (y:=79164837199872) (a:=1244431601536817) (d:=1521681143169024)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=11752863077170) (y:=79164837199872) (a:=15408177181790001) (d:=41085390865563648)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=11752863077170) (y:=79164837199872) (a:=42514591960174385) (d:=123256172596690944)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=11752863077170) (y:=79164837199872) (a:=94874521085841201) (d:=123256172596690944)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=11752863077170) (y:=79164837199872) (a:=337971860472762161) (d:=1109305553370218496)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+
+theorem cell31 (h : Cut) (q : ℕ) : ¬Kept' (B 31 q) := by
+  intro hit
+  have cls : q % 1594323 = 1337211 % 1594323 ∨ q % 43046721 = 30774267 % 43046721 ∨ q % 129140163 = 51152652 % 129140163 ∨ q % 129140163 = 128837448 % 129140163 ∨ q % 1162261467 = 797369382 % 1162261467 := by
+    by_contra off
+    exact crossed_not_kept_off_31 q off (kept_subset hit)
+  rcases cls with hq|hq|hq|hq|hq
+  · exact drop_row h (x:=3657224613682) (y:=9895604649984) (a:=159535530560792) (d:=190210142896128)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=3657224613682) (y:=9895604649984) (a:=3671513108630808) (d:=5135673858195456)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=3657224613682) (y:=9895604649984) (a:=6102749139750168) (d:=15407021574586368)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=3657224613682) (y:=9895604649984) (a:=15370906312428824) (d:=15407021574586368)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=3657224613682) (y:=9895604649984) (a:=95129872780807448) (d:=138663194171277312)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+
+theorem cell34 (h : Cut) (q : ℕ) : ¬Kept' (B 34 q) := by
+  intro hit
+  have cls : q % 1594323 = 700621 % 1594323 ∨ q % 43046721 = 20814469 % 43046721 ∨ q % 129140163 = 101240827 % 129140163 ∨ q % 129140163 = 120662026 % 129140163 ∨ q % 1162261467 = 998065906 % 1162261467 := by
+    by_contra off
+    exact crossed_not_kept_off_34 q off (kept_subset hit)
+  rcases cls with hq|hq|hq|hq|hq
+  · exact drop_row h (x:=35893207157554) (y:=39582418599936) (a:=334349797394783) (d:=760840571584512)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=35893207157554) (y:=39582418599936) (a:=9933051948140895) (d:=20542695432781824)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=35893207157554) (y:=39582418599936) (a:=48314004986628447) (d:=61628086298345472)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=35893207157554) (y:=39582418599936) (a:=57582162159307103) (d:=61628086298345472)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+  · exact drop_row h (x:=35893207157554) (y:=39582418599936) (a:=476295603268585823) (d:=554652776685109248)
+      hq (by decide) (by decide +kernel) rfl rfl hit
+
+#print axioms cell18
+#print axioms cell20
+#print axioms cell28
+#print axioms cell31
+#print axioms cell34
+end CollatzConjecture.Row314BinaryFloor
+
+namespace CollatzConjecture.Row314BinaryMiss
+open ThreeHeightSixGateCertificates (Form Gate value Avoids)
+open Row314CrossedH2Kept (gateOk gate_hit)
+open Row314TwoFamilyIndependentFootprints (CheapSix Shield)
+open private avoids_at from Collatz.Community.Ledger.ThreeHeightSixGateCertificates
+set_option maxRecDepth 70000
+set_option maxHeartbeats 100000000
+set_option exponentiation.threshold 4096
+
+def buyerCtx : List (ℕ × ℕ) := [(65170, 147456)]
+def callerCtx : List (ℕ × ℕ) := [(409039782706, 1391569403904), (824184461746, 112717121716224), (2936564146, 7739670528), (6070408665026482, 21641687369515008), (81557938, 1146617856), (9764237746, 11609505792), (1019573808740146, 1424967069597696), (44409659398010290, 115422332637413376), (57960447549877348786, 66483263599150104576), (331076939163269554, 4924686192529637376), (6196924847880392626, 22161087866383368192), (41726864255589675442, 99724895398725156864), (645071560676146, 712483534798848), (47196220739766706, 57711166318706688), (8529076287903551410, 11080543933191684096), (3657224613682, 89060441849856), (6050532714601906, 7213895789838336), (2970571396138625458, 4155203974946881536), (548627939125743538, 1385067991648960512), (307071396461312434, 307792887033102336), (2945458, 14155776), (312970137357106, 356241767399424), (4343356146507108274, 5540271966595842048), (1150344331434949042, 1231171548132409344)]
+def edgeCtx : List (ℕ × ℕ × List (ℕ × ℕ × ℕ × ℕ × ℕ × ℕ)) := [(3204429187268242, 438244169232678912, [(1, 0, 3609010, 3359232, 14031830674, 13060694016)]), (6434424686543257234, 11832592569282330624, [(1, 0, 34187698, 30233088, 6230707858, 5509980288)]), (9956987812809686674, 35497777707846991872, [(1, 0, 13184434, 10077696, 21625767442, 16529940864)]), (27686818969127894674, 35497777707846991872, [(1, 0, 2056114, 1119744, 15176431954, 8264970432)]), (74358334940858957458, 319479999370622926848, [(1, 0, 150115762, 90699264, 492454744210, 297538935552)]), (172664755739464007314, 448762029294263205888, [(1, 0, 3609010, 3359232, 14031830674, 13060694016)]), (10563291565965146816146, 12116574790945106558976, [(1, 0, 34187698, 30233088, 6230707858, 5509980288)]), (2443720272581487984274, 36349724372835319676928, [(1, 0, 2056114, 1119744, 15176431954, 8264970432)]), (10164505981735814004370, 36349724372835319676928, [(1, 0, 13184434, 10077696, 21625767442, 16529940864)]), (136884978190461930274450, 327147519355517877092352, [(1, 0, 150115762, 90699264, 492454744210, 297538935552)]), (183498906236212952722, 224381014647131602944, [(1, 0, 3609010, 3359232, 14031830674, 13060694016)]), (2272028174518026452626, 6058287395472553279488, [(1, 0, 34187698, 30233088, 6230707858, 5509980288)]), (6269031672079474179730, 18174862186417659838464, [(1, 0, 2056114, 1119744, 15176431954, 8264970432)]), (13989817381233800199826, 18174862186417659838464, [(1, 0, 13184434, 10077696, 21625767442, 16529940864)]), (49835978657871617277586, 163573759677758938546176, [(1, 0, 150115762, 90699264, 492454744210, 297538935552)]), (23524471194372210322, 28047626830891450368, [(1, 0, 3609010, 3359232, 14031830674, 13060694016)]), (541386636946264489618, 757285924434069159936, [(1, 0, 34187698, 30233088, 6230707858, 5509980288)]), (899886977151000837778, 2271857773302207479808, [(1, 0, 13184434, 10077696, 21625767442, 16529940864)]), (2266532361205504736914, 2271857773302207479808, [(1, 0, 2056114, 1119744, 15176431954, 8264970432)]), (14027470520766743117458, 20446719959719867318272, [(1, 0, 150115762, 90699264, 492454744210, 297538935552)]), (49301883724645187218, 112190507323565801472, [(1, 0, 3609010, 3359232, 14031830674, 13060694016)]), (1464688108065063878290, 3029143697736276639744, [(1, 0, 34187698, 30233088, 6230707858, 5509980288)]), (7124189919308284346002, 9087431093208829919232, [(1, 0, 13184434, 10077696, 21625767442, 16529940864)]), (8490835303362788245138, 9087431093208829919232, [(1, 0, 2056114, 1119744, 15176431954, 8264970432)]), (70232644475572591181458, 81786879838879469273088, [(1, 0, 150115762, 90699264, 492454744210, 297538935552)])]
+
+theorem registered_ok {f : Form} {rs : List Row314FootInterior.Receipt}
+    (h : Row314ConditionalInterior.Registered f rs) :
+    rs.all (fun r => buyerCtx.all (fun p => gateOk p.1 p.2 [] r.gate)) = true := by
+  cases h <;> decide +kernel
+
+theorem used_ok {rs : List Row314FootOne.Ticket}
+    (h : Row314TwoFamilyIndependentOne.Used rs) :
+    rs.all (fun r => callerCtx.all (fun p => gateOk p.1 p.2 [] r.gate)) = true := by
+  cases h <;> decide +kernel
+
+theorem not_direct (t : ℕ) :
+    ¬ Row314RepriceLower.DirectImages (65170 + 147456 * t) := by
+  intro h
+  generalize heq : 65170 + 147456 * t = x at h
+  cases h <;> omega
+
+
+def Within (a s : ℕ) : Prop := ∃ i j o z : ℕ, (i,j) ∈ callerCtx ∧ a=i+j*o ∧ s=j*z
+
+theorem toCtx {a s : ℕ} (h : Within a s) (q : ℕ) :
+    ∃ i j k, (i,j) ∈ callerCtx ∧ a+s*q=i+j*k := by
+  obtain ⟨i,j,o,z,mem,rfl,rfl⟩:=h
+  exact ⟨i,j,o+z*q,mem,by ring⟩
+
+private theorem disjoint {a s b t q w : ℕ} (ctx : (a,s) ∈ callerCtx)
+    (heq : a+s*q=b+t*w)
+    (ok : callerCtx.all (fun p => decide (Avoids p.1 p.2 t (b%t))) = true) : False := by
+  have sep : Avoids a s t (b%t) := of_decide_eq_true (List.all_eq_true.mp ok (a,s) ctx)
+  apply avoids_at sep q
+  rw [heq,Nat.add_mul_mod_self_left]
+
+theorem not_siximages {a s q : ℕ} (ctx : Within a s) :
+    ¬ Row314TwoFamilyLower.SixImages (a + s * q) := by
+  intro h
+  obtain ⟨i,j,k,mem,hk⟩:=toCtx ctx q
+  rw [hk] at h
+  generalize heq : i+j*k = x at h
+  cases h <;> exact disjoint mem heq (by decide +kernel)
+
+theorem not_used {a s q : ℕ} (ctx : Within a s)
+    {rs : List Row314FootOne.Ticket} (used : Row314TwoFamilyIndependentOne.Used rs)
+    {r : Row314FootOne.Ticket} (mem : r ∈ rs) {t : ℕ}
+    (eq : a + s * q = value r.gate.form t) : False := by
+  obtain ⟨i,j,k,mem2,he⟩:=toCtx ctx q
+  rw [he] at eq
+  have all := List.all_eq_true.mp (used_ok used) r mem
+  have ok := List.all_eq_true.mp all (i, j) mem2
+  have hit : (i+j*k) % r.gate.form.slope = r.gate.form.constant % r.gate.form.slope := by
+    rw [eq]; unfold value; exact Nat.add_mul_mod_self_left _ _ _
+  obtain ⟨m, r', mem2, -⟩ := gate_hit ok hit
+  cases mem2
+
+#print axioms not_siximages
+#print axioms not_direct
+#print axioms not_used
+#print axioms registered_ok
+end CollatzConjecture.Row314BinaryMiss
+
+namespace CollatzConjecture.Row314BinaryMiss
+open ThreeHeightSixGateCertificates (Form Gate value Avoids)
+open Row314CrossedH2Kept (gateOk gate_hit)
+open Row314TwoFamilyIndependentFootprints (CheapSix Shield)
+open private avoids_at from Collatz.Community.Ledger.ThreeHeightSixGateCertificates
+set_option maxRecDepth 70000
+set_option maxHeartbeats 100000000
+set_option exponentiation.threshold 4096
+
+theorem carry_ok {f : Form} {gs : List Gate} (h : Row314CarrySix.Book f gs) :
+    gs.all (fun g =>
+      (edgeCtx.all (fun p =>
+        p.2.2.all (fun x =>
+          decide (f = ⟨x.2.2.1, x.2.2.2.1⟩ ∧ g.form = ⟨x.2.2.2.2.1, x.2.2.2.2.2⟩) ||
+          decide (Avoids (p.1 + p.2.1 * x.2.1) (p.2.1 * x.1)
+            g.form.slope (g.form.constant % g.form.slope))))) &&
+      callerCtx.all (fun p => gateOk p.1 p.2 [] g)) = true := by
+  cases h <;> decide +kernel
+
+theorem not_carry_caller {a s q : ℕ} (ctx : Within a s)
+    {f : Form} {gs : List Gate} (book : Row314CarrySix.Book f gs)
+    {g : Gate} (mem : g ∈ gs) {t : ℕ}
+    (eq : a + s * q = value g.form t) : False := by
+  obtain ⟨i,j,k,mem2,he⟩:=toCtx ctx q
+  rw [he] at eq
+  have all := List.all_eq_true.mp (carry_ok book) g mem
+  rw [Bool.and_eq_true] at all
+  have ok := List.all_eq_true.mp all.2 (i, j) mem2
+  have hit : (i+j*k) % g.form.slope = g.form.constant % g.form.slope := by
+    rw [eq]; unfold value; exact Nat.add_mul_mod_self_left _ _ _
+  obtain ⟨m, r, mem2, -⟩ := gate_hit ok hit
+  cases mem2
+
+theorem shield_false {A S B0 Sc fc fs gc gs tau0 T q : ℕ}
+    (ectx : (A, S, [(1, 0, fc, fs, gc, gs)]) ∈ edgeCtx)
+    (w : ℕ) (wEq : A+S*q = 65170+147456*w) (cctx : Within B0 Sc)
+    (h1 : A = gc + gs * tau0) (h2 : S = gs * T)
+    (h3 : B0 = fc + fs * tau0) (h4 : Sc = fs * T) (hgs : 0 < gs)
+    (hdir : ¬ Row314RepriceLower.DirectImages (A + S * q)) :
+    ¬ Shield (A + S * q) := by
+  intro h
+  generalize heq : A + S * q = x at h
+  cases h with
+  | seed old clause =>
+    rw [← heq] at clause
+    rcases clause with direct | ⟨b, cheap, edge⟩
+    · exact hdir direct
+    · obtain ⟨f, gs', book, g, gmem, t, hb, hc⟩ := edge
+      have all := List.all_eq_true.mp (carry_ok book) g gmem
+      rw [Bool.and_eq_true] at all
+      have ectx' := List.all_eq_true.mp all.1 (A, S, [(1, 0, fc, fs, gc, gs)]) ectx
+      have hforce := List.all_eq_true.mp ectx' (1, 0, fc, fs, gc, gs) (by simp)
+      rw [Bool.or_eq_true] at hforce
+      have hfg : f = ⟨fc, fs⟩ ∧ g.form = ⟨gc, gs⟩ := by
+        rcases hforce with hfeq | hmiss
+        · exact of_decide_eq_true hfeq
+        · exfalso
+          have hhit : (A + S * q) % g.form.slope =
+              g.form.constant % g.form.slope := by
+            rw [hc]; unfold value; exact Nat.add_mul_mod_self_left _ _ _
+          have hmiss' : Avoids (A + S * 0) (S * 1) g.form.slope
+              (g.form.constant % g.form.slope) := of_decide_eq_true hmiss
+          simp at hmiss'
+          exact avoids_at hmiss' q hhit
+      have ht : t = tau0 + T * q := by
+        rw [hfg.2] at hc
+        change A + S * q = gc + gs * t at hc
+        have key : gc + gs * t = gc + gs * (tau0 + T * q) := by
+          rw [← hc, h1, h2]; ring
+        exact Nat.eq_of_mul_eq_mul_left hgs (Nat.add_left_cancel key)
+      have hbuy : b = B0 + Sc * q := by
+        rw [hfg.1, ht] at hb
+        change b = fc + fs * (tau0 + T * q) at hb
+        rw [hb, h3, h4]; ring
+      unfold CheapSix at cheap
+      rcases cheap with ticket | ⟨-, a, edge2⟩ | siximages
+      · obtain ⟨-, rs, used, r', rmem, t', eq⟩ := ticket
+        rw [hbuy] at eq
+        exact not_used cctx used rmem eq
+      · obtain ⟨f2, gs2, book2, g2, gmem2, t2, -, eq⟩ := edge2
+        rw [hbuy] at eq
+        exact not_carry_caller cctx book2 gmem2 eq
+      · rw [hbuy] at siximages
+        exact not_siximages cctx siximages
+  | next _ trans =>
+    obtain ⟨-, f, rs, reg, r, rmem, t, -, hc⟩ := trans
+    rw [← heq,wEq] at hc
+    have all := List.all_eq_true.mp (registered_ok reg) r rmem
+    have ok := List.all_eq_true.mp all (65170,147456) (by decide)
+    have hit : (65170+147456*w) % r.gate.form.slope =
+        r.gate.form.constant % r.gate.form.slope := by
+      rw [hc]; unfold value; exact Nat.add_mul_mod_self_left _ _ _
+    obtain ⟨m, r', mem2, -⟩ := gate_hit ok hit
+    cases mem2
+
+
+#print axioms not_carry_caller
+#print axioms shield_false
+end CollatzConjecture.Row314BinaryMiss
+
+namespace CollatzConjecture.Row314BinaryMiss
+open Row314Floor127PromotionAudit (caller buyer Retained)
+open Row314CrossedH2Kept (not_lowC lowCtxC)
+open ThreeHeightSixGateCertificates (Gate value)
+open Row314FootRank (Foot CompanionBook)
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+set_option exponentiation.threshold 4096
+
+def Good (t m : ℕ) : Prop := ∀ k, Foot (buyer (t+m*k)) ∧ ¬Retained (t+m*k)
+
+theorem hit {gs : List Gate} (book : CompanionBook gs)
+    (j : ℕ) (valid : j < gs.length) (g h o z A S : ℕ)
+    (pin : gs[j].form.constant=g ∧ gs[j].form.slope=h)
+    (e : A=g+h*o) (s : S=h*z) (k : ℕ) : Foot (A+S*k) := by
+  refine ⟨_,book,gs[j],List.getElem_mem _,?_⟩
+  rw [pin.1,pin.2,e,s]
+  rw [Nat.add_assoc,Nat.mul_assoc,← Nat.mul_add,Nat.add_mul_mod_self_left]
+
+theorem cutAt (t m A S a d b y r n g h f l o z C D : ℕ)
+    (edge : (A,S,[(1,0,f,l,g,h)]) ∈ edgeCtx)
+    (lo : (b,y) ∈ lowCtxC) (first : Within a d) (second : Within C D)
+    (cert : a=36658+82944*t ∧ d=82944*m ∧ A=65170+147456*t ∧ S=147456*m ∧
+       a=b+y*r ∧ d=y*n ∧ A=g+h*o ∧ S=h*z ∧ C=f+l*o ∧ D=l*z ∧ 0<h)
+    (foot : ∀ k, Foot (A+S*k)) : Good t m := by
+  rintro k
+  obtain ⟨ha,hd,hA,hS,hb,hy,hg,hh,hf,hl,ph⟩:=cert
+  have eq : A+S*k=65170+147456*(t+m*k) := by rw [hA,hS];ring
+  have buy : buyer (t+m*k)=A+S*k := by rw [eq];unfold buyer Row314TariffBottom.parent;ring
+  have cal : caller (t+m*k)=a+d*k := by rw [ha,hd];unfold caller Row314TariffBottom.parent;ring
+  unfold Retained
+  rw [buy,cal]
+  refine ⟨foot k,?_⟩
+  rintro (sc|low|six|five)
+  · exact shield_false edge _ eq second hg hh hf hl ph (by rw [eq];exact not_direct _) sc
+  · have e : a+d*k=b+y*(r+n*k) := by rw [hb,hy];ring
+    rw [e] at low
+    exact not_lowC lo low
+  · obtain ⟨_,_,u,gs,book,w,wm,v,_,e⟩:=six
+    exact not_carry_caller first book wm e
+  · obtain ⟨_,rs,used,w,wm,v,e⟩:=five
+    exact not_used first used wm e
+
+theorem good18_0 : Good 21731426237 2972033482752 :=
+  cutAt 21731426237 2972033482752 3204429187268242 438244169232678912 1802491417838386 246512345193381888 99802137394 154618822656 11657 1594323
+    14031830674 13060694016 3609010 3359232 245348 33554432 824184461746 112717121716224
+    (by decide +kernel) (by decide +kernel)
+    ⟨409039782706,1391569403904,1295,177147,by decide +kernel,rfl,rfl⟩ ⟨824184461746,112717121716224,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of729_54 16 (by decide +kernel) 14031830674 13060694016 245348 33554432 3204429187268242 438244169232678912 (by decide +kernel) rfl rfl)
+
+theorem good18_1 : Good 43636235124669 80244904034304 :=
+  cutAt 43636235124669 80244904034304 6434424686543257234 11832592569282330624 3619363886180582194 6655833320221310976 99802137394 154618822656 23408300 43046721
+    6230707858 5509980288 34187698 30233088 1167776352 2147483648 35305485248522674 64925062108545024
+    (by decide +kernel) (by decide +kernel)
+    ⟨409039782706,1391569403904,2600922,4782969,by decide +kernel,rfl,rfl⟩ ⟨2936564146,7739670528,4561626,8388608,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of6561_858 12 (by decide +kernel) 6230707858 5509980288 1167776352 2147483648 6434424686543257234 11832592569282330624 (by decide +kernel) rfl rfl)
+
+theorem good18_2 : Good 67525145214909 240734712102912 :=
+  cutAt 67525145214909 240734712102912 9956987812809686674 35497777707846991872 5600805644705448754 19967499960663932928 99802137394 154618822656 36223310 129140163
+    21625767442 16529940864 13184434 10077696 602360763 2147483648 6070408665026482 21641687369515008
+    (by decide +kernel) (by decide +kernel)
+    ⟨409039782706,1391569403904,4024812,14348907,by decide +kernel,rfl,rfl⟩ ⟨6070408665026482,21641687369515008,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of2187_674 6 (by decide +kernel) 21625767442 16529940864 602360763 2147483648 9956987812809686674 35497777707846991872 (by decide +kernel) rfl rfl)
+
+theorem good18_3 : Good 187763257982909 240734712102912 :=
+  cutAt 187763257982909 240734712102912 27686818969127894674 35497777707846991872 15573835670134440754 19967499960663932928 99802137394 154618822656 100724060 129140163
+    15176431954 8264970432 2056114 1119744 3349899335 4294967296 3751029683026354 4809263859892224
+    (by decide +kernel) (by decide +kernel)
+    ⟨409039782706,1391569403904,11191562,14348907,by decide +kernel,rfl,rfl⟩ ⟨81557938,1146617856,3271386,4194304,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of243_203 4 (by decide +kernel) 15176431954 8264970432 3349899335 4294967296 27686818969127894674 35497777707846991872 (by decide +kernel) rfl rfl)
+
+theorem good18_4 : Good 504274732400573 2166612408926208 :=
+  cutAt 504274732400573 2166612408926208 74358334940858957458 319479999370622926848 41826563404233163570 179707499645975396352 99802137394 154618822656 270514046 1162261467
+    492454744210 297538935552 150115762 90699264 249911274 1073741824 22666768767218098 97387593162817536
+    (by decide +kernel) (by decide +kernel)
+    ⟨409039782706,1391569403904,30057116,129140163,by decide +kernel,rfl,rfl⟩ ⟨9764237746,11609505792,1952431,8388608,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of19683_12894 7 (by decide +kernel) 492454744210 297538935552 249911274 1073741824 74358334940858957458 319479999370622926848 (by decide +kernel) rfl rfl)
+
+theorem good20_0 : Good 1170957816158474 3043362286338048 :=
+  cutAt 1170957816158474 3043362286338048 172664755739464007314 448762029294263205888 97123925103448504114 252428641478023053312 69595762341682 158329674399744 613428 1594323
+    14031830674 13060694016 3609010 3359232 13220182290 34359738368 44409659398010290 115422332637413376
+    (by decide +kernel) (by decide +kernel)
+    ⟨1019573808740146,1424967069597696,68158,177147,by decide +kernel,rfl,rfl⟩ ⟨44409659398010290,115422332637413376,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of729_54 16 (by decide +kernel) 14031830674 13060694016 13220182290 34359738368 172664755739464007314 448762029294263205888 (by decide +kernel) rfl rfl)
+
+theorem good20_1 : Good 71636905693665546 82170781731127296 :=
+  cutAt 71636905693665546 82170781731127296 10563291565965146816146 12116574790945106558976 5941851505855395084082 6815573319906622439424 69595762341682 158329674399744 37528350 43046721
+    6230707858 5509980288 34187698 30233088 1917119665376 2199023255552 57960447549877348786 66483263599150104576
+    (by decide +kernel) (by decide +kernel)
+    ⟨1019573808740146,1424967069597696,4169816,4782969,by decide +kernel,rfl,rfl⟩ ⟨57960447549877348786,66483263599150104576,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of6561_858 12 (by decide +kernel) 6230707858 5509980288 1917119665376 2199023255552 10563291565965146816146 12116574790945106558976 (by decide +kernel) rfl rfl)
+
+theorem good20_2 : Good 16572538740922634 246512345193381888 :=
+  cutAt 16572538740922634 246512345193381888 2443720272581487984274 36349724372835319676928 1374592653327086991154 20446719959719867318272 69595762341682 158329674399744 8681838 129140163
+    15176431954 8264970432 2056114 1119744 295671992135 4398046511104 331076939163269554 4924686192529637376
+    (by decide +kernel) (by decide +kernel)
+    ⟨1019573808740146,1424967069597696,964648,14348907,by decide +kernel,rfl,rfl⟩ ⟨331076939163269554,4924686192529637376,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of243_203 4 (by decide +kernel) 15176431954 8264970432 295671992135 4398046511104 2443720272581487984274 36349724372835319676928 (by decide +kernel) rfl rfl)
+
+theorem good20_3 : Good 68932467866589450 246512345193381888 :=
+  cutAt 68932467866589450 246512345193381888 10164505981735814004370 36349724372835319676928 5717534614726395377458 20446719959719867318272 69595762341682 158329674399744 36111579 129140163
+    21625767442 16529940864 13184434 10077696 614914842427 2199023255552 6196924847880392626 22161087866383368192
+    (by decide +kernel) (by decide +kernel)
+    ⟨1019573808740146,1424967069597696,4012397,14348907,by decide +kernel,rfl,rfl⟩ ⟨6196924847880392626,22161087866383368192,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of2187_674 6 (by decide +kernel) 21625767442 16529940864 614914842427 2199023255552 10164505981735814004370 36349724372835319676928 (by decide +kernel) rfl rfl)
+
+theorem good20_4 : Good 928310670236965130 2218611106740436992 :=
+  cutAt 928310670236965130 2218611106740436992 136884978190461930274450 327147519355517877092352 76997800232134835779378 184020479637478805864448 69595762341682 158329674399744 486313134 1162261467
+    492454744210 297538935552 150115762 90699264 460057363370 1099511627776 41726864255589675442 99724895398725156864
+    (by decide +kernel) (by decide +kernel)
+    ⟨1019573808740146,1424967069597696,54034792,129140163,by decide +kernel,rfl,rfl⟩ ⟨41726864255589675442,99724895398725156864,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of19683_12894 7 (by decide +kernel) 492454744210 297538935552 460057363370 1099511627776 136884978190461930274450 327147519355517877092352 (by decide +kernel) rfl rfl)
+
+theorem good28_0 : Good 1244431601536817 1521681143169024 :=
+  cutAt 1244431601536817 1521681143169024 183498906236212952722 224381014647131602944 103218134757869785906 126214320739011526656 11752863077170 79164837199872 1303838 1594323
+    14031830674 13060694016 3609010 3359232 14049705628 17179869184 47196220739766706 57711166318706688
+    (by decide +kernel) (by decide +kernel)
+    ⟨645071560676146,712483534798848,144870,177147,by decide +kernel,rfl,rfl⟩ ⟨47196220739766706,57711166318706688,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of729_54 16 (by decide +kernel) 14031830674 13060694016 14049705628 17179869184 183498906236212952722 224381014647131602944 (by decide +kernel) rfl rfl)
+
+theorem good28_1 : Good 15408177181790001 41085390865563648 :=
+  cutAt 15408177181790001 41085390865563648 2272028174518026452626 6058287395472553279488 1278015848166389879602 3407786659953311219712 11752863077170 79164837199872 16143731 43046721
+    6230707858 5509980288 34187698 30233088 412347786336 1099511627776 12466546910935673266 33241631799575052288
+    (by decide +kernel) (by decide +kernel)
+    ⟨645071560676146,712483534798848,1793747,4782969,by decide +kernel,rfl,rfl⟩ ⟨2936564146,7739670528,1610733540,4294967296,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of6561_858 12 (by decide +kernel) 6230707858 5509980288 412347786336 1099511627776 2272028174518026452626 6058287395472553279488 (by decide +kernel) rfl rfl)
+
+theorem good28_2 : Good 42514591960174385 123256172596690944 :=
+  cutAt 42514591960174385 123256172596690944 6269031672079474179730 18174862186417659838464 3526330315544704226098 10223359979859933659136 11752863077170 79164837199872 44544149 129140163
+    15176431954 8264970432 2056114 1119744 758506243143 2199023255552 849332814723971506 2462343096264818688
+    (by decide +kernel) (by decide +kernel)
+    ⟨645071560676146,712483534798848,4949349,14348907,by decide +kernel,rfl,rfl⟩ ⟨81557938,1146617856,740728753,2147483648,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of243_203 4 (by decide +kernel) 15176431954 8264970432 758506243143 2199023255552 6269031672079474179730 18174862186417659838464 (by decide +kernel) rfl rfl)
+
+theorem good28_3 : Good 94874521085841201 123256172596690944 :=
+  cutAt 94874521085841201 123256172596690944 13989817381233800199826 18174862186417659838464 7869272276944012612402 10223359979859933659136 11752863077170 79164837199872 99403631 129140163
+    21625767442 16529940864 13184434 10077696 846331967931 1099511627776 8529076287903551410 11080543933191684096
+    (by decide +kernel) (by decide +kernel)
+    ⟨645071560676146,712483534798848,11044847,14348907,by decide +kernel,rfl,rfl⟩ ⟨8529076287903551410,11080543933191684096,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of2187_674 6 (by decide +kernel) 21625767442 16529940864 846331967931 1099511627776 13989817381233800199826 18174862186417659838464 (by decide +kernel) rfl rfl)
+
+theorem good28_4 : Good 337971860472762161 1109305553370218496 :=
+  cutAt 337971860472762161 1109305553370218496 49835978657871617277586 163573759677758938546176 28032737995052784718642 92010239818739402932224 11752863077170 79164837199872 354105926 1162261467
+    492454744210 297538935552 150115762 90699264 167493973738 549755813888 15191580142622044594 49862447699362578432
+    (by decide +kernel) (by decide +kernel)
+    ⟨645071560676146,712483534798848,39345102,129140163,by decide +kernel,rfl,rfl⟩ ⟨9764237746,11609505792,1308546669,4294967296,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of19683_12894 7 (by decide +kernel) 492454744210 297538935552 167493973738 549755813888 49835978657871617277586 163573759677758938546176 (by decide +kernel) rfl rfl)
+
+theorem good31_0 : Good 159535530560792 190210142896128 :=
+  cutAt 159535530560792 190210142896128 23524471194372210322 28047626830891450368 13232515046834368306 15776790092376440832 3657224613682 9895604649984 1337211 1594323
+    14031830674 13060694016 3609010 3359232 1801165478 2147483648 6050532714601906 7213895789838336
+    (by decide +kernel) (by decide +kernel)
+    ⟨3657224613682,89060441849856,148579,177147,by decide +kernel,rfl,rfl⟩ ⟨6050532714601906,7213895789838336,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of729_54 16 (by decide +kernel) 14031830674 13060694016 1801165478 2147483648 23524471194372210322 28047626830891450368 (by decide +kernel) rfl rfl)
+
+theorem good31_1 : Good 3671513108630808 5135673858195456 :=
+  cutAt 3671513108630808 5135673858195456 541386636946264489618 757285924434069159936 304529983282273775410 425973332494163902464 3657224613682 9895604649984 30774267 43046721
+    6230707858 5509980288 34187698 30233088 98255639520 137438953472 2970571396138625458 4155203974946881536
+    (by decide +kernel) (by decide +kernel)
+    ⟨3657224613682,89060441849856,3419363,4782969,by decide +kernel,rfl,rfl⟩ ⟨2970571396138625458,4155203974946881536,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of6561_858 12 (by decide +kernel) 6230707858 5509980288 98255639520 137438953472 541386636946264489618 757285924434069159936 (by decide +kernel) rfl rfl)
+
+theorem good31_2 : Good 6102749139750168 15407021574586368 :=
+  cutAt 6102749139750168 15407021574586368 899886977151000837778 2271857773302207479808 506186424647437971250 1277919997482491707392 3657224613682 9895604649984 51152652 129140163
+    21625767442 16529940864 13184434 10077696 54439818299 137438953472 548627939125743538 1385067991648960512
+    (by decide +kernel) (by decide +kernel)
+    ⟨3657224613682,89060441849856,5683628,14348907,by decide +kernel,rfl,rfl⟩ ⟨548627939125743538,1385067991648960512,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of2187_674 6 (by decide +kernel) 21625767442 16529940864 54439818299 137438953472 899886977151000837778 2271857773302207479808 (by decide +kernel) rfl rfl)
+
+theorem good31_3 : Good 15370906312428824 15407021574586368 :=
+  cutAt 15370906312428824 15407021574586368 2266532361205504736914 2271857773302207479808 1274924453178096414514 1277919997482491707392 3657224613682 9895604649984 128837448 129140163
+    15176431954 8264970432 2056114 1119744 274233571655 274877906944 307071396461312434 307792887033102336
+    (by decide +kernel) (by decide +kernel)
+    ⟨3657224613682,89060441849856,14315272,14348907,by decide +kernel,rfl,rfl⟩ ⟨307071396461312434,307792887033102336,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of243_203 4 (by decide +kernel) 15176431954 8264970432 274233571655 274877906944 2266532361205504736914 2271857773302207479808 (by decide +kernel) rfl rfl)
+
+theorem good31_4 : Good 95129872780807448 138663194171277312 :=
+  cutAt 95129872780807448 138663194171277312 14027470520766743117458 20446719959719867318272 7890452167931293003570 11501279977342425366528 3657224613682 9895604649984 797369382 1162261467
+    492454744210 297538935552 150115762 90699264 47144991274 68719476736 4276016009988338098 6232805962420322304
+    (by decide +kernel) (by decide +kernel)
+    ⟨3657224613682,89060441849856,88596598,129140163,by decide +kernel,rfl,rfl⟩ ⟨2945458,14155776,302068640390,440301256704,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of19683_12894 7 (by decide +kernel) 492454744210 297538935552 47144991274 68719476736 14027470520766743117458 20446719959719867318272 (by decide +kernel) rfl rfl)
+
+theorem good34_0 : Good 334349797394783 760840571584512 :=
+  cutAt 334349797394783 760840571584512 49301883724645187218 112190507323565801472 27732309595112917810 63107160369505763328 35893207157554 39582418599936 700621 1594323
+    14031830674 13060694016 3609010 3359232 3774828784 8589934592 12680525649342898 28855583159353344
+    (by decide +kernel) (by decide +kernel)
+    ⟨312970137357106,356241767399424,77846,177147,by decide +kernel,rfl,rfl⟩ ⟨2945458,14155776,895784565,2038431744,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of729_54 16 (by decide +kernel) 14031830674 13060694016 3774828784 8589934592 49301883724645187218 112190507323565801472 (by decide +kernel) rfl rfl)
+
+theorem good34_1 : Good 9933051948140895 20542695432781824 :=
+  cutAt 9933051948140895 20542695432781824 1464688108065063878290 3029143697736276639744 823887060786598431538 1703893329976655609856 35893207157554 39582418599936 20814469 43046721
+    6230707858 5509980288 34187698 30233088 265824564064 549755813888 8036697437942737330 16620815899787526144
+    (by decide +kernel) (by decide +kernel)
+    ⟨312970137357106,356241767399424,2312718,4782969,by decide +kernel,rfl,rfl⟩ ⟨2936564146,7739670528,1038377203,2147483648,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of6561_858 12 (by decide +kernel) 6230707858 5509980288 265824564064 549755813888 1464688108065063878290 3029143697736276639744 (by decide +kernel) rfl rfl)
+
+theorem good34_2 : Good 48314004986628447 61628086298345472 :=
+  cutAt 48314004986628447 61628086298345472 7124189919308284346002 9087431093208829919232 4007356829610909944626 5111679989929966829568 35893207157554 39582418599936 101240827 129140163
+    21625767442 16529940864 13184434 10077696 430987017915 549755813888 4343356146507108274 5540271966595842048
+    (by decide +kernel) (by decide +kernel)
+    ⟨312970137357106,356241767399424,11248980,14348907,by decide +kernel,rfl,rfl⟩ ⟨4343356146507108274,5540271966595842048,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of2187_674 6 (by decide +kernel) 21625767442 16529940864 430987017915 549755813888 7124189919308284346002 9087431093208829919232 (by decide +kernel) rfl rfl)
+
+theorem good34_3 : Good 57582162159307103 61628086298345472 :=
+  cutAt 57582162159307103 61628086298345472 8490835303362788245138 9087431093208829919232 4776094858141568387890 5111679989929966829568 35893207157554 39582418599936 120662026 129140163
+    15176431954 8264970432 2056114 1119744 1027327970887 1099511627776 1150344331434949042 1231171548132409344
+    (by decide +kernel) (by decide +kernel)
+    ⟨312970137357106,356241767399424,13406891,14348907,by decide +kernel,rfl,rfl⟩ ⟨1150344331434949042,1231171548132409344,0,1,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of243_203 4 (by decide +kernel) 15176431954 8264970432 1027327970887 1099511627776 8490835303362788245138 9087431093208829919232 (by decide +kernel) rfl rfl)
+
+theorem good34_4 : Good 476295603268585823 554652776685109248 :=
+  cutAt 476295603268585823 554652776685109248 70232644475572591181458 81786879838879469273088 39505862517509582539570 46005119909369701466112 35893207157554 39582418599936 998065906 1162261467
+    492454744210 297538935552 150115762 90699264 236045223274 274877906944 21409128021817586098 24931223849681289216
+    (by decide +kernel) (by decide +kernel)
+    ⟨312970137357106,356241767399424,110896211,129140163,by decide +kernel,rfl,rfl⟩ ⟨9764237746,11609505792,1844103306,2147483648,by decide +kernel,rfl,rfl⟩ (by decide +kernel)
+    (hit .of19683_12894 7 (by decide +kernel) 492454744210 297538935552 236045223274 274877906944 70232644475572591181458 81786879838879469273088 (by decide +kernel) rfl rfl)
+
+theorem cut : Row314BinaryFloor.Cut := by
+  intro t m mem
+  simp only [Row314BinaryFloor.rows,List.mem_cons,List.not_mem_nil,or_false,Prod.mk.injEq] at mem
+  rcases mem with ⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩|⟨rfl,rfl⟩
+  · exact good18_0
+  · exact good18_1
+  · exact good18_2
+  · exact good18_3
+  · exact good18_4
+  · exact good20_0
+  · exact good20_1
+  · exact good20_2
+  · exact good20_3
+  · exact good20_4
+  · exact good28_0
+  · exact good28_1
+  · exact good28_2
+  · exact good28_3
+  · exact good28_4
+  · exact good31_0
+  · exact good31_1
+  · exact good31_2
+  · exact good31_3
+  · exact good31_4
+  · exact good34_0
+  · exact good34_1
+  · exact good34_2
+  · exact good34_3
+  · exact good34_4
+#print axioms cut
+end CollatzConjecture.Row314BinaryMiss
+
+namespace CollatzConjecture.Row314BinaryFloor
+open Row314ShieldFloor (Kept')
+open Original54Crossed (B)
+
+theorem five_excluded (v : Fin 36) (q : ℕ)
+    (hv : v=18 ∨ v=20 ∨ v=28 ∨ v=31 ∨ v=34) : ¬Kept' (B v q) := by
+  have h := Row314BinaryMiss.cut
+  rcases hv with rfl|rfl|rfl|rfl|rfl
+  · exact cell18 h q
+  · exact cell20 h q
+  · exact cell28 h q
+  · exact cell31 h q
+  · exact cell34 h q
+
+#print axioms five_excluded
+end CollatzConjecture.Row314BinaryFloor
