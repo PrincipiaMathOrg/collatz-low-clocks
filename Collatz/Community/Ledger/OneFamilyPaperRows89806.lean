@@ -1,0 +1,24 @@
+import Collatz.Community.Ledger.OneFamilyPaperSourceAdapter
+
+/-! Pieces of the paper residue tree for SourceRule paperRequests, replayed by
+the landed source-aware checker on the canonical decoded table `paperTable`
+(cursor = canonical request index): subtrees at address (row) 89806 (123,384). -/
+namespace CollatzConjecture.OneFamilyPaperRows89806
+open OneFamilyPaperSourceAdapter
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-- Subtree at tree address 89806, row (123,384): 299 leaves, 403 comparisons. -/
+theorem walk_89806 : OneFamilySparseTreeWalk.walk
+    (OneFamilySparseIndexedTree.leaf OneFamilyReduction.grammar paperTable
+      OneFamilyReduction.wordStream)
+    OneFamilyReduction.treeStream 64 (1+4*89806) 123 384
+    0xaab1555938f2700aa989bf2aa526f24de153d2a7854ec086c9892a7154fca9f098f92a8254e4a9895e92bc04304aac95512a9257c086551712ad2558a8ad5142a2554444dec0003a4489d3139e274000000000000000138d55520001d23ba4500004df400044ea7dd0fb9c0002a832640aa0000044e67dc8fb8c0000000863913940003ee254e60001d1f9310261e4c989929324263c4c7498e131526284c4c95a92b425664a9495212a325704adc95b138c27164e289c1938227024dd09b99372270c4e149c2137726ec4dd49c49388270e4c6098b931626464c88990931b26344c6495d92ba25724ac895892b025444a8495011c2238046fc8d791ae235a46988d291a4235246a08d391be237a46ec8d611ab2354081c8d991b253e4a7c00003ee1000113922718000745000008da0208237208288db11b1040c46c14f7a9ec53d4a828929aa08540ca815501123f247848e49213a2c00000001d153a320000a81c92829ff746000000003a2e249249209239238246e48d8926124b2494493c927124d248c49149221235246848cc8f011df041c08348ef11dd53ee08314fa91dc23b6082c00011da23b247608eb91d623aa47488e791cc239247188e1944f289851255ac3a83000050fdd40ba7d74fe0000000000056aaad515a9944628865100a1f143d287802140438083010203c4a08140f281c5025f76000089d6fbac0002b4801e001fc011ab225640ac7958b13c756284f189e293c45618ac295842b1c5634ac615892b10561c01ec03e8079 = some (0, 0) := by
+  decide +kernel
+
+theorem row_89806 {P : ℕ → Prop} (L : OneFamilyReduction.Laws P) : PaperRow P 123 384 :=
+  paperRow_of_atRow paperTable_inPaper (OneFamilySparseIndexedTree.checked_row L walk_89806)
+
+#print axioms row_89806
+
+end CollatzConjecture.OneFamilyPaperRows89806
