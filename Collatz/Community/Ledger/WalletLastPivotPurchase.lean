@@ -1,0 +1,58 @@
+import Collatz.Community.Ledger.WalletAffineUnitChain
+namespace CollatzConjecture.WalletLastPivotPurchase
+open AffineMergeChecker (Aff)
+private def D : ℤ :=7625597484987
+private def Z : ℤ := -4818891674779
+local notation "T" => shortcutStep
+def O : Aff :=⟨23186861362,36691771392⟩
+def advance : ℕ→Aff→Aff
+  | 0,f=>f
+  | n+1,f=>advance n f.step
+private theorem steps (n : ℕ) (f : Aff) : advance n f=Aff.step^[n] f :=by
+  induction n generalizing f with
+  | zero=>rfl
+  | succ n ih=>exact ih f.step
+def verified (i j : ℕ) (x y : Aff) := decide (2^i∣x.s ∧ 2^j∣y.s ∧ advance i x=advance j y)
+theorem approach {i j : ℕ} {x y : Aff} (proof : verified i j x y=true) (t : ℕ) :
+    T^[i] (x.eval t)=T^[j] (y.eval t) :=by
+  obtain ⟨a,b,same⟩:=of_decide_eq_true proof
+  rw [steps,steps] at same
+  rw [←WalletAffineUnitChain.eval_steps x i a,←WalletAffineUnitChain.eval_steps y j b,same]
+set_option maxRecDepth 12000
+set_option maxHeartbeats 4000000
+set_option exponentiation.threshold 4096
+namespace physical
+def depth : ℕ :=223
+def r : ℕ :=2058442731593231704070682864516010827544297774397415663546206732127
+def owner : Aff :=⟨75527910131142873620248091474153178008052110691364366082437405443998452772146,494604099925801795686229969167969637646682532155773268660729953565050809614336⟩
+def f : Aff :=⟨62152390920464758583408142768088510595841846828453614310037832480887662011698,407012815740250424569049047604183011326899318500147516554393327102430871027712⟩
+theorem chart (t : ℕ) : owner.eval t=O.eval (r+2^depth*t) :=by
+  change 75527910131142873620248091474153178008052110691364366082437405443998452772146+494604099925801795686229969167969637646682532155773268660729953565050809614336*t=23186861362+36691771392*(r+2^depth*t)
+  rw [Nat.mul_add,←Nat.mul_assoc];unfold r depth;ring_nf
+theorem pivot : Z=D*r+2^depth*(-1164457475441:ℤ) :=by decide +kernel
+theorem lower : verified 163 112 owner f=true :=by decide_cbv
+theorem upper : verified 247 196 owner.nine f.nine=true :=by decide_cbv
+theorem margin (t : ℕ) : f.eval t<owner.eval t :=by
+  change 62152390920464758583408142768088510595841846828453614310037832480887662011698+407012815740250424569049047604183011326899318500147516554393327102430871027712*t<75527910131142873620248091474153178008052110691364366082437405443998452772146+494604099925801795686229969167969637646682532155773268660729953565050809614336*t
+  omega
+#print axioms lower
+#print axioms upper
+end physical
+namespace foot
+def depth : ℕ :=165
+def r : ℕ :=39725088026073893008284152428059295359048935751519
+def owner : Aff :=⟨1457583848379779817559429283066833391534830109135654051605810,1716002686911333853813608933569395806501981419630355434962944⟩
+def f : Aff :=⟨15527402602642572082028732134068652824576225042395060347626885682,18280296270095745779629656955367987722476926653970185121597227008⟩
+theorem chart (t : ℕ) : owner.eval t=O.eval (r+2^depth*t) :=by
+  change 1457583848379779817559429283066833391534830109135654051605810+1716002686911333853813608933569395806501981419630355434962944*t=23186861362+36691771392*(r+2^depth*t)
+  rw [Nat.mul_add,←Nat.mul_assoc];unfold r depth;ring_nf
+theorem pivot : Z=D*r+2^depth*(-6477232123901:ℤ) :=by decide +kernel
+theorem lower : verified 105 74 owner f=true :=by decide_cbv
+theorem upper : verified 189 158 owner.nine f.nine=true :=by decide_cbv
+theorem margin (t : ℕ) : f.eval t<2^65*owner.eval t :=by
+  change 15527402602642572082028732134068652824576225042395060347626885682+18280296270095745779629656955367987722476926653970185121597227008*t<2^65*(1457583848379779817559429283066833391534830109135654051605810+1716002686911333853813608933569395806501981419630355434962944*t)
+  rw [Nat.mul_add,←Nat.mul_assoc];omega
+#print axioms lower
+#print axioms upper
+end foot
+end CollatzConjecture.WalletLastPivotPurchase
