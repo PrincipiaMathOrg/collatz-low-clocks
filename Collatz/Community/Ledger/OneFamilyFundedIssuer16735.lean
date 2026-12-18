@@ -1,0 +1,79 @@
+import Collatz.Community.Ledger.OneFamilyIssuerPayment
+
+namespace CollatzConjecture.OneFamilyFundedIssuer16735
+open TriplingMersenneSupport TriplingOneFamilySparseRequests TriplingPaperOccupancyCensus
+open OneFamilyChainEndToEnd OneFamilySparseIssuerLabels OneFamilyIssuerPayment
+set_option maxRecDepth 100000
+set_option maxHeartbeats 6000000
+
+def filing16735 : Filing := ⟨5962879,2985984,65130549130,32614907904⟩
+
+private def donor16736 : RequestRay := ⟨5962879,2985984,37691290,18874368⟩
+
+private theorem member16736 : donor16736 ∈ paperRequests :=
+  member numericGroup16 (numericGroup16[5]'(by decide))
+    (List.mem_of_getElem? (i:=16) (show verifiedPackedGroups[16]? = some numericGroup16 from rfl))
+    (List.getElem_mem (n:=5) (by decide)) donor16736 30 (by decide +kernel)
+
+theorem paths16735 (j : ℕ) : Paths filing16735 j := by
+  let B := buyer filing16735 j
+  let N := issuer filing16735 j
+  have up : 9*B-1=(586174942169+293534171136*j) := by dsimp[B,buyer,filing16735];omega
+
+  have arm0_0 : Evidence B N (65130549130+32614907904*j) (572436467+286654464*j) := contact B N 65130549130 32614907904 10 572436467 286654464 j (by decide +kernel)
+
+  have arm0_1 : Evidence B N (339221609+169869312*j) (572436467+286654464*j) := contact B N 339221609 169869312 4 572436467 286654464 j (by decide +kernel)
+
+  have arm0_2 : Evidence B N (37691290+18874368*j) (339221609+169869312*j) := by
+    have step := earlier filing16735 donor16736 j member16736 (by decide +kernel)
+    have target : 9*parent donor16736 j-1=(339221609+169869312*j) := by dsimp[parent,donor16736];omega
+    rw [target] at step
+    exact step
+
+  have arm0_3 : Evidence B N (37691290+18874368*j) (314449+157464*j) := contact B N 37691290 18874368 18 314449 157464 j (by decide +kernel)
+
+  have arm0_4 : Evidence B N (314449+157464*j) 1 := interval filing16735 314449 157464 j (by decide) (by decide) (by decide)
+
+  have arm1_0 : Evidence B N (586174942169+293534171136*j) (45280619+22674816*j) := contact B N 586174942169 293534171136 20 45280619 22674816 j (by decide +kernel)
+
+  have arm1_1 : Evidence B N (5962879+2985984*j) (45280619+22674816*j) := contact B N 5962879 2985984 5 45280619 22674816 j (by decide +kernel)
+
+  apply Or.inl
+  change _ ∧ Evidence B N (9*B-1) _
+  rw [up]
+  exact ⟨((((arm0_0.join arm0_1.flip).join arm0_2.flip).join arm0_3).join arm0_4),(arm1_0.join arm1_1.flip)⟩
+
+def receipts16735 : List Receipt := [
+  ⟨415532,12,0,24,53731794943,68719476736,(1240777866367,1586874322944)⟩,
+  ⟨557468,14,1,28,64075759615,549755813888,(2496894737087,21422803359744)⟩,
+  ⟨3734013,14,0,27,429188743167,549755813888,(11149709036671,14281868906496)⟩,
+  ⟨8717785,15,0,29,1336033214463,2199023255552,(26031172488319,42845606719488)⟩,
+  ⟨9119391,15,0,29,1397580824575,2199023255552,(27230361578623,42845606719488)⟩,
+  ⟨9320194,15,0,29,1428354629631,2199023255552,(27829956123775,42845606719488)⟩,
+  ⟨10926618,15,2,31,1674545070079,2199023255552,(73410103091231,96402615118848)⟩,
+  ⟨1844536,17,0,32,251273150463,17592186044416,(5507760946303,385610460475392)⟩,
+  ⟨17197458,17,1,33,2342732955647,17592186044416,(77027010587327,578415690713088)⟩,
+  ⟨32550380,17,9,41,4434192760831,17592186044416,(1245499744236806,4941387170271576)⟩,
+  ⟨44288848,17,0,32,6033271685119,17592186044416,(132245797469311,385610460475392)⟩,
+  ⟨102086082,17,0,32,13906730024959,17592186044416,(304827413437567,385610460475392)⟩,
+  ⟨111569770,17,9,41,15198650367999,17592186044416,(4269078086388086,4941387170271576)⟩,
+  ⟨49030692,19,0,35,5937094983679,140737488355328,(146404867783807,3470494144278528)⟩,
+  ⟨500117649,19,0,35,60558922481663,140737488355328,(1493343303994495,3470494144278528)⟩,
+  ⟨586813500,19,0,35,71056866934783,140737488355328,(1752215727946879,3470494144278528)⟩,
+  ⟨679378585,19,0,35,82265513132031,140737488355328,(2028613590715519,3470494144278528)⟩,
+  ⟨858639521,19,0,35,103972103782399,140737488355328,(2563883877436543,3470494144278528)⟩,
+  ⟨945335372,19,0,35,114470048235519,140737488355328,(2822756301388927,3470494144278528)⟩,
+  ⟨2779825349,20,0,37,448809668706303,562949953421312,(8300514020871295,10411482432835584)⟩,
+  ⟨3317608157,20,0,37,535636031307775,562949953421312,(9906324881034367,10411482432835584)⟩]
+
+theorem checked16735 : receipts16735.all (checked filing16735)=true := by decide +kernel
+
+theorem original16735 (k : ℕ) (hit : ∃ c ∈ receipts16735, reads c k)
+    {P : ℕ → Prop} (inv : ∀ z,P z ↔ P (shortcutStep z))
+    (live : drops (issuer filing16735 k) (Nat.size (issuer filing16735 k)) (issuer filing16735 k)=false)
+    (below : TriplingAgreementBelowWith V P (buyer filing16735 k)) : Q P (buyer filing16735 k) := by
+  obtain ⟨c,mem,readout⟩ := hit
+  exact OneFamilyIssuerPayment.original filing16735 paths16735 c (List.all_eq_true.mp checked16735 c mem) k readout inv live below
+#print axioms original16735
+
+end CollatzConjecture.OneFamilyFundedIssuer16735
