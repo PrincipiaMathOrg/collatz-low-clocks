@@ -1,0 +1,289 @@
+import Collatz.Community.Ledger.Ray29RowsIndex
+import Collatz.Community.Ledger.Ray29SecondCompact
+
+/-! A closed SHA-256 computation. All words use Nat truncated to 32 bits.
+The least significant limb holds the first word in a working register,
+the most significant byte holds the first byte of a message block. -/
+namespace CollatzConjecture.RayBookDigest
+set_option maxRecDepth 60000
+set_option maxHeartbeats 60000000
+set_option Elab.async false
+set_option exponentiation.threshold 256000
+def initial : ℕ := 0x5be0cd191f83d9ab9b05688c510e527fa54ff53a3c6ef372bb67ae856a09e667
+def constants : ℕ := 0xc67178f2bef9a3f7a4506ceb90befffa8cc7020884c8781478a5636f748f82ee682e6ff35b9cca4f4ed8aa4a391c0cb334b0bcb52748774c1e376c0819a4c116106aa070f40e3585d6990624d192e819c76c51a3c24b8b70a81a664ba2bfe8a192722c8581c2c92e766a0abb650a735453380d134d2c6dfc2e1b213827b70a851429296706ca6351d5a79147c6e00bf3bf597fc7b00327c8a831c66d983e515276f988da5cb0a9dc4a7484aa2de92c6f240ca1cc0fc19dc6efbe4786e49b69c1c19bf1749bdc06a780deb1fe72be5d74550c7dc3243185be12835b01d807aa98ab1c5ed5923f82a459f111f13956c25be9b5dba5b5c0fbcf71374491428a2f98
+def low (x : ℕ) := x % 4294967296
+def limb (x i : ℕ) := low (x >>> (32*i))
+def rot (x n : ℕ) := (x >>> n) ||| low (x <<< (32-n))
+def smallA (x : ℕ) := rot x 7 ^^^ rot x 18 ^^^ (x >>> 3)
+def smallB (x : ℕ) := rot x 17 ^^^ rot x 19 ^^^ (x >>> 10)
+def bigA (x : ℕ) := rot x 2 ^^^ rot x 13 ^^^ rot x 22
+def bigB (x : ℕ) := rot x 6 ^^^ rot x 11 ^^^ rot x 25
+def majority (x y z : ℕ) := (x &&& y) ^^^ (x &&& z) ^^^ (y &&& z)
+def choose (x y z : ℕ) := (x &&& y) ^^^ ((x ^^^ 4294967295) &&& z)
+def advance (w : ℕ) :=
+  let y:= low (smallB (limb w 1) + limb w 6 + smallA (limb w 14) + limb w 15)
+  ((w <<< 32) % (2^512)) + y
+def round (h k w : ℕ) :=
+  let a:= low h
+  let e:= limb h 4
+  let t:= low (limb h 7 + bigB e + choose e (limb h 5) (limb h 6) + k + w)
+  let u:= bigA a + majority a (limb h 1) (limb h 2)
+  let l:= ((h % (2^96)) <<< 32) + low (t+u)
+  let r:= (((h >>> 128) % (2^96)) <<< 32) + low (limb h 3 + t)
+  (r <<< 128) + l
+
+def loop : ℕ → ℕ → ℕ → ℕ
+  | 0,h,_ => h
+  | j+1,h,w =>
+    let s:= if j<48 then advance w else w
+    let x:= if j<48 then low s else limb s (j-48)
+    loop j (round h (limb constants (63-j)) x) s
+
+def blend (h k : ℕ) : ℕ :=
+  (List.range 8).foldl (fun a i => a + (low (limb h i+limb k i) <<< (32*i))) 0
+
+def compress (h msg : ℕ) := blend h (loop 64 h msg)
+def digest (h : ℕ) := (List.range 8).foldl (fun a i => (a <<< 32) + limb h i) 0
+def update (input H i : ℕ) := compress H ((input >>> (512*i)) % (2^512))
+theorem abc : digest (compress initial ((0x61626380 <<< 480) + 24)) =
+  0xba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad := by decide +kernel
+
+noncomputable section
+open Row314FootInterior (Receipt)
+open Row314JointInterior (PathData)
+open Ray29SecondFast (get)
+open NativeUpperPathAPI (Form)
+def interior {rs : List Receipt} (_ : PathData rs) (i : ℕ) : ℕ × ℕ :=
+  if h : i < rs.length then
+    (rs[i].gate.form.constant,rs[i].gate.form.slope)
+  else (0,0)
+
+/-- The compressed stock codes in row order, 24 bits per row. -/
+def packed : ℕ := 0x8207c38007067e08857e08417e08047e08007e06067c68817c67867c67477c670a7c67057c668b7c66857c664a7c654b7c65097c648a7c619a7c55097c548a7c45097c448a7c348a7c26417c25097c248a7c18007c16417c15ca7c15097c148a7c08437c08417c08037c08007c07867c07497c07477c070a7c07057c068b7c06857c064f7c06417c05ca7c054b7c05097c048a7c019a7a58c07a57027a48007a47027a46407a41527a31527a21527a11527a08007809c17809817809437809407809037809017809007808837808457808437807c578078b7807887807867807067807027806c97806c678068f78068578068378064878064578060b78059378054f78050f7804d478044f78040f7803d978035b7802d47800557727067726877726417725c477250977234c77164177150976f50976b64176b5c476b50976a64176a5c476a50976978176950976934c76878176850976834c76764176650976578176564176470676450976378576364176350976264176234c76164176150976134c76084576078576078176070676064176050976034c74e50a74678374668574558b74548f74464974458b74450a74448f74064974050a74048f720a017209c37209c27209827209457209417208c17208407208047207c97207817207077205097204d37204197203977203517027c57027c37027467027097027017026c97025137020617017c37017467017097017017016c97016817014137013977008447007c57007c37007467007097007017006c97006c57006817005137004137003977000616f77816f77476f76876f75846f75476f74c36f65476f56876f24c36f17816f17476f15476f14c36f07016f04c36ef7016ef5476ef4c36ee6876ee6846ee4c36ee4146ed5846ed4c36ed4146ec4c36e44c36e36876e35846e34c36e06876e05846e04c36e04146c78426c78416c77c76c77046c76cb6c760a6c75106c28426c17806c16c16c160a6c08816c08426c08416c07c76c07806c06c16c060a6c05106a09036a08846a08826a08416a08016a07cb6a07026a06886a060a6a06096a05c96a058d6a05576a048a6809806808056807c168078468078368070b6806cd6806c568064768060568058d6805896648016622c56457c36456c464560864558a6447816446c26443cc6437816436c26426c56407816406ca6406c46406c264068a64064a6406086405ce64054762184162180562180162148b62141560a74160a68560a50a60468560350a5e19015e18855e18455e18045e17c35e17485e16cb5c46005ab6c35ab3885a73885a53885a33885a23885a138858388056074d56068b54488354488254488154474554468d54460d5247c35247845245cf52454b52420d5235cf52354b52320d52248e5217c35217845008835007855007075006c95006c350068a50068950064950048d4e17004e150f4c36854c26854c16854aa7804aa5484aa4c54a95484a94c54a75484a45484a35484a34c54a25484a24c54a15484a14c54a0a014a0a004a05484a04c54805c746380046378146374546374146370746370146354f46270746270146170744280144274344180144174342774942768142764b42750d4267034266814256814236814226814216814038c040378540364b40350e40278540178540150e3f47813f47403f46cf3f46003f44c23f14c23f07813f04c23ec7813eb7403eb4c23ea7403ea4c23e97403e94c23e86003e84c23e74c23e67403e57813e57403e54c23e47403e44c23e34c23e24c23e17403e14c23e07813e07403e04c23c16c33b38823b37853b36823b36093b358b3b340d3b26823b240d3b06823af58b3ae58b3aa7c13aa6493a96493a96093a940d3a840d3a740d3a640d3a36823a340d3a06493817073813d436094336070036068534380334380134378634364834360a34360734359134358834280134260a34164834160a3237c03237833237033236463227833217033009453008c13008843008053007c330078430074030071030070c30068630068130055530045430039730038e2e88832e88432e88422e87c52e87482e87442e87092e87032e86c42e86c32e85c12e85892e78422e77482e77092e77032e76c42e75c12e65c12e56c42e18432e18422e17092c86442c76442c76092c07452c06892c06442c06092c03cf2af6c32af6452af6432af4cf2af21b2ad6452ad6432ad4cf2ad21b2ac6c32ac21b2ab6452ab4cf2aa6432a96432a46c82a36c32a36432a321b2a16452a121b2897802897452896c12894912892112887802887452886c12847802842112837802834912826c12824912808022806c12805512802112626472616472449812449432449402448452448012447c12446c02446072445c42445832444092438012437c12436c02435c42435832434092426072425c42425832416072415c42415832409432409052408462408452408042407c32407012406c42406072405c42405832405502404902404882403d624039122974520a74020a64d20a60320a5c120a54c2096032046032036032017402015c120154c1e47831e47001e45c81d07031d05c71d04cc1d04451d030c1cf30c1cb4cc1cb30c1ca30c1c97011c94cc1c94451c930c1c86811c830c1c430c1c36811c330c1c27011c26811c25c71c24cc1c24451c17011c16811c14cc1c130c1c07031c07011c06811c04cc1c04c81c04451c030c1ae3081ae19b1ad3081ac3081ab3081aa6431aa3081aa19b1a96481a96431a94ca1a919b1a819b1a619b1a56431a46431a16431a14ca1809811808c71808051808001807ca1807c61807c41807851807841807411806841805d11805511802991697c31697861696051694071684071626051624071616051614071467851466c314668014660b1464cb1463d11456c31456801454cb1453d114478514468014460b1427821417821237c01237031236021234111226021224111216021207cb1207c11207c01207011206021204111037c01037021033531033191027c01027021023531023191017c51017021013d21013190e89010e88c10e88810e87c50e87030e86800e86480e84d30e76800e68810e67c50e38810e37030e36800e28c10e27030e26800e260d0e19010e18c10e17080e17030e168b0e16800e16480e160d0e14d30c57c20c57c10c57050c56870c56440c55850c55440c54150c540e0c45850c45440c37c10c37810c33d50c27810c18430c17c10c17810c16870c14150ac9c10ac9420ac8c40ac8c10ac8c00ac8820ac8800ac8460ac8400ac7c30ac7c10ac7810ac7800ac7470ac7440ac7400ac7070ac6c90ac68d0ac6870ac6840ac60e0ac5d00ac5cf0ac5c50ac5510ac5130ac4c20ac3930ac35d0ac2d90ac2550ab8c10ab8c00ab8820ab8800ab8400ab7c30ab7c10ab7810ab7470ab7400ab6c90ab60e0ab5d00ab5cf0ab5c50ab5510ab5130ab3930ab35d0ab2d90ab2550aa8800aa7810aa7800aa6c20aa6840aa4c20a84c20a77810a76840a74c20a64c20a34c20a14c20837410835c50835470827410825c50825470817410815c50815470657c50655c50645c50635c50625c50615c50457010456c20455c90455c704558a0454ca04544a0446c20445c90445c704444a0436c20435c90435c704344a0425c90425c704258a04244a0418830418810417050417010415c90415c704158a02560302558602550f0253c50245860243c50235860227c102260302258602250f0219810219410219030218440218050217c50217c102158602150f0213c50158c30158c10158c00157c20157c101574501574001570201570001568b01568501568001564b0156430156090155c301558d01554801550b01548d01548701544d01541201534e01534b0152520147450147400146800145c301454801450b01448d01444d01441201434e01434b01425201370201368501368001364301354801350b01348d01348701344d01341201334e01334b0127400127020127000126800125c301244d01234e01234b0122520116800115c301154801148701144d01134e0105c301048701044d01034e00f68000f5c300f48700f44d00f34e00e8c300e8c000e7c900e7c200e7c100e68000e64b00e44d00e41200e34e00d68000d5c300d48700c48700a48700964300948d00848700834b0075c300748700734b00648700634b00570000548700534e0052520047000046090045c300458d00454800448700444d00434e00434b0042520038c30038c100374500374000370200370000368b0036850036430036090035c300358d00354800350b00348d00348700344d00334e00334b0032520029410028c10028c00027c700274700268f00264c0026090025c300254800250b00234b0017c100174500174000168500168300168000164b0016090015c300150b00148700144d00134e00134b001252
+
+/-- Each name is a length and its big-endian ASCII bytes, followed by its gate. -/
+def book (k i : ℕ) : (ℕ × ℕ) × (ℕ × ℕ) :=
+  if k=0 then ((10,0x62343630385f31323032),interior .b4608_1202Path i) else
+  if k=1 then ((10,0x62343630385f32373338),interior .b4608_2738Path i) else
+  if k=2 then ((10,0x6231333832345f313738),interior .b13824_178Path i) else
+  if k=3 then ((12,0x6231333832345f3130393330),interior .b13824_10930Path i) else
+  if k=4 then ((12,0x6231333832345f3132343636),interior .b13824_12466Path i) else
+  if k=5 then ((12,0x6231333832345f3131343432),interior .b13824_11442Path i) else
+  if k=6 then ((12,0x6231333832345f3132393738),interior .b13824_12978Path i) else
+  if k=7 then ((11,0x6231333832345f34323734),interior .b13824_4274Path i) else
+  if k=8 then ((11,0x6231333832345f38383832),interior .b13824_8882Path i) else
+  if k=9 then ((12,0x6234313437325f3138363130),interior .b41472_18610Path i) else
+  if k=10 then ((11,0x6234313437325f39333934),interior .b41472_9394Path i) else
+  if k=11 then ((12,0x6234313437325f3233323138),interior .b41472_23218Path i) else
+  if k=12 then ((12,0x6234313437325f3337303432),interior .b41472_37042Path i) else
+  if k=13 then ((11,0x6234313437325f31373134),interior .b41472_1714Path i) else
+  if k=14 then ((12,0x6234313437325f3135353338),interior .b41472_15538Path i) else
+  if k=15 then ((12,0x6234313437325f3137303734),interior .b41472_17074Path i) else
+  if k=16 then ((12,0x6234313437325f3231363832),interior .b41472_21682Path i) else
+  if k=17 then ((12,0x6234313437325f3335353036),interior .b41472_35506Path i) else
+  if k=18 then ((12,0x6234313437325f3238333338),interior .b41472_28338Path i) else
+  if k=19 then ((12,0x6234313437325f3136303530),interior .b41472_16050Path i) else
+  if k=20 then ((12,0x6234313437325f3239383734),interior .b41472_29874Path i) else
+  if k=21 then ((11,0x6234313437325f36383334),interior .b41472_6834Path i) else
+  if k=22 then ((11,0x6234313437325f33373632),interior .b41472_3762Path i) else
+  if k=23 then ((12,0x6234313437325f3137353836),interior .b41472_17586Path i) else
+  if k=24 then ((12,0x6234313437325f3232313934),interior .b41472_22194Path i) else
+  if k=25 then ((12,0x6234313437325f3133343930),interior .b41472_13490Path i) else
+  if k=26 then ((12,0x6234313437325f3431313338),interior .b41472_41138Path i) else
+  if k=27 then ((13,0x623132343431365f3436323538),interior .b124416_46258Path i) else
+  if k=28 then ((14,0x623132343431365f313135333738),interior .b124416_115378Path i) else
+  if k=29 then ((12,0x623132343431365f36333232),interior .b124416_6322Path i) else
+  if k=30 then ((13,0x623132343431365f3230313436),interior .b124416_20146Path i) else
+  if k=31 then ((14,0x623132343431365f313033303930),interior .b124416_103090Path i) else
+  if k=32 then ((13,0x623132343431365f3333393730),interior .b124416_33970Path i) else
+  if k=33 then ((13,0x623132343431365f3434373232),interior .b124416_44722Path i) else
+  if k=34 then ((13,0x623132343431365f3836313934),interior .b124416_86194Path i) else
+  if k=35 then ((14,0x623132343431365f313133383432),interior .b124416_113842Path i) else
+  if k=36 then ((13,0x623132343431365f3432313632),interior .b124416_42162Path i) else
+  if k=37 then ((13,0x623132343431365f3630353934),interior .b124416_60594Path i) else
+  if k=38 then ((13,0x623132343431365f3332393436),interior .b124416_32946Path i) else
+  if k=39 then ((13,0x623132343431365f3531333738),interior .b124416_51378Path i) else
+  if k=40 then ((13,0x623132343431365f3233373330),interior .b124416_23730Path i) else
+  if k=41 then ((13,0x623132343431365f3635323032),interior .b124416_65202Path i) else
+  if k=42 then ((14,0x623132343431365f313036363734),interior .b124416_106674Path i) else
+  if k=43 then ((13,0x623132343431365f3337353534),interior .b124416_37554Path i) else
+  if k=44 then ((13,0x623132343431365f3739303236),interior .b124416_79026Path i) else
+  if k=45 then ((13,0x623132343431365f3230363538),interior .b124416_20658Path i) else
+  if k=46 then ((14,0x623132343431365f313033363032),interior .b124416_103602Path i) else
+  if k=47 then ((13,0x623132343431365f3735393534),interior .b124416_75954Path i) else
+  if k=48 then ((13,0x623132343431365f3331343130),interior .b124416_31410Path i) else
+  if k=49 then ((12,0x623132343431365f38333730),interior .b124416_8370Path i) else
+  if k=50 then ((10,0x6234313437325f313030),interior .b41472_100Path i) else
+  if k=51 then ((11,0x6234313437325f39333136),interior .b41472_9316Path i) else
+  if k=52 then ((12,0x6234313437325f3233313430),interior .b41472_23140Path i) else
+  if k=53 then ((11,0x6234313437325f32343034),interior .b41472_2404Path i) else
+  if k=54 then ((12,0x6234313437325f3330303532),interior .b41472_30052Path i) else
+  if k=55 then ((12,0x6234313437325f3334363630),interior .b41472_34660Path i) else
+  if k=56 then ((12,0x6234313437325f3139363834),interior .b41472_19684Path i) else
+  if k=57 then ((12,0x6234313437325f3333353038),interior .b41472_33508Path i) else
+  if k=58 then ((12,0x6234313437325f3130343638),interior .b41472_10468Path i) else
+  if k=59 then ((12,0x6234313437325f3331323034),interior .b41472_31204Path i) else
+  if k=60 then ((12,0x6234313437325f3132373732),interior .b41472_12772Path i) else
+  if k=61 then ((12,0x6234313437325f3236353936),interior .b41472_26596Path i) else
+  if k=62 then ((12,0x6234313437325f3430343230),interior .b41472_40420Path i) else
+  if k=63 then ((5,0x6761746530),(31129325362, 19327352832)) else
+  if k=64 then ((5,0x6761746531),(102956847922, 57982058496)) else
+  if k=65 then ((5,0x6761746535),(14296163122, 9663676416)) else
+  ((0,0x0),(0,0))
+
+def code (i : ℕ) := (packed >>> (24*i)) % 16777216
+def page (z : ℕ) := z >>> 17
+def row (z : ℕ) := (z >>> 12) % 32
+def twos (z : ℕ) := (z >>> 6) % 64
+def threes (z : ℕ) := (z >>> 1) % 32
+def offset (z : ℕ) := z % 2
+
+/-- One decimal field and a final separator, all fields below 100. -/
+def field (h v sep : ℕ) :=
+  let t := if v<10 then h else 256*h+48+v/10
+  256*(256*t+48+v%10)+sep
+
+def appendRow (h i : ℕ) :=
+  let z:=code i
+  let name:=(book (page z) (row z)).1
+  let a:=((h <<< (8*name.1))+name.2)*256+32
+  field (field (field (field a (row z) 32) (twos z) 32) (threes z) 32) (offset z) 10
+
+/-- The first byte is in the highest nonzero position. Row text never starts with NUL. -/
+def rowBytes (i : ℕ) : ℕ × ℕ :=
+  if i<1069 then
+    let v:=appendRow 0 i
+    let z:=code i
+    let width:=fun t : ℕ => if t<10 then 1 else 2
+    ((book (page z) (row z)).1.1 + 6 + width (row z) + width (twos z) + width (threes z),v)
+  else (0,0)
+
+def cat (a b : ℕ × ℕ) : ℕ × ℕ :=
+  (a.1+b.1,(a.2 <<< (8*b.1))+b.2)
+def group : ℕ → ℕ → ℕ × ℕ
+  | 0,k => rowBytes k
+  | d+1,k => cat (group d (2*k)) (group d (2*k+1))
+def message := (group 11 0).2
+
+/-- Select one of the translations immediately below or above the buyer ratio. -/
+def decode (z : ℕ) : ℕ × ℕ :=
+  let (x,m) := (book (page z) (row z)).2
+  let s:=m * 2^(twos z) * 3^(threes z)
+  let a:=s * 5004055690642 / 2972033482752
+  (a + offset z*m - (a+m-x%m)%m,s)
+
+def agrees (i : ℕ) : Prop :=
+  let f:=get i
+  decode (code i) = (f.a,f.s) ∧ f.s % 2^f.e = 0 ∧ (f.s/2^f.e)%2=1
+instance (i : ℕ) : Decidable (agrees i) := by unfold agrees; dsimp only; infer_instance
+
+theorem replay : (List.range 1069).all (fun i=>decide (agrees i)) = true := by decide +kernel
+theorem indexed {i : ℕ} (hi : i < 1069) : agrees i :=
+  of_decide_eq_true (List.all_eq_true.mp replay i (List.mem_range.mpr hi))
+
+
+theorem pool_entry {i : ℕ} (hi : i < 1069) :
+    ∃ h : i < Ray29SecondPool.pool.size,
+      let f := Ray29SecondPool.pool[i]
+      decode (code i) = (f.a,f.s) ∧ f.s % 2^f.e = 0 ∧ (f.s/2^f.e)%2=1 := by
+  obtain ⟨h,e⟩:=Ray29SecondFast.indexed Ray29SecondPaths.agree_bank i (by simpa using hi)
+  have asList : Ray29SecondPool.pool =
+      (Ray29SecondPool.stock.map Ray29SecondPool.Entry.form).toArray := rfl
+  rw [asList]
+  refine ⟨by simpa using h,?_⟩
+  simp only [List.getElem_toArray]
+  rw [e,Nat.zero_add]
+  exact indexed hi
+
+theorem message_size : (group 11 0).1 = 23365 ∧ 2^(8*23364) ≤ message ∧ message < 2^(8*23365) := by decide +kernel
+
+/-- SHA-256 padding, with the length recorded in bits. -/
+def blocks (bytes : ℕ) := (bytes+72)/64
+/-- Chain full blocks as each group arrives. Keep (total byte count,
+chaining register, remaining bytes in big-endian order). -/
+abbrev Stream := ℕ × ℕ × ℕ
+def feed (s : Stream) (bytes : ℕ × ℕ) : Stream :=
+  let width:=s.1%64 + bytes.1
+  let v:=(s.2.2 <<< (8*bytes.1))+bytes.2
+  let tailBits:=8*(width%64)
+  let n:=width/64
+  let h:=(List.range n).foldl (fun h i=>update (v >>> tailBits) h (n-1-i)) s.2.1
+  (s.1+bytes.1,h,v%(2^tailBits))
+
+def finish (s : Stream) : ℕ :=
+  let r:=s.1%64
+  let n:=blocks r
+  let v:=((2*s.2.2+1) <<< (512*n-(8*r+1)))+8*s.1
+  digest ((List.range n).foldl (fun h i=>update v h (n-1-i)) s.2.1)
+
+def stream : ℕ → Stream
+  | 0 => (0,initial,0)
+  | i+1 => feed (stream i) (group 6 i)
+
+theorem abc_stream : finish (feed (0,initial,0) (3,0x616263)) =
+  0xba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad := by decide +kernel
+
+theorem batch1 : stream 1 = (1276,0x150398581b71384311a1d53045f94c5d815e59d876733d0471a6b2fc9c9c5775,0x62343630385f313230322036203133203520310a62343630385f313230322036203138203320310a62343630385f313230322037203133203520310a) := by
+  rw [show stream 1 = feed (stream 0) (group 6 0) from rfl]
+  decide +kernel
+theorem batch2 : stream 2 = (2612,0x29556bfa39882f69c7b32691eac5b59a245ffc25d355cb86a7a25a39f55bf19a,0x3230203137203620310a62343630385f31323032203230203138203620310a62343630385f31323032203230203230203520310a) := by
+  rw [show stream 2 = feed (stream 1) (group 6 1) from rfl,batch1]
+  decide +kernel
+theorem batch3 : stream 3 = (3922,0xd42bdc78b1c09a34951a38b80295c3cb24ef8128ecc372c4f78c9df9e8318320,0x333832345f3137382033203137203520300a) := by
+  rw [show stream 3 = feed (stream 2) (group 6 2) from rfl,batch2]
+  decide +kernel
+theorem batch4 : stream 4 = (5332,0xec40a289636a90dbfa7b0204ca0a9e8393ec3e619223a69094e395bc0959c0de,0x3832345f3131343432203132203920313020310a) := by
+  rw [show stream 4 = feed (stream 3) (group 6 3) from rfl,batch3]
+  decide +kernel
+theorem batch5 : stream 5 = (6763,0x31d1d71f37a33caafb8cfea72483ca6a5c340fe0e22b44f98cf02f75e492a7a2,0xa6231333832345f343237342032203238203120310a6231333832345f343237342032203335203020310a) := by
+  rw [show stream 5 = feed (stream 4) (group 6 4) from rfl,batch4]
+  decide +kernel
+theorem batch6 : stream 6 = (8134,0xb84491d2491137ce73c656a27574984cddfd18759eafcf2e9612caa9d27443f3,0x20313220310a) := by
+  rw [show stream 6 = feed (stream 5) (group 6 5) from rfl,batch5]
+  decide +kernel
+theorem batch7 : stream 7 = (9540,0xbbc12c92b19ea2be4b0c627bdcc2afe4005557c86960196a2d1f7dcf79d6739d,0x3320310a) := by
+  rw [show stream 7 = feed (stream 6) (group 6 6) from rfl,batch6]
+  decide +kernel
+theorem batch8 : stream 8 = (10954,0xd43b66221aacdc69e3b9584e5213be2f6bf0b1d81c924ff9d5a7d12a54ddc62c,0x2033203138203820310a) := by
+  rw [show stream 8 = feed (stream 7) (group 6 7) from rfl,batch7]
+  decide +kernel
+theorem batch9 : stream 9 = (12345,0xe5352e2dc2011e23c48ceb729d1905774a809ff50c28fb8fb4205b2b79e162d1,0x3538362038203333203120310a6234313437325f31373538362038203334203120310a6234313437325f32323139342030203134203720300a) := by
+  rw [show stream 9 = feed (stream 8) (group 6 8) from rfl,batch8]
+  decide +kernel
+theorem batch10 : stream 10 = (13786,0x17bdc0aa1f259e1971a6f90fe39f55974d3c64eeeebd4abe93e75b498ca82db6,0x310a623132343431365f3130333039302031203139203120300a) := by
+  rw [show stream 10 = feed (stream 9) (group 6 9) from rfl,batch9]
+  decide +kernel
+theorem batch11 : stream 11 = (15308,0x538af527c359c94a3220d2526279993a3671eacef72724b62239b51faac3ace5,0x39342031203139203220310a) := by
+  rw [show stream 11 = feed (stream 10) (group 6 10) from rfl,batch10]
+  decide +kernel
+theorem batch12 : stream 12 = (16791,0x5f9acaad1b3e4fb24955cfe4cafc78e90dcc4c04304f7680c6846180b1a6c90d,0x3132343431365f3331343130203130203230203520300a) := by
+  rw [show stream 12 = feed (stream 11) (group 6 11) from rfl,batch11]
+  decide +kernel
+theorem batch13 : stream 13 = (18151,0x6590be3134f03b3ba577140f0a30c8b74e1f84d37e8d88c21c65ba20366c33b,0x325f33303035322031203234203520300a6234313437325f33303035322031203237203020310a) := by
+  rw [show stream 13 = feed (stream 12) (group 6 12) from rfl,batch12]
+  decide +kernel
+theorem batch14 : stream 14 = (19590,0x41ccd4b6b5cd61e751071bca4fcf54b95f6f7610c083c161b199ed32009cfdc,0x31203120310a) := by
+  rw [show stream 14 = feed (stream 13) (group 6 13) from rfl,batch13]
+  decide +kernel
+theorem batch15 : stream 15 = (21001,0xdeb5487f6937a248e7005e0edee0227f705d47cbcc335396cb22f4785a062c2a,0x39203330203020310a) := by
+  rw [show stream 15 = feed (stream 14) (group 6 14) from rfl,batch14]
+  decide +kernel
+theorem batch16 : stream 16 = (22424,0xbf0935853be12fb2f92c2c93c0db0caabd661421991b625b66c43f7ba5d67c24,0x310a6234313437325f34303432302030203233203520300a) := by
+  rw [show stream 16 = feed (stream 15) (group 6 15) from rfl,batch15]
+  decide +kernel
+theorem batch17 : stream 17 = (23365,0x87a800cbfdf987bda73997c48d729f5bf01f984308f25691f66e5d27c30eac55,0x203120310a) := by
+  rw [show stream 17 = feed (stream 16) (group 6 16) from rfl,batch16]
+  decide +kernel
+
+theorem digest_ok : (stream 17).1=23365 ∧
+    finish (stream 17) = 0x8c8f1f71db189a6cfe82aeacb82e473dd788255fd6afd97eb9929b89315b3a57 := by
+  rw [batch17]
+  decide +kernel
+#print axioms pool_entry
+#print axioms abc_stream
+#print axioms message_size
+#print axioms replay
+#print axioms indexed
+#print axioms digest_ok
+end
+end CollatzConjecture.RayBookDigest
