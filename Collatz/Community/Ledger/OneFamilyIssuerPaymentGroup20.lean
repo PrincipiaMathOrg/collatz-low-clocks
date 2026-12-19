@@ -1,0 +1,57 @@
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16699
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16702
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16708
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16710
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16716
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16719
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16721
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16731
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16735
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16759
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16767
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16775
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16792
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16822
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16909
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16927
+import Collatz.Community.Ledger.OneFamilyFundedIssuer16945
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17008
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17012
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17068
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17072
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17074
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17098
+import Collatz.Community.Ledger.OneFamilyFundedIssuer17099
+
+namespace CollatzConjecture.OneFamilyIssuerPaymentGroup20
+
+open OneFamilyIssuerPayment
+
+def sections : List Section := [
+  ⟨16699,OneFamilyFundedIssuer16699.filing16699,OneFamilyFundedIssuer16699.receipts16699,OneFamilyFundedIssuer16699.paths16699,OneFamilyFundedIssuer16699.checked16699⟩,
+  ⟨16702,OneFamilyFundedIssuer16702.filing16702,OneFamilyFundedIssuer16702.receipts16702,OneFamilyFundedIssuer16702.paths16702,OneFamilyFundedIssuer16702.checked16702⟩,
+  ⟨16708,OneFamilyFundedIssuer16708.filing16708,OneFamilyFundedIssuer16708.receipts16708,OneFamilyFundedIssuer16708.paths16708,OneFamilyFundedIssuer16708.checked16708⟩,
+  ⟨16710,OneFamilyFundedIssuer16710.filing16710,OneFamilyFundedIssuer16710.receipts16710,OneFamilyFundedIssuer16710.paths16710,OneFamilyFundedIssuer16710.checked16710⟩,
+  ⟨16716,OneFamilyFundedIssuer16716.filing16716,OneFamilyFundedIssuer16716.receipts16716,OneFamilyFundedIssuer16716.paths16716,OneFamilyFundedIssuer16716.checked16716⟩,
+  ⟨16719,OneFamilyFundedIssuer16719.filing16719,OneFamilyFundedIssuer16719.receipts16719,OneFamilyFundedIssuer16719.paths16719,OneFamilyFundedIssuer16719.checked16719⟩,
+  ⟨16721,OneFamilyFundedIssuer16721.filing16721,OneFamilyFundedIssuer16721.receipts16721,OneFamilyFundedIssuer16721.paths16721,OneFamilyFundedIssuer16721.checked16721⟩,
+  ⟨16731,OneFamilyFundedIssuer16731.filing16731,OneFamilyFundedIssuer16731.receipts16731,OneFamilyFundedIssuer16731.paths16731,OneFamilyFundedIssuer16731.checked16731⟩,
+  ⟨16735,OneFamilyFundedIssuer16735.filing16735,OneFamilyFundedIssuer16735.receipts16735,OneFamilyFundedIssuer16735.paths16735,OneFamilyFundedIssuer16735.checked16735⟩,
+  ⟨16759,OneFamilyFundedIssuer16759.filing16759,OneFamilyFundedIssuer16759.receipts16759,OneFamilyFundedIssuer16759.paths16759,OneFamilyFundedIssuer16759.checked16759⟩,
+  ⟨16767,OneFamilyFundedIssuer16767.filing16767,OneFamilyFundedIssuer16767.receipts16767,OneFamilyFundedIssuer16767.paths16767,OneFamilyFundedIssuer16767.checked16767⟩,
+  ⟨16775,OneFamilyFundedIssuer16775.filing16775,OneFamilyFundedIssuer16775.receipts16775,OneFamilyFundedIssuer16775.paths16775,OneFamilyFundedIssuer16775.checked16775⟩,
+  ⟨16792,OneFamilyFundedIssuer16792.filing16792,OneFamilyFundedIssuer16792.receipts16792,OneFamilyFundedIssuer16792.paths16792,OneFamilyFundedIssuer16792.checked16792⟩,
+  ⟨16822,OneFamilyFundedIssuer16822.filing16822,OneFamilyFundedIssuer16822.receipts16822,OneFamilyFundedIssuer16822.paths16822,OneFamilyFundedIssuer16822.checked16822⟩,
+  ⟨16909,OneFamilyFundedIssuer16909.filing16909,OneFamilyFundedIssuer16909.receipts16909,OneFamilyFundedIssuer16909.paths16909,OneFamilyFundedIssuer16909.checked16909⟩,
+  ⟨16927,OneFamilyFundedIssuer16927.filing16927,OneFamilyFundedIssuer16927.receipts16927,OneFamilyFundedIssuer16927.paths16927,OneFamilyFundedIssuer16927.checked16927⟩,
+  ⟨16945,OneFamilyFundedIssuer16945.filing16945,OneFamilyFundedIssuer16945.receipts16945,OneFamilyFundedIssuer16945.paths16945,OneFamilyFundedIssuer16945.checked16945⟩,
+  ⟨17008,OneFamilyFundedIssuer17008.filing17008,OneFamilyFundedIssuer17008.receipts17008,OneFamilyFundedIssuer17008.paths17008,OneFamilyFundedIssuer17008.checked17008⟩,
+  ⟨17012,OneFamilyFundedIssuer17012.filing17012,OneFamilyFundedIssuer17012.receipts17012,OneFamilyFundedIssuer17012.paths17012,OneFamilyFundedIssuer17012.checked17012⟩,
+  ⟨17068,OneFamilyFundedIssuer17068.filing17068,OneFamilyFundedIssuer17068.receipts17068,OneFamilyFundedIssuer17068.paths17068,OneFamilyFundedIssuer17068.checked17068⟩,
+  ⟨17072,OneFamilyFundedIssuer17072.filing17072,OneFamilyFundedIssuer17072.receipts17072,OneFamilyFundedIssuer17072.paths17072,OneFamilyFundedIssuer17072.checked17072⟩,
+  ⟨17074,OneFamilyFundedIssuer17074.filing17074,OneFamilyFundedIssuer17074.receipts17074,OneFamilyFundedIssuer17074.paths17074,OneFamilyFundedIssuer17074.checked17074⟩,
+  ⟨17098,OneFamilyFundedIssuer17098.filing17098,OneFamilyFundedIssuer17098.receipts17098,OneFamilyFundedIssuer17098.paths17098,OneFamilyFundedIssuer17098.checked17098⟩,
+  ⟨17099,OneFamilyFundedIssuer17099.filing17099,OneFamilyFundedIssuer17099.receipts17099,OneFamilyFundedIssuer17099.paths17099,OneFamilyFundedIssuer17099.checked17099⟩]
+theorem roster : sections.map Section.id = [16699, 16702, 16708, 16710, 16716, 16719, 16721, 16731, 16735, 16759, 16767, 16775, 16792, 16822, 16909, 16927, 16945, 17008, 17012, 17068, 17072, 17074, 17098, 17099] := rfl
+
+end CollatzConjecture.OneFamilyIssuerPaymentGroup20
