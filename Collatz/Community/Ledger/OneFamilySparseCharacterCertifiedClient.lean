@@ -1,0 +1,12 @@
+import Collatz.Community.Ledger.OneFamilySparseCharacterResidual
+import Collatz.Community.Ledger.OneFamilySparseCharacterConnectorClient
+
+namespace CollatzConjecture.OneFamilySparseCharacterCertifiedClient
+
+theorem witnessed : TriplingMersenneSupport.S (OneFamilySparseCharacterConnector.buyer 596474065321396) ∧
+    TriplingFullHorizonResidual.Residual4 (OneFamilySparseCharacterConnector.buyer 596474065321396) :=
+  ⟨OneFamilySparseCharacterConnectorGuard.sample_support,OneFamilySparseCharacterResidual.sample_residual⟩
+
+#print axioms witnessed
+#print axioms OneFamilySparseCharacterResidual.concrete
+end CollatzConjecture.OneFamilySparseCharacterCertifiedClient
