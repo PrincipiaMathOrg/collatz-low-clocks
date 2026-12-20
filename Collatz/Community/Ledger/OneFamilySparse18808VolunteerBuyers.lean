@@ -1,0 +1,99 @@
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage00
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage01
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage02
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage03
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage04
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage05
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage06
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage07
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage08
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage09
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage10
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage11
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage12
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage13
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage14
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage15
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage16
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage17
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage18
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage19
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage20
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage21
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage22
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage23
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage24
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage25
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage26
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage27
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage28
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage29
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage30
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage31
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage32
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage33
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage34
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage35
+import Collatz.Community.Ledger.OneFamilySparse18808VolunteerPage36
+
+namespace CollatzConjecture.OneFamilySparse18808VolunteerBuyers
+open OneFamilySparse18808Volunteer TriplingOneFamilySparseRequests OneFamilyChainEndToEnd
+set_option maxRecDepth 24000
+
+def pages : List (List Entry) := [
+  OneFamilySparse18808VolunteerPage00.entries,
+  OneFamilySparse18808VolunteerPage01.entries,
+  OneFamilySparse18808VolunteerPage02.entries,
+  OneFamilySparse18808VolunteerPage03.entries,
+  OneFamilySparse18808VolunteerPage04.entries,
+  OneFamilySparse18808VolunteerPage05.entries,
+  OneFamilySparse18808VolunteerPage06.entries,
+  OneFamilySparse18808VolunteerPage07.entries,
+  OneFamilySparse18808VolunteerPage08.entries,
+  OneFamilySparse18808VolunteerPage09.entries,
+  OneFamilySparse18808VolunteerPage10.entries,
+  OneFamilySparse18808VolunteerPage11.entries,
+  OneFamilySparse18808VolunteerPage12.entries,
+  OneFamilySparse18808VolunteerPage13.entries,
+  OneFamilySparse18808VolunteerPage14.entries,
+  OneFamilySparse18808VolunteerPage15.entries,
+  OneFamilySparse18808VolunteerPage16.entries,
+  OneFamilySparse18808VolunteerPage17.entries,
+  OneFamilySparse18808VolunteerPage18.entries,
+  OneFamilySparse18808VolunteerPage19.entries,
+  OneFamilySparse18808VolunteerPage20.entries,
+  OneFamilySparse18808VolunteerPage21.entries,
+  OneFamilySparse18808VolunteerPage22.entries,
+  OneFamilySparse18808VolunteerPage23.entries,
+  OneFamilySparse18808VolunteerPage24.entries,
+  OneFamilySparse18808VolunteerPage25.entries,
+  OneFamilySparse18808VolunteerPage26.entries,
+  OneFamilySparse18808VolunteerPage27.entries,
+  OneFamilySparse18808VolunteerPage28.entries,
+  OneFamilySparse18808VolunteerPage29.entries,
+  OneFamilySparse18808VolunteerPage30.entries,
+  OneFamilySparse18808VolunteerPage31.entries,
+  OneFamilySparse18808VolunteerPage32.entries,
+  OneFamilySparse18808VolunteerPage33.entries,
+  OneFamilySparse18808VolunteerPage34.entries,
+  OneFamilySparse18808VolunteerPage35.entries,
+  OneFamilySparse18808VolunteerPage36.entries]
+def entries := pages.flatten
+
+theorem checked : pages.all (fun l => l.all good) = true := by
+  simp only [pages,List.all_cons,List.all_nil,OneFamilySparse18808VolunteerPage00.checked,OneFamilySparse18808VolunteerPage01.checked,OneFamilySparse18808VolunteerPage02.checked,OneFamilySparse18808VolunteerPage03.checked,OneFamilySparse18808VolunteerPage04.checked,OneFamilySparse18808VolunteerPage05.checked,OneFamilySparse18808VolunteerPage06.checked,OneFamilySparse18808VolunteerPage07.checked,OneFamilySparse18808VolunteerPage08.checked,OneFamilySparse18808VolunteerPage09.checked,OneFamilySparse18808VolunteerPage10.checked,OneFamilySparse18808VolunteerPage11.checked,OneFamilySparse18808VolunteerPage12.checked,OneFamilySparse18808VolunteerPage13.checked,OneFamilySparse18808VolunteerPage14.checked,OneFamilySparse18808VolunteerPage15.checked,OneFamilySparse18808VolunteerPage16.checked,OneFamilySparse18808VolunteerPage17.checked,OneFamilySparse18808VolunteerPage18.checked,OneFamilySparse18808VolunteerPage19.checked,OneFamilySparse18808VolunteerPage20.checked,OneFamilySparse18808VolunteerPage21.checked,OneFamilySparse18808VolunteerPage22.checked,OneFamilySparse18808VolunteerPage23.checked,OneFamilySparse18808VolunteerPage24.checked,OneFamilySparse18808VolunteerPage25.checked,OneFamilySparse18808VolunteerPage26.checked,OneFamilySparse18808VolunteerPage27.checked,OneFamilySparse18808VolunteerPage28.checked,OneFamilySparse18808VolunteerPage29.checked,OneFamilySparse18808VolunteerPage30.checked,OneFamilySparse18808VolunteerPage31.checked,OneFamilySparse18808VolunteerPage32.checked,OneFamilySparse18808VolunteerPage33.checked,OneFamilySparse18808VolunteerPage34.checked,OneFamilySparse18808VolunteerPage35.checked,OneFamilySparse18808VolunteerPage36.checked,Bool.and_self]
+
+theorem count : entries.length = 3538 := by decide +kernel
+
+theorem selected_original (b : ℕ)
+    (hit : ∃ g ∈ entries, HeightOneSparseJacobiOriginal.Accepts b (buyer g) (period g))
+    {P : ℕ → Prop} (inv : ∀ n, P n ↔ P (shortcutStep n))
+    (below : TriplingAgreementBelowWith V P b) : Q P b := by
+  obtain ⟨g,mem,paid⟩ := hit
+  obtain ⟨page,inPages,onPage⟩ := List.mem_flatten.mp mem
+  have ok := List.all_eq_true.mp checked page inPages
+  exact OneFamilySparse18808Volunteer.selected_original g (List.all_eq_true.mp ok g onPage) b paid inv below
+
+#print axioms count
+#print axioms selected_original
+end CollatzConjecture.OneFamilySparse18808VolunteerBuyers

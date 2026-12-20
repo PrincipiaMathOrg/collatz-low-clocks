@@ -1,0 +1,131 @@
+import Collatz.Community.Ledger.H2FloorReceiptCore
+
+/-! Interior receipts for the remaining 60 interior H2 forest helpers. -/
+namespace CollatzConjecture.H2FloorReceiptsB
+open Row314LocalizedFootprints (LowDonors)
+open Row314StratifiedPrice (Floor)
+set_option maxRecDepth 10000
+
+theorem r82 : ∀ z, Floor LowDonors (H2Forest.eval (2919211304197732276766770, 8160249282398746929266688) z) :=
+  H2FloorReceiptCore.interior .b41472_22194Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r83 : ∀ z, Floor LowDonors (H2Forest.eval (8757633912593241805555762, 24480747847196240787800064) z) :=
+  H2FloorReceiptCore.interior .b41472_22194Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r85 : ∀ z, Floor LowDonors (H2Forest.eval (93414761734327415085468466, 261127977036759901736534016) z) :=
+  H2FloorReceiptCore.interior .b41472_17586Path 8 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r86 : ∀ z, Floor LowDonors (H2Forest.eval (105091606951115720188119346, 293768974166354889453600768) z) :=
+  H2FloorReceiptCore.interior .b124416_6322Path 19 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r89 : ∀ z, Floor LowDonors (H2Forest.eval (1946140869465132868866610, 5440166188265831286177792) z) :=
+  H2FloorReceiptCore.interior .b41472_2404Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r92 : ∀ z, Floor LowDonors (H2Forest.eval (29557014455002033847833138, 82622523984287312658825216) z) :=
+  H2FloorReceiptCore.interior .b41472_12772Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r94 : ∀ z, Floor LowDonors (H2Forest.eval (615771134479203581214514, 1721302583005985680392192) z) :=
+  H2FloorReceiptCore.interior .b41472_29874Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r95 : ∀ z, Floor LowDonors (H2Forest.eval (177342086730013729597723186, 495735143905723875952951296) z) :=
+  H2FloorReceiptCore.interior .b41472_23140Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r96 : ∀ z, Floor LowDonors (H2Forest.eval (39409352606668395705361714, 110163365312383083545100288) z) :=
+  H2FloorReceiptCore.interior .b41472_28338Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r97 : ∀ z, Floor LowDonors (H2Forest.eval (210183213902231456686688050, 587537948332709778907201536) z) :=
+  H2FloorReceiptCore.interior .b41472_19684Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r98 : ∀ z, Floor LowDonors (H2Forest.eval (35030535650372781185222962, 97922991388784963151200256) z) :=
+  H2FloorReceiptCore.interior .b124416_23730Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r100 : ∀ z, Floor LowDonors (H2Forest.eval (8757633912593197021309234, 24480747847196240787800064) z) :=
+  H2FloorReceiptCore.interior .b41472_1714Path 9 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r101 : ∀ z, Floor LowDonors (H2Forest.eval (3657259354130536909618, 10223359979859933659136) z) :=
+  H2FloorReceiptCore.interior .b41472_28338Path 4 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r102 : ∀ z, Floor LowDonors (H2Forest.eval (205257044826403055112754, 573767527668661893464064) z) :=
+  H2FloorReceiptCore.interior .b41472_23140Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r103 : ∀ z, Floor LowDonors (H2Forest.eval (22167760841251530008728114, 61966892988215484494118912) z) :=
+  H2FloorReceiptCore.interior .b41472_12772Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r109 : ∀ z, Floor LowDonors (H2Forest.eval (99754923785632400037629746, 278851018446969680223535104) z) :=
+  H2FloorReceiptCore.interior .b41472_37042Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r110 : ∀ z, Floor LowDonors (H2Forest.eval (93414761734327917362956594, 261127977036759901736534016) z) :=
+  H2FloorReceiptCore.interior .b41472_31204Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r111 : ∀ z, Floor LowDonors (H2Forest.eval (93414761734327422319104562, 261127977036759901736534016) z) :=
+  H2FloorReceiptCore.interior .b41472_23140Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r112 : ∀ z, Floor LowDonors (H2Forest.eval (249106031291539768249354546, 696341272098026404630757376) z) :=
+  H2FloorReceiptCore.interior .b124416_113842Path 2 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r114 : ∀ z, Floor LowDonors (H2Forest.eval (93414761734325088239260210, 261127977036759901736534016) z) :=
+  H2FloorReceiptCore.interior .b41472_12772Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r116 : ∀ z, Floor LowDonors (H2Forest.eval (60816902170786081016626, 170005193383307227693056) z) :=
+  H2FloorReceiptCore.interior .b124416_31410Path 10 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r117 : ∀ z, Floor LowDonors (H2Forest.eval (1231542268958418285986866, 3442605166011971360784384) z) :=
+  H2FloorReceiptCore.interior .b13824_11442Path 12 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r118 : ∀ z, Floor LowDonors (H2Forest.eval (177342086730012241033015858, 495735143905723875952951296) z) :=
+  H2FloorReceiptCore.interior .b4608_2738Path 1 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r119 : ∀ z, Floor LowDonors (H2Forest.eval (121633804341573663363634, 340010386766614455386112) z) :=
+  H2FloorReceiptCore.interior .b41472_23140Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r120 : ∀ z, Floor LowDonors (H2Forest.eval (1642056358611213616202290, 4590140221349295147712512) z) :=
+  H2FloorReceiptCore.interior .b124416_44722Path 7 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r121 : ∀ z, Floor LowDonors (H2Forest.eval (26272901737779416408876338, 73442243541588722363400192) z) :=
+  H2FloorReceiptCore.interior .b41472_28338Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r122 : ∀ z, Floor LowDonors (H2Forest.eval (140122142601490210050148402, 391691965555139852604801024) z) :=
+  H2FloorReceiptCore.interior .b41472_22194Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r123 : ∀ z, Floor LowDonors (H2Forest.eval (186829523468653460864633650, 522255954073519803473068032) z) :=
+  H2FloorReceiptCore.interior .b41472_17586Path 8 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r125 : ∀ z, Floor LowDonors (H2Forest.eval (62276507822884551924683314, 174085318024506601157689344) z) :=
+  H2FloorReceiptCore.interior .b41472_12772Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r126 : ∀ z, Floor LowDonors (H2Forest.eval (140122142601489865044306226, 391691965555139852604801024) z) :=
+  H2FloorReceiptCore.interior .b41472_13490Path 3 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r129 : ∀ z, Floor LowDonors (H2Forest.eval (4926169075833628649717554, 13770420664047885443137536) z) :=
+  H2FloorReceiptCore.interior .b41472_29874Path 9 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r131 : ∀ z, Floor LowDonors (H2Forest.eval (16625820630938538370795570, 46475169741161613370589184) z) :=
+  H2FloorReceiptCore.interior .b41472_22194Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r132 : ∀ z, Floor LowDonors (H2Forest.eval (210183213902235317167755826, 587537948332709778907201536) z) :=
+  H2FloorReceiptCore.interior .b41472_2404Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r133 : ∀ z, Floor LowDonors (H2Forest.eval (11083880420625690768512818, 30983446494107742247059456) z) :=
+  H2FloorReceiptCore.interior .b41472_17074Path 4 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r134 : ∀ z, Floor LowDonors (H2Forest.eval (4378816956296569300438834, 12240373923598120393900032) z) :=
+  H2FloorReceiptCore.interior .b41472_37042Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r135 : ∀ z, Floor LowDonors (H2Forest.eval (9852338151667281456603442, 27540841328095770886275072) z) :=
+  H2FloorReceiptCore.interior .b4608_1202Path 2 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r136 : ∀ z, Floor LowDonors (H2Forest.eval (140122142601490217813771314, 391691965555139852604801024) z) :=
+  H2FloorReceiptCore.interior .b13824_11442Path 12 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r138 : ∀ z, Floor LowDonors (H2Forest.eval (19704676303334562115428658, 55081682656191541772550144) z) :=
+  H2FloorReceiptCore.interior .b41472_26596Path 5 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r139 : ∀ z, Floor LowDonors (H2Forest.eval (12469365473203902508719922, 34856377305871210027941888) z) :=
+  H2FloorReceiptCore.interior .b41472_3762Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r140 : ∀ z, Floor LowDonors (H2Forest.eval (124553015645769081895907890, 348170636049013202315378688) z) :=
+  H2FloorReceiptCore.interior .b124416_75954Path 1 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r143 : ∀ z, Floor LowDonors (H2Forest.eval (149632385678446830967099954, 418276527670454520335302656) z) :=
+  H2FloorReceiptCore.interior .b41472_2404Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r144 : ∀ z, Floor LowDonors (H2Forest.eval (184939929808871358407986, 516973857746991213182976) z) :=
+  H2FloorReceiptCore.interior .b124416_20658Path 11 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r146 : ∀ z, Floor LowDonors (H2Forest.eval (15569126955721135280973106, 43521329506126650289422336) z) :=
+  H2FloorReceiptCore.interior .b41472_28338Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r147 : ∀ z, Floor LowDonors (H2Forest.eval (70061071300745109695140402, 195845982777569926302400512) z) :=
+  H2FloorReceiptCore.interior .b41472_12772Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r148 : ∀ z, Floor LowDonors (H2Forest.eval (23672311015535533805275954, 66172653791614875287420928) z) :=
+  H2FloorReceiptCore.interior .b124416_31410Path 10 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r149 : ∀ z, Floor LowDonors (H2Forest.eval (140122142601492863743414066, 391691965555139852604801024) z) :=
+  H2FloorReceiptCore.interior .b41472_37042Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r150 : ∀ z, Floor LowDonors (H2Forest.eval (121633804341573624580402, 340010386766614455386112) z) :=
+  H2FloorReceiptCore.interior .b124416_23730Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r151 : ∀ z, Floor LowDonors (H2Forest.eval (23353690433582146311686962, 65281994259189975434133504) z) :=
+  H2FloorReceiptCore.interior .b41472_17586Path 8 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r153 : ∀ z, Floor LowDonors (H2Forest.eval (39409352606669123661373234, 110163365312383083545100288) z) :=
+  H2FloorReceiptCore.interior .b124416_33970Path 3 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r155 : ∀ z, Floor LowDonors (H2Forest.eval (140122142601491119643691058, 391691965555139852604801024) z) :=
+  H2FloorReceiptCore.interior .b41472_22194Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r157 : ∀ z, Floor LowDonors (H2Forest.eval (547352119537077585332530, 1530046740449765049237504) z) :=
+  H2FloorReceiptCore.interior .b41472_18610Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r161 : ∀ z, Floor LowDonors (H2Forest.eval (78818705213338243528692274, 220326730624766167090200576) z) :=
+  H2FloorReceiptCore.interior .b41472_33508Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r162 : ∀ z, Floor LowDonors (H2Forest.eval (52545803475558829134055474, 146884487083177444726800384) z) :=
+  H2FloorReceiptCore.interior .b41472_22194Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r163 : ∀ z, Floor LowDonors (H2Forest.eval (210183213902235316618998322, 587537948332709778907201536) z) :=
+  H2FloorReceiptCore.interior .b124416_37554Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r164 : ∀ z, Floor LowDonors (H2Forest.eval (93414761734326795086107186, 261127977036759901736534016) z) :=
+  H2FloorReceiptCore.interior .b41472_12772Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r166 : ∀ z, Floor LowDonors (H2Forest.eval (210183213902236728970482226, 587537948332709778907201536) z) :=
+  H2FloorReceiptCore.interior .b41472_33508Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r167 : ∀ z, Floor LowDonors (H2Forest.eval (973070434732581164666674, 2720083094132915643088896) z) :=
+  H2FloorReceiptCore.interior .b41472_37042Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r168 : ∀ z, Floor LowDonors (H2Forest.eval (62276507822885203232464690, 174085318024506601157689344) z) :=
+  H2FloorReceiptCore.interior .b41472_34660Path 14 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r169 : ∀ z, Floor LowDonors (H2Forest.eval (14778507227501078496299314, 41311261992143656329412608) z) :=
+  H2FloorReceiptCore.interior .b41472_10468Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem r171 : ∀ z, Floor LowDonors (H2Forest.eval (70061071300744782378788146, 195845982777569926302400512) z) :=
+  H2FloorReceiptCore.interior .b41472_28338Path 0 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+#print axioms r82
+end CollatzConjecture.H2FloorReceiptsB
