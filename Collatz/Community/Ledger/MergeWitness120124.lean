@@ -1,0 +1,66 @@
+import Collatz.Community.Ledger.MergeExtension
+
+/-!
+# Merging witnesses for `τ = 120` (length 948) and `τ = 124` (length 974)
+
+Witnesses from n-ae48125013 and n-10ea097873, checked by `decide +kernel`, fed into `MergeExtension.J_ge_W`:
+
+* `J120_ge`: `W_{H-948} ≤ J_H(120)` for `H ≥ 948` (`o = o' = 599`).
+* `J124_ge`: `W_{H-974} ≤ J_H(124)` for `H ≥ 974` (`o = o' = 615`).
+-/
+
+namespace CollatzConjecture.MergeWitness120124
+
+open ShadowClockFArithmetic (odd)
+open SurvivorModFour (A W J)
+open MergeExtension (J_ge_W mem_A_of_check)
+
+/-- Seed of the `τ = 120` merging pair (length 948, `o = 599`). -/
+def a120 : ℕ :=
+  711205403595745815078925526342894387310609172729684961480740921612552307404022907395006429424707571232152529710895114763898328124935306933084453777752075389776023372467708512286338196473749326243312335408563159337341220933014769732710220389154379515240264864358912182954279170854716743
+
+/-- Common value `T^948(a120) = T^948(a120 + 120)`. -/
+def X120 : ℕ :=
+  1867199555354151257348204703101100667223620001124248301107223277094453682831718672643269604201604657808777322264317997017722650237962929466356559397161283178868330425410337469576889900973854729657738702719469401058037568718540253253350916700050281060074196905349450998793900032803819421
+
+theorem merge120 :
+    shortcutStep^[948] a120 = X120 ∧ shortcutStep^[948] (a120 + 120) = X120 ∧
+      odd 948 a120 = 599 ∧ odd 948 (a120 + 120) = 599 := by
+  decide +kernel
+
+theorem a120_mem : a120 ∈ A 948 :=
+  mem_A_of_check (by decide +kernel) (by decide +kernel)
+
+theorem a120_add_mem : a120 + 120 ∈ A 948 :=
+  mem_A_of_check (by decide +kernel) (by decide +kernel)
+
+theorem J120_ge {H : ℕ} (hH : 948 ≤ H) : W (H - 948) ≤ J H 120 := by
+  obtain ⟨m1, m2, o1, o2⟩ := merge120
+  exact J_ge_W hH a120_mem a120_add_mem (m1.trans m2.symm) (o1.trans o2.symm)
+    (by rw [o1]; decide +kernel)
+
+/-- Seed of the `τ = 124` merging pair (length 974, `o = 615`). -/
+def a124 : ℕ :=
+  78198929384270271887863490059812163906069505895930523278811876826223481701672483710092225890823343648053797071627506610684793225957021715442390897336970613104160525669657756694614432341252463454084485264610403369048393968522208614313435305819998824845806147032491777355887655008685246345099231
+
+/-- Common value `T^974(a124) = T^974(a124 + 124)`. -/
+def X124 : ℕ :=
+  131691178169580618813244937423084067870938143994439145620290070801420955710827593477224319366290710364097166825491875707986963995895778829971560962793447918475746993142978577439638027429742200795135581483013654411891477821136851688471633035832929524997601749046018206322586443652141529817878027
+
+theorem merge124 :
+    shortcutStep^[974] a124 = X124 ∧ shortcutStep^[974] (a124 + 124) = X124 ∧
+      odd 974 a124 = 615 ∧ odd 974 (a124 + 124) = 615 := by
+  decide +kernel
+
+theorem a124_mem : a124 ∈ A 974 :=
+  mem_A_of_check (by decide +kernel) (by decide +kernel)
+
+theorem a124_add_mem : a124 + 124 ∈ A 974 :=
+  mem_A_of_check (by decide +kernel) (by decide +kernel)
+
+theorem J124_ge {H : ℕ} (hH : 974 ≤ H) : W (H - 974) ≤ J H 124 := by
+  obtain ⟨m1, m2, o1, o2⟩ := merge124
+  exact J_ge_W hH a124_mem a124_add_mem (m1.trans m2.symm) (o1.trans o2.symm)
+    (by rw [o1]; decide +kernel)
+
+end CollatzConjecture.MergeWitness120124

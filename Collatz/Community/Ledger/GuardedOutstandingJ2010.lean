@@ -1,0 +1,323 @@
+set_option maxRecDepth 10000
+/- Guarded Height-1 outstanding cells at cofactor j = 2010.
+
+Source table: n-9e1770b73d (19 outstanding Fin34 indices
+0-14, 16, 17, 18, 28; buyer B = 82 + 576*u at j = 2010, companion 9*B - 1).
+Arm relations for general j were formalized separately
+(GuardedOutstandingArms / GuardedDeepTileArms); this file is the
+j = 2010 pointwise slice only.
+
+For every one of the 19 cells both arms reach 1 (exact arrival clocks
+below), so under an explicit shortcut-invariance hypothesis `hinv`
+the comparison P B <-> P (9*B - 1) holds at j = 2010.  For the 6 cells
+whose arrival clocks have opposite parity the arms never meet at
+equal clocks, at any clock: after arrival they cycle 1, 2, 1, 2, ...
+out of phase.  This does not close any cell for general j, Guarded
+40/40, either callback, or Collatz. -/
+
+namespace GuardedOutstandingJ2010
+
+/-- Shortcut Collatz step. -/
+def T (n : Nat) : Nat := if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+
+/-- `iter k n` is the k-fold shortcut iterate. -/
+def iter : Nat → Nat → Nat
+  | 0, n => n
+  | k + 1, n => T (iter k n)
+
+theorem iter_succ (k n : Nat) : iter (k + 1) n = T (iter k n) := rfl
+
+theorem iter_add (m k n : Nat) : iter (m + k) n = iter m (iter k n) := by
+  induction m with
+  | zero => simp [iter]
+  | succ m ih =>
+      have e : m + 1 + k = (m + k) + 1 := by omega
+      rw [e, iter_succ, ih, ← iter_succ]
+
+theorem iter_one_even (t : Nat) : iter (2 * t) 1 = 1 := by
+  induction t with
+  | zero => rfl
+  | succ t ih =>
+      have h : 2 * (t + 1) = 2 + 2 * t := by omega
+      rw [h, iter_add, ih]
+      rfl
+
+theorem iter_one_odd (t : Nat) : iter (2 * t + 1) 1 = 2 := by
+  have h : 2 * t + 1 = 1 + 2 * t := by omega
+  rw [h, iter_add, iter_one_even]
+  rfl
+
+theorem iter_one_eq (s : Nat) :
+    iter s 1 = if s % 2 = 0 then 1 else 2 := by
+  rcases Nat.mod_two_eq_zero_or_one s with h | h
+  · have hs : s = 2 * (s / 2) := by omega
+    rw [hs, iter_one_even]
+    simp [h]
+  · have hs : s = 2 * (s / 2) + 1 := by omega
+    rw [hs, iter_one_odd]
+    simp [h]
+
+/-- Opposite-parity arrivals at 1 never meet at equal clocks. -/
+theorem never_meet_of_arrivals {x y a b : Nat}
+    (hx : iter a x = 1) (hy : iter b y = 1) (hpar : a % 2 ≠ b % 2) :
+    ∀ k, iter k x ≠ iter k y := by
+  intro k hk
+  have hK : iter (a + b + k) x = iter (a + b + k) y := by
+    calc iter (a + b + k) x = iter (a + b) (iter k x) := iter_add (a + b) k x
+      _ = iter (a + b) (iter k y) := by rw [hk]
+      _ = iter (a + b + k) y := (iter_add (a + b) k y).symm
+  have ex : iter (a + b + k) x = iter (b + k) 1 := by
+    have e : a + b + k = (b + k) + a := by omega
+    rw [e, iter_add, hx]
+  have ey : iter (a + b + k) y = iter (a + k) 1 := by
+    have e : a + b + k = (a + k) + b := by omega
+    rw [e, iter_add, hy]
+  rw [ex, ey, iter_one_eq, iter_one_eq] at hK
+  have hpar' : (b + k) % 2 ≠ (a + k) % 2 := by omega
+  by_cases hb : (b + k) % 2 = 0 <;> by_cases ha : (a + k) % 2 = 0 <;>
+    simp [hb, ha] at hK
+  · exact hpar' (by rw [hb, ha])
+  · exact hpar' (by omega)
+
+/-- Explicit-hinv Q transfer from unequal-clock meeting at 1. -/
+theorem q_of_arrivals {P : Nat → Prop} {x y a b : Nat}
+    (hinv : ∀ n, P n ↔ P (T n))
+    (hx : iter a x = 1) (hy : iter b y = 1) : P x ↔ P y := by
+  have key : ∀ (k n : Nat), P n ↔ P (iter k n) := by
+    intro k
+    induction k with
+    | zero => intro n; exact Iff.rfl
+    | succ k ih =>
+        intro n
+        exact (ih n).trans (hinv (iter k n))
+  exact (key a x).trans (by rw [hx, ← hy]; exact (key b y).symm)
+
+
+
+
+
+
+
+
+
+
+/-- Cell 0 at j = 2010: u = 0 + 2010*2 = 4020, B = 2315602, arrivals 91/107. -/
+theorem cell0_arrivals :
+    iter 91 2315602 = 1 ∧ iter 107 20840417 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell0_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 2315602 ↔ P 20840417 :=
+  q_of_arrivals hinv cell0_arrivals.1 cell0_arrivals.2
+/-- Cell 0 first equal-clock meeting at clock 106, value 2. -/
+theorem cell0_meet : iter 106 2315602 = iter 106 20840417 := by
+  decide +kernel
+/-- Cell 1 at j = 2010: u = 1 + 2010*4 = 8041, B = 4631698, arrivals 89/89. -/
+theorem cell1_arrivals :
+    iter 89 4631698 = 1 ∧ iter 89 41685281 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell1_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 4631698 ↔ P 41685281 :=
+  q_of_arrivals hinv cell1_arrivals.1 cell1_arrivals.2
+/-- Cell 1 first equal-clock meeting at clock 48, value 13943. -/
+theorem cell1_meet : iter 48 4631698 = iter 48 41685281 := by
+  decide +kernel
+/-- Cell 2 at j = 2010: u = 7 + 2010*8 = 16087, B = 9266194, arrivals 139/155. -/
+theorem cell2_arrivals :
+    iter 139 9266194 = 1 ∧ iter 155 83395745 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell2_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 9266194 ↔ P 83395745 :=
+  q_of_arrivals hinv cell2_arrivals.1 cell2_arrivals.2
+/-- Cell 2 first equal-clock meeting at clock 154, value 2. -/
+theorem cell2_meet : iter 154 9266194 = iter 154 83395745 := by
+  decide +kernel
+/-- Cell 3 at j = 2010: u = 11 + 2010*16 = 32171, B = 18530578, arrivals 148/91. -/
+theorem cell3_arrivals :
+    iter 148 18530578 = 1 ∧ iter 91 166775201 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell3_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 18530578 ↔ P 166775201 :=
+  q_of_arrivals hinv cell3_arrivals.1 cell3_arrivals.2
+theorem cell3_never_meet (k : Nat) :
+    iter k 18530578 ≠ iter k 166775201 :=
+  never_meet_of_arrivals cell3_arrivals.1 cell3_arrivals.2 (by decide) k
+/-- Cell 4 at j = 2010: u = 19 + 2010*32 = 64339, B = 37059346, arrivals 138/149. -/
+theorem cell4_arrivals :
+    iter 138 37059346 = 1 ∧ iter 149 333534113 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell4_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 37059346 ↔ P 333534113 :=
+  q_of_arrivals hinv cell4_arrivals.1 cell4_arrivals.2
+theorem cell4_never_meet (k : Nat) :
+    iter k 37059346 ≠ iter k 333534113 :=
+  never_meet_of_arrivals cell4_arrivals.1 cell4_arrivals.2 (by decide) k
+/-- Cell 5 at j = 2010: u = 3 + 2010*64 = 128643, B = 74098450, arrivals 93/96. -/
+theorem cell5_arrivals :
+    iter 93 74098450 = 1 ∧ iter 96 666886049 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell5_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 74098450 ↔ P 666886049 :=
+  q_of_arrivals hinv cell5_arrivals.1 cell5_arrivals.2
+theorem cell5_never_meet (k : Nat) :
+    iter k 74098450 ≠ iter k 666886049 :=
+  never_meet_of_arrivals cell5_arrivals.1 cell5_arrivals.2 (by decide) k
+/-- Cell 6 at j = 2010: u = 99 + 2010*128 = 257379, B = 148250386, arrivals 151/151. -/
+theorem cell6_arrivals :
+    iter 151 148250386 = 1 ∧ iter 151 1334253473 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell6_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 148250386 ↔ P 1334253473 :=
+  q_of_arrivals hinv cell6_arrivals.1 cell6_arrivals.2
+/-- Cell 6 first equal-clock meeting at clock 31, value 80236109. -/
+theorem cell6_meet : iter 31 148250386 = iter 31 1334253473 := by
+  decide +kernel
+/-- Cell 7 at j = 2010: u = 35 + 2010*256 = 514595, B = 296406802, arrivals 160/160. -/
+theorem cell7_arrivals :
+    iter 160 296406802 = 1 ∧ iter 160 2667661217 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell7_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 296406802 ↔ P 2667661217 :=
+  q_of_arrivals hinv cell7_arrivals.1 cell7_arrivals.2
+/-- Cell 7 first equal-clock meeting at clock 31, value 53473790. -/
+theorem cell7_meet : iter 31 296406802 = iter 31 2667661217 := by
+  decide +kernel
+/-- Cell 8 at j = 2010: u = 419 + 2010*512 = 1029539, B = 593014546, arrivals 218/218. -/
+theorem cell8_arrivals :
+    iter 218 593014546 = 1 ∧ iter 218 5337130913 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell8_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 593014546 ↔ P 5337130913 :=
+  q_of_arrivals hinv cell8_arrivals.1 cell8_arrivals.2
+/-- Cell 8 first equal-clock meeting at clock 64, value 4825151. -/
+theorem cell8_meet : iter 64 593014546 = iter 64 5337130913 := by
+  decide +kernel
+/-- Cell 9 at j = 2010: u = 675 + 2010*1024 = 2058915, B = 1185935122, arrivals 173/116. -/
+theorem cell9_arrivals :
+    iter 173 1185935122 = 1 ∧ iter 116 10673416097 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell9_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 1185935122 ↔ P 10673416097 :=
+  q_of_arrivals hinv cell9_arrivals.1 cell9_arrivals.2
+theorem cell9_never_meet (k : Nat) :
+    iter k 1185935122 ≠ iter k 10673416097 :=
+  never_meet_of_arrivals cell9_arrivals.1 cell9_arrivals.2 (by decide) k
+/-- Cell 10 at j = 2010: u = 163 + 2010*2048 = 4116643, B = 2371186450, arrivals 250/174. -/
+theorem cell10_arrivals :
+    iter 250 2371186450 = 1 ∧ iter 174 21340678049 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell10_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 2371186450 ↔ P 21340678049 :=
+  q_of_arrivals hinv cell10_arrivals.1 cell10_arrivals.2
+/-- Cell 10 first equal-clock meeting at clock 249, value 2. -/
+theorem cell10_meet : iter 249 2371186450 = iter 249 21340678049 := by
+  decide +kernel
+/-- Cell 11 at j = 2010: u = 1187 + 2010*4096 = 8234147, B = 4742868754, arrivals 156/99. -/
+theorem cell11_arrivals :
+    iter 156 4742868754 = 1 ∧ iter 99 42685818785 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell11_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 4742868754 ↔ P 42685818785 :=
+  q_of_arrivals hinv cell11_arrivals.1 cell11_arrivals.2
+theorem cell11_never_meet (k : Nat) :
+    iter k 4742868754 ≠ iter k 42685818785 :=
+  never_meet_of_arrivals cell11_arrivals.1 cell11_arrivals.2 (by decide) k
+/-- Cell 12 at j = 2010: u = 7331 + 2010*8192 = 16473251, B = 9488592658, arrivals 146/165. -/
+theorem cell12_arrivals :
+    iter 146 9488592658 = 1 ∧ iter 165 85397333921 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell12_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 9488592658 ↔ P 85397333921 :=
+  q_of_arrivals hinv cell12_arrivals.1 cell12_arrivals.2
+theorem cell12_never_meet (k : Nat) :
+    iter k 9488592658 ≠ iter k 85397333921 :=
+  never_meet_of_arrivals cell12_arrivals.1 cell12_arrivals.2 (by decide) k
+/-- Cell 13 at j = 2010: u = 3235 + 2010*16384 = 32935075, B = 18970603282, arrivals 185/139. -/
+theorem cell13_arrivals :
+    iter 185 18970603282 = 1 ∧ iter 139 170735429537 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell13_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 18970603282 ↔ P 170735429537 :=
+  q_of_arrivals hinv cell13_arrivals.1 cell13_arrivals.2
+/-- Cell 13 first equal-clock meeting at clock 184, value 2. -/
+theorem cell13_meet : iter 184 18970603282 = iter 184 170735429537 := by
+  decide +kernel
+/-- Cell 14 at j = 2010: u = 11427 + 2010*32768 = 65875107, B = 37944061714, arrivals 102/186. -/
+theorem cell14_arrivals :
+    iter 102 37944061714 = 1 ∧ iter 186 341496555425 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell14_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 37944061714 ↔ P 341496555425 :=
+  q_of_arrivals hinv cell14_arrivals.1 cell14_arrivals.2
+/-- Cell 14 first equal-clock meeting at clock 185, value 2. -/
+theorem cell14_meet : iter 185 37944061714 = iter 185 341496555425 := by
+  decide +kernel
+/-- Cell 16 at j = 2010: u = 27811 + 2010*131072 = 263482531, B = 151765937938, arrivals 161/161. -/
+theorem cell16_arrivals :
+    iter 161 151765937938 = 1 ∧ iter 161 1365893441441 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell16_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 151765937938 ↔ P 1365893441441 :=
+  q_of_arrivals hinv cell16_arrivals.1 cell16_arrivals.2
+/-- Cell 16 first equal-clock meeting at clock 48, value 50760209. -/
+theorem cell16_meet : iter 48 151765937938 = iter 48 1365893441441 := by
+  decide +kernel
+/-- Cell 17 at j = 2010: u = 224419 + 2010*262144 = 527133859, B = 303629102866, arrivals 246/170. -/
+theorem cell17_arrivals :
+    iter 246 303629102866 = 1 ∧ iter 170 2732661925793 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell17_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 303629102866 ↔ P 2732661925793 :=
+  q_of_arrivals hinv cell17_arrivals.1 cell17_arrivals.2
+/-- Cell 17 first equal-clock meeting at clock 245, value 2. -/
+theorem cell17_meet : iter 245 303629102866 = iter 245 2732661925793 := by
+  decide +kernel
+/-- Cell 18 at j = 2010: u = 93347 + 2010*524288 = 1053912227, B = 607053442834, arrivals 106/220. -/
+theorem cell18_arrivals :
+    iter 106 607053442834 = 1 ∧ iter 220 5463480985505 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell18_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 607053442834 ↔ P 5463480985505 :=
+  q_of_arrivals hinv cell18_arrivals.1 cell18_arrivals.2
+/-- Cell 18 first equal-clock meeting at clock 219, value 2. -/
+theorem cell18_meet : iter 219 607053442834 = iter 219 5463480985505 := by
+  decide +kernel
+/-- Cell 28 at j = 2010: u = 409824419 + 2010*452984832 = 910909336739, B = 524683777961746, arrivals 214/214. -/
+theorem cell28_arrivals :
+    iter 214 524683777961746 = 1 ∧ iter 214 4722154001655713 = 1 := by
+  constructor <;> decide +kernel
+
+theorem cell28_q {P : Nat → Prop}
+    (hinv : ∀ n, P n ↔ P (T n)) : P 524683777961746 ↔ P 4722154001655713 :=
+  q_of_arrivals hinv cell28_arrivals.1 cell28_arrivals.2
+/-- Cell 28 first equal-clock meeting at clock 192, value 533. -/
+theorem cell28_meet : iter 192 524683777961746 = iter 192 4722154001655713 := by
+  decide +kernel
+/-- The 6 opposite-parity cells at j = 2010: [3, 4, 5, 9, 11, 12]. -/
+theorem never_meet_cells (k : Nat) :
+    iter k 18530578 ≠ iter k 166775201 ∧
+    iter k 37059346 ≠ iter k 333534113 ∧
+    iter k 74098450 ≠ iter k 666886049 ∧
+    iter k 1185935122 ≠ iter k 10673416097 ∧
+    iter k 4742868754 ≠ iter k 42685818785 ∧
+    iter k 9488592658 ≠ iter k 85397333921 :=
+  ⟨cell3_never_meet k, cell4_never_meet k, cell5_never_meet k, cell9_never_meet k, cell11_never_meet k, cell12_never_meet k⟩
+
+end GuardedOutstandingJ2010
