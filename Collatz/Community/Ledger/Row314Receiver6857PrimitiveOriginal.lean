@@ -1,0 +1,19 @@
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage0
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage512
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage1024
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage1536
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage2048
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage2560
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage3072
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage3584
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage4096
+import Collatz.Community.Ledger.Row314Receiver6857PrimitivePage4608
+
+namespace CollatzConjecture.Row314Receiver6857PrimitiveOriginal
+open Row314Receiver6857PrimitiveTest
+open ThreeHeightSixGateCertificates (Form value)
+
+theorem complete : Good 0 4865 := (join (join (join Row314Receiver6857PrimitivePage0.complete Row314Receiver6857PrimitivePage512.complete) (join Row314Receiver6857PrimitivePage1024.complete (join Row314Receiver6857PrimitivePage1536.complete Row314Receiver6857PrimitivePage2048.complete))) (join (join Row314Receiver6857PrimitivePage2560.complete Row314Receiver6857PrimitivePage3072.complete) (join Row314Receiver6857PrimitivePage3584.complete (join Row314Receiver6857PrimitivePage4096.complete Row314Receiver6857PrimitivePage4608.complete))))
+
+#print axioms complete
+end CollatzConjecture.Row314Receiver6857PrimitiveOriginal
