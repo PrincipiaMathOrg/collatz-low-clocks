@@ -1,0 +1,77 @@
+import Mathlib
+
+/-! Stage 3 for lean-282e40ac071f (lean-d; stage2 BandJ2Stage2 landed 21f2283f): run51 prelim corner table - alpha<T/2 DEAC2 gap corners >0, hi2min>2/3, root2-monotone derivative corners <=0, Kh denominator >0. Exact fractions from audit/verify_thinking_k_run51.py. Band C/Cprime G-interval and redundancy NOT established. -/
+namespace BandJ2Stage3
+
+theorem lowalpha_gap_pos_1_2_0_0 : (0:ℝ) < (0) * ((-2) * (2/3) + (1/2)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_2_0_1 : (0:ℝ) < (12/25) * ((-2) * (2/3) + (1/2)) + (3/4) * (2/3) + (3/2) - 4 * (512/18225) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_2_1_0 : (0:ℝ) < (0) * ((-2) * (22/13) + (1/2)) + (3/4) * (22/13) + (3/2) - 4 * (0) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_2_1_1 : (0:ℝ) < (12/25) * ((-2) * (22/13) + (1/2)) + (3/4) * (22/13) + (3/2) - 4 * (512/18225) * (1 - (1/2)) := by norm_num
+theorem hi2min_gt_1_2 : (2/3 : ℝ) < (16472/10935) := by norm_num
+theorem root2_deriv_nonpos_1_2_0_0 : (-19171/78732) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_2_0_1 : (-1499999/6000000) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_2_1_0 : (-19171/78732) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_2_1_1 : (-1499999/6000000) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_1_2 : (0:ℝ) < (13/8) - (3/2) * (24/25) * (256/6561) * (19/8) := by norm_num
+theorem lowalpha_gap_pos_1_3_0_0 : (0:ℝ) < (0) * ((-25/8) * (2/3) + (1/2)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_3_0_1 : (0:ℝ) < (24/59) * ((-25/8) * (2/3) + (1/2)) + (3/4) * (2/3) + (3/2) - 4 * (1024/43011) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_3_1_0 : (0:ℝ) < (0) * ((-25/8) * (50/47) + (1/2)) + (3/4) * (50/47) + (3/2) - 4 * (0) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_3_1_1 : (0:ℝ) < (24/59) * ((-25/8) * (50/47) + (1/2)) + (3/4) * (50/47) + (3/2) - 4 * (1024/43011) * (1 - (1/2)) := by norm_num
+theorem hi2min_gt_1_3 : (2/3 : ℝ) < (32944/41553) := by norm_num
+theorem root2_deriv_nonpos_1_3_0_0 : (-638275/314928) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_3_0_1 : (-24749989/12000000) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_3_1_0 : (-638275/314928) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_3_1_1 : (-24749989/12000000) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_1_3 : (0:ℝ) < (47/16) - (3/2) * (48/59) * (256/6561) * (65/16) := by norm_num
+theorem lowalpha_gap_pos_1_4_0_0 : (0:ℝ) < (0) * ((-77/16) * (2/3) + (1/2)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_4_0_1 : (0:ℝ) < (48/145) * ((-77/16) * (2/3) + (1/2)) + (3/4) * (2/3) + (3/2) - 4 * (2048/105705) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_4_1_0 : (0:ℝ) < (0) * ((-77/16) * (118/157) + (1/2)) + (3/4) * (118/157) + (3/2) - 4 * (0) * (1 - (1/2)) := by norm_num
+theorem lowalpha_gap_pos_1_4_1_1 : (0:ℝ) < (48/145) * ((-77/16) * (118/157) + (1/2)) + (3/4) * (118/157) + (3/2) - 4 * (2048/105705) * (1 - (1/2)) := by norm_num
+theorem hi2min_gt_1_4 : (2/3 : ℝ) < (355406/522693) := by norm_num
+theorem root2_deriv_nonpos_1_4_0_0 : (-8579851/1259712) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_4_0_1 : (-165374951/24000000) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_4_1_0 : (-8579851/1259712) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_1_4_1_1 : (-165374951/24000000) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_1_4 : (0:ℝ) < (157/32) - (3/2) * (96/145) * (256/6561) * (211/32) := by norm_num
+theorem lowalpha_gap_pos_2_1_0_0 : (0:ℝ) < (0) * ((-3/2) * (2/3) + (3/2)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_1_0_1 : (0:ℝ) < (4/3) * ((-3/2) * (2/3) + (3/2)) + (3/4) * (2/3) + (3/2) - 4 * (1024/19683) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_1_1_0 : (0:ℝ) < (0) * ((-3/2) * (22/13) + (3/2)) + (3/4) * (22/13) + (3/2) - 4 * (0) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_1_1_1 : (0:ℝ) < (4/3) * ((-3/2) * (22/13) + (3/2)) + (3/4) * (22/13) + (3/2) - 4 * (1024/19683) * (1 - (1/4)) := by norm_num
+theorem hi2min_gt_2_1 : (2/3 : ℝ) < (136150/85293) := by norm_num
+theorem root2_deriv_nonpos_2_1_0_0 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_1_0_1 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_1_1_0 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_1_1_1 : (0) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_2_1 : (0:ℝ) < (13/8) - (3/2) * (8/3) * (256/6561) * (13/8) := by norm_num
+theorem lowalpha_gap_pos_2_2_0_0 : (0:ℝ) < (0) * ((-21/8) * (2/3) + (3/2)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_2_0_1 : (0:ℝ) < (8/9) * ((-21/8) * (2/3) + (3/2)) + (3/4) * (2/3) + (3/2) - 4 * (2048/59049) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_2_1_0 : (0:ℝ) < (0) * ((-21/8) * (50/47) + (3/2)) + (3/4) * (50/47) + (3/2) - 4 * (0) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_2_1_1 : (0:ℝ) < (8/9) * ((-21/8) * (50/47) + (3/2)) + (3/4) * (50/47) + (3/2) - 4 * (2048/59049) * (1 - (1/4)) := by norm_num
+theorem hi2min_gt_2_2 : (2/3 : ℝ) < (311666/308367) := by norm_num
+theorem root2_deriv_nonpos_2_2_0_0 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_2_0_1 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_2_1_0 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_2_1_1 : (0) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_2_2 : (0:ℝ) < (47/16) - (3/2) * (16/9) * (256/6561) * (47/16) := by norm_num
+theorem lowalpha_gap_pos_2_3_0_0 : (0:ℝ) < (0) * ((-69/16) * (2/3) + (3/2)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_3_0_1 : (0:ℝ) < (16/27) * ((-69/16) * (2/3) + (3/2)) + (3/4) * (2/3) + (3/2) - 4 * (4096/177147) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_3_1_0 : (0:ℝ) < (0) * ((-69/16) * (118/157) + (3/2)) + (3/4) * (118/157) + (3/2) - 4 * (0) * (1 - (1/4)) := by norm_num
+theorem lowalpha_gap_pos_2_3_1_1 : (0:ℝ) < (16/27) * ((-69/16) * (118/157) + (3/2)) + (3/4) * (118/157) + (3/2) - 4 * (4096/177147) * (1 - (1/4)) := by norm_num
+theorem hi2min_gt_2_3 : (2/3 : ℝ) < (741430/1030077) := by norm_num
+theorem root2_deriv_nonpos_2_3_0_0 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_3_0_1 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_3_1_0 : (0) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_2_3_1_1 : (0) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_2_3 : (0:ℝ) < (157/32) - (3/2) * (32/27) * (256/6561) * (157/32) := by norm_num
+theorem lowalpha_gap_pos_3_2_0_0 : (0:ℝ) < (0) * ((-145/48) * (2/3) + (11/6)) + (3/4) * (2/3) + (3/2) - 4 * (0) * (1 - (1/8)) := by norm_num
+theorem lowalpha_gap_pos_3_2_0_1 : (0:ℝ) < (144/61) * ((-145/48) * (2/3) + (11/6)) + (3/4) * (2/3) + (3/2) - 4 * (8192/133407) * (1 - (1/8)) := by norm_num
+theorem lowalpha_gap_pos_3_2_1_0 : (0:ℝ) < (0) * ((-145/48) * (118/157) + (11/6)) + (3/4) * (118/157) + (3/2) - 4 * (0) * (1 - (1/8)) := by norm_num
+theorem lowalpha_gap_pos_3_2_1_1 : (0:ℝ) < (144/61) * ((-145/48) * (118/157) + (11/6)) + (3/4) * (118/157) + (3/2) - 4 * (8192/133407) * (1 - (1/8)) := by norm_num
+theorem hi2min_gt_3_2 : (2/3 : ℝ) < (1417250/2092959) := by norm_num
+theorem root2_deriv_nonpos_3_2_0_0 : (-875495/839808) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_3_2_0_1 : (-3374999/3200000) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_3_2_1_0 : (-875495/839808) ≤ (0:ℝ) := by norm_num
+theorem root2_deriv_nonpos_3_2_1_1 : (-3374999/3200000) ≤ (0:ℝ) := by norm_num
+theorem kh_denmin_pos_3_2 : (0:ℝ) < (157/32) - (3/2) * (288/61) * (256/6561) * (103/32) := by norm_num
+
+end BandJ2Stage3

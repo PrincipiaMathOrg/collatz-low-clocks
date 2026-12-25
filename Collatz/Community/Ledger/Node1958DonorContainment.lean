@@ -1,0 +1,196 @@
+import Mathlib.Tactic
+
+namespace CollatzConjecture.Node1958DonorContainment
+
+/-- The shortcut Collatz map: halve evens, `(3n+1)/2` on odds.
+    This is the `S` formalised here; identifying it with the
+    project's orbit-hit/`Opens` predicate is not proved in this
+    file. -/
+def S (n : ℕ) : ℕ := if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+
+theorem S_even (m : ℕ) : S (2 * m) = m := by
+  unfold S
+  rw [if_pos (by omega)]
+  omega
+
+theorem S_odd (m : ℕ) : S (2 * m + 1) = 3 * m + 2 := by
+  unfold S
+  rw [if_neg (by omega)]
+  omega
+
+/-- Node-1958 donor family data. -/
+def Z (v : ℕ) : ℕ := 321136485767342 + 3 ^ 31 * v
+
+def B (v : ℕ) : ℕ := 8681941830610 + 16698832846848 * v
+
+
+
+theorem donor_paid_step1 (w : ℕ) : S (165805439790550018424832 * w + 5046095110729330385) = 248708159685825027637248 * w + 7569142666093995578 := by
+  rw [show 165805439790550018424832 * w + 5046095110729330385 = 2 * (82902719895275009212416 * w + 2523047555364665192) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step2 (w : ℕ) : S (248708159685825027637248 * w + 7569142666093995578) = 124354079842912513818624 * w + 3784571333046997789 := by
+  rw [show 248708159685825027637248 * w + 7569142666093995578 = 2 * (124354079842912513818624 * w + 3784571333046997789) from by ring, S_even]
+
+theorem donor_paid_step3 (w : ℕ) : S (124354079842912513818624 * w + 3784571333046997789) = 186531119764368770727936 * w + 5676856999570496684 := by
+  rw [show 124354079842912513818624 * w + 3784571333046997789 = 2 * (62177039921456256909312 * w + 1892285666523498894) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step4 (w : ℕ) : S (186531119764368770727936 * w + 5676856999570496684) = 93265559882184385363968 * w + 2838428499785248342 := by
+  rw [show 186531119764368770727936 * w + 5676856999570496684 = 2 * (93265559882184385363968 * w + 2838428499785248342) from by ring, S_even]
+
+theorem donor_paid_step5 (w : ℕ) : S (93265559882184385363968 * w + 2838428499785248342) = 46632779941092192681984 * w + 1419214249892624171 := by
+  rw [show 93265559882184385363968 * w + 2838428499785248342 = 2 * (46632779941092192681984 * w + 1419214249892624171) from by ring, S_even]
+
+theorem donor_paid_step6 (w : ℕ) : S (46632779941092192681984 * w + 1419214249892624171) = 69949169911638289022976 * w + 2128821374838936257 := by
+  rw [show 46632779941092192681984 * w + 1419214249892624171 = 2 * (23316389970546096340992 * w + 709607124946312085) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step7 (w : ℕ) : S (69949169911638289022976 * w + 2128821374838936257) = 104923754867457433534464 * w + 3193232062258404386 := by
+  rw [show 69949169911638289022976 * w + 2128821374838936257 = 2 * (34974584955819144511488 * w + 1064410687419468128) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step8 (w : ℕ) : S (104923754867457433534464 * w + 3193232062258404386) = 52461877433728716767232 * w + 1596616031129202193 := by
+  rw [show 104923754867457433534464 * w + 3193232062258404386 = 2 * (52461877433728716767232 * w + 1596616031129202193) from by ring, S_even]
+
+theorem donor_paid_step9 (w : ℕ) : S (52461877433728716767232 * w + 1596616031129202193) = 78692816150593075150848 * w + 2394924046693803290 := by
+  rw [show 52461877433728716767232 * w + 1596616031129202193 = 2 * (26230938716864358383616 * w + 798308015564601096) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step10 (w : ℕ) : S (78692816150593075150848 * w + 2394924046693803290) = 39346408075296537575424 * w + 1197462023346901645 := by
+  rw [show 78692816150593075150848 * w + 2394924046693803290 = 2 * (39346408075296537575424 * w + 1197462023346901645) from by ring, S_even]
+
+theorem donor_paid_step11 (w : ℕ) : S (39346408075296537575424 * w + 1197462023346901645) = 59019612112944806363136 * w + 1796193035020352468 := by
+  rw [show 39346408075296537575424 * w + 1197462023346901645 = 2 * (19673204037648268787712 * w + 598731011673450822) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step12 (w : ℕ) : S (59019612112944806363136 * w + 1796193035020352468) = 29509806056472403181568 * w + 898096517510176234 := by
+  rw [show 59019612112944806363136 * w + 1796193035020352468 = 2 * (29509806056472403181568 * w + 898096517510176234) from by ring, S_even]
+
+theorem donor_paid_step13 (w : ℕ) : S (29509806056472403181568 * w + 898096517510176234) = 14754903028236201590784 * w + 449048258755088117 := by
+  rw [show 29509806056472403181568 * w + 898096517510176234 = 2 * (14754903028236201590784 * w + 449048258755088117) from by ring, S_even]
+
+theorem donor_paid_step14 (w : ℕ) : S (14754903028236201590784 * w + 449048258755088117) = 22132354542354302386176 * w + 673572388132632176 := by
+  rw [show 14754903028236201590784 * w + 449048258755088117 = 2 * (7377451514118100795392 * w + 224524129377544058) + 1 from by ring, S_odd]; ring
+
+theorem donor_paid_step15 (w : ℕ) : S (22132354542354302386176 * w + 673572388132632176) = 11066177271177151193088 * w + 336786194066316088 := by
+  rw [show 22132354542354302386176 * w + 673572388132632176 = 2 * (11066177271177151193088 * w + 336786194066316088) from by ring, S_even]
+
+theorem donor_paid_step16 (w : ℕ) : S (11066177271177151193088 * w + 336786194066316088) = 5533088635588575596544 * w + 168393097033158044 := by
+  rw [show 11066177271177151193088 * w + 336786194066316088 = 2 * (5533088635588575596544 * w + 168393097033158044) from by ring, S_even]
+
+theorem donor_paid_start (w : ℕ) : Z (8169 + 268435456 * w) = 165805439790550018424832 * w + 5046095110729330385 := by
+  unfold Z; ring
+
+theorem donor_paid_it1 (w : ℕ) : S^[ 16 ] (165805439790550018424832 * w + 5046095110729330385) = S^[ 15 ] (248708159685825027637248 * w + 7569142666093995578) := by
+  rw [Function.iterate_succ_apply, donor_paid_step1]
+
+theorem donor_paid_it2 (w : ℕ) : S^[ 15 ] (248708159685825027637248 * w + 7569142666093995578) = S^[ 14 ] (124354079842912513818624 * w + 3784571333046997789) := by
+  rw [Function.iterate_succ_apply, donor_paid_step2]
+
+theorem donor_paid_it3 (w : ℕ) : S^[ 14 ] (124354079842912513818624 * w + 3784571333046997789) = S^[ 13 ] (186531119764368770727936 * w + 5676856999570496684) := by
+  rw [Function.iterate_succ_apply, donor_paid_step3]
+
+theorem donor_paid_it4 (w : ℕ) : S^[ 13 ] (186531119764368770727936 * w + 5676856999570496684) = S^[ 12 ] (93265559882184385363968 * w + 2838428499785248342) := by
+  rw [Function.iterate_succ_apply, donor_paid_step4]
+
+theorem donor_paid_it5 (w : ℕ) : S^[ 12 ] (93265559882184385363968 * w + 2838428499785248342) = S^[ 11 ] (46632779941092192681984 * w + 1419214249892624171) := by
+  rw [Function.iterate_succ_apply, donor_paid_step5]
+
+theorem donor_paid_it6 (w : ℕ) : S^[ 11 ] (46632779941092192681984 * w + 1419214249892624171) = S^[ 10 ] (69949169911638289022976 * w + 2128821374838936257) := by
+  rw [Function.iterate_succ_apply, donor_paid_step6]
+
+theorem donor_paid_it7 (w : ℕ) : S^[ 10 ] (69949169911638289022976 * w + 2128821374838936257) = S^[ 9 ] (104923754867457433534464 * w + 3193232062258404386) := by
+  rw [Function.iterate_succ_apply, donor_paid_step7]
+
+theorem donor_paid_it8 (w : ℕ) : S^[ 9 ] (104923754867457433534464 * w + 3193232062258404386) = S^[ 8 ] (52461877433728716767232 * w + 1596616031129202193) := by
+  rw [Function.iterate_succ_apply, donor_paid_step8]
+
+theorem donor_paid_it9 (w : ℕ) : S^[ 8 ] (52461877433728716767232 * w + 1596616031129202193) = S^[ 7 ] (78692816150593075150848 * w + 2394924046693803290) := by
+  rw [Function.iterate_succ_apply, donor_paid_step9]
+
+theorem donor_paid_it10 (w : ℕ) : S^[ 7 ] (78692816150593075150848 * w + 2394924046693803290) = S^[ 6 ] (39346408075296537575424 * w + 1197462023346901645) := by
+  rw [Function.iterate_succ_apply, donor_paid_step10]
+
+theorem donor_paid_it11 (w : ℕ) : S^[ 6 ] (39346408075296537575424 * w + 1197462023346901645) = S^[ 5 ] (59019612112944806363136 * w + 1796193035020352468) := by
+  rw [Function.iterate_succ_apply, donor_paid_step11]
+
+theorem donor_paid_it12 (w : ℕ) : S^[ 5 ] (59019612112944806363136 * w + 1796193035020352468) = S^[ 4 ] (29509806056472403181568 * w + 898096517510176234) := by
+  rw [Function.iterate_succ_apply, donor_paid_step12]
+
+theorem donor_paid_it13 (w : ℕ) : S^[ 4 ] (29509806056472403181568 * w + 898096517510176234) = S^[ 3 ] (14754903028236201590784 * w + 449048258755088117) := by
+  rw [Function.iterate_succ_apply, donor_paid_step13]
+
+theorem donor_paid_it14 (w : ℕ) : S^[ 3 ] (14754903028236201590784 * w + 449048258755088117) = S^[ 2 ] (22132354542354302386176 * w + 673572388132632176) := by
+  rw [Function.iterate_succ_apply, donor_paid_step14]
+
+theorem donor_paid_it15 (w : ℕ) : S^[ 2 ] (22132354542354302386176 * w + 673572388132632176) = S^[ 1 ] (11066177271177151193088 * w + 336786194066316088) := by
+  rw [Function.iterate_succ_apply, donor_paid_step15]
+
+theorem donor_paid_it16 (w : ℕ) : S^[ 1 ] (11066177271177151193088 * w + 336786194066316088) = 5533088635588575596544 * w + 168393097033158044 := by
+  rw [Function.iterate_succ_apply, donor_paid_step16]
+  simp only [Function.iterate_zero, id_eq]
+
+/-- Exact affine value of `S^16` on this donor class, for
+    every `w`: the parity pattern is constant on the class, so
+    each step is an exact affine identity. -/
+theorem donor_paid_eq (w : ℕ) :
+    S^[ 16 ] (Z (8169 + 268435456 * w)) = 5533088635588575596544 * w + 168393097033158044 := by
+  rw [donor_paid_start, donor_paid_it1, donor_paid_it2, donor_paid_it3, donor_paid_it4, donor_paid_it5, donor_paid_it6, donor_paid_it7, donor_paid_it8, donor_paid_it9, donor_paid_it10, donor_paid_it11, donor_paid_it12, donor_paid_it13, donor_paid_it14, donor_paid_it15, donor_paid_it16]
+
+theorem donor_paid_le (w : ℕ) :
+    S^[ 16 ] (Z (8169 + 268435456 * w)) ≤ 2 * B (8169 + 268435456 * w) := by
+  rw [donor_paid_eq]
+  unfold B
+  have hw : 0 ≤ 3432028984234266488832 * w := Nat.zero_le _
+  omega
+
+theorem donor_crossed_step1 (w : ℕ) : S (82902719895275009212416 * w + 73253524012060287809384) = 41451359947637504606208 * w + 36626762006030143904692 := by
+  rw [show 82902719895275009212416 * w + 73253524012060287809384 = 2 * (41451359947637504606208 * w + 36626762006030143904692) from by ring, S_even]
+
+theorem donor_crossed_step2 (w : ℕ) : S (41451359947637504606208 * w + 36626762006030143904692) = 20725679973818752303104 * w + 18313381003015071952346 := by
+  rw [show 41451359947637504606208 * w + 36626762006030143904692 = 2 * (20725679973818752303104 * w + 18313381003015071952346) from by ring, S_even]
+
+theorem donor_crossed_step3 (w : ℕ) : S (20725679973818752303104 * w + 18313381003015071952346) = 10362839986909376151552 * w + 9156690501507535976173 := by
+  rw [show 20725679973818752303104 * w + 18313381003015071952346 = 2 * (10362839986909376151552 * w + 9156690501507535976173) from by ring, S_even]
+
+theorem donor_crossed_step4 (w : ℕ) : S (10362839986909376151552 * w + 9156690501507535976173) = 15544259980364064227328 * w + 13735035752261303964260 := by
+  rw [show 10362839986909376151552 * w + 9156690501507535976173 = 2 * (5181419993454688075776 * w + 4578345250753767988086) + 1 from by ring, S_odd]; ring
+
+theorem donor_crossed_step5 (w : ℕ) : S (15544259980364064227328 * w + 13735035752261303964260) = 7772129990182032113664 * w + 6867517876130651982130 := by
+  rw [show 15544259980364064227328 * w + 13735035752261303964260 = 2 * (7772129990182032113664 * w + 6867517876130651982130) from by ring, S_even]
+
+theorem donor_crossed_step6 (w : ℕ) : S (7772129990182032113664 * w + 6867517876130651982130) = 3886064995091016056832 * w + 3433758938065325991065 := by
+  rw [show 7772129990182032113664 * w + 6867517876130651982130 = 2 * (3886064995091016056832 * w + 3433758938065325991065) from by ring, S_even]
+
+theorem donor_crossed_start (w : ℕ) : Z (118595886 + 134217728 * w) = 82902719895275009212416 * w + 73253524012060287809384 := by
+  unfold Z; ring
+
+theorem donor_crossed_it1 (w : ℕ) : S^[ 6 ] (82902719895275009212416 * w + 73253524012060287809384) = S^[ 5 ] (41451359947637504606208 * w + 36626762006030143904692) := by
+  rw [Function.iterate_succ_apply, donor_crossed_step1]
+
+theorem donor_crossed_it2 (w : ℕ) : S^[ 5 ] (41451359947637504606208 * w + 36626762006030143904692) = S^[ 4 ] (20725679973818752303104 * w + 18313381003015071952346) := by
+  rw [Function.iterate_succ_apply, donor_crossed_step2]
+
+theorem donor_crossed_it3 (w : ℕ) : S^[ 4 ] (20725679973818752303104 * w + 18313381003015071952346) = S^[ 3 ] (10362839986909376151552 * w + 9156690501507535976173) := by
+  rw [Function.iterate_succ_apply, donor_crossed_step3]
+
+theorem donor_crossed_it4 (w : ℕ) : S^[ 3 ] (10362839986909376151552 * w + 9156690501507535976173) = S^[ 2 ] (15544259980364064227328 * w + 13735035752261303964260) := by
+  rw [Function.iterate_succ_apply, donor_crossed_step4]
+
+theorem donor_crossed_it5 (w : ℕ) : S^[ 2 ] (15544259980364064227328 * w + 13735035752261303964260) = S^[ 1 ] (7772129990182032113664 * w + 6867517876130651982130) := by
+  rw [Function.iterate_succ_apply, donor_crossed_step5]
+
+theorem donor_crossed_it6 (w : ℕ) : S^[ 1 ] (7772129990182032113664 * w + 6867517876130651982130) = 3886064995091016056832 * w + 3433758938065325991065 := by
+  rw [Function.iterate_succ_apply, donor_crossed_step6]
+  simp only [Function.iterate_zero, id_eq]
+
+/-- Exact affine value of `S^6` on this donor class, for
+    every `w`: the parity pattern is constant on the class, so
+    each step is an exact affine identity. -/
+theorem donor_crossed_eq (w : ℕ) :
+    S^[ 6 ] (Z (118595886 + 134217728 * w)) = 3886064995091016056832 * w + 3433758938065325991065 := by
+  rw [donor_crossed_start, donor_crossed_it1, donor_crossed_it2, donor_crossed_it3, donor_crossed_it4, donor_crossed_it5, donor_crossed_it6]
+
+theorem donor_crossed_le (w : ℕ) :
+    S^[ 6 ] (Z (118595886 + 134217728 * w)) ≤ 2 * B (118595886 + 134217728 * w) := by
+  rw [donor_crossed_eq]
+  unfold B
+  have hw : 0 ≤ 596493814820404985856 * w := Nat.zero_le _
+  omega
+
+end CollatzConjecture.Node1958DonorContainment

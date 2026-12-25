@@ -1,0 +1,29 @@
+import Collatz.Community.Ledger.Row314Gate20Helpers
+import Collatz.Community.Ledger.Row314LineNineReady
+import Collatz.Community.Ledger.GateK20K23Deck
+import Collatz.Community.Ledger.FactoryWitnessSound
+namespace CollatzConjecture.Row314Gate20Ready
+open Row314Gate20Helpers (X Y)
+open Row314TablePermits (Span checked join)
+open GateK20K23Deck (choose)
+set_option maxRecDepth 95000
+set_option maxHeartbeats 100000000
+set_option exponentiation.threshold 8192
+
+private theorem part144 : Span 385543859986 440301256704 X Y 13824 96 :=
+  checked choose 0x7fb0da4ae2a55ac09436136b00469e03c030f0620ccca7f9c70d86b06c030100ea501115d3a0b42c29c29a480c1bc3406c3303c2c0942fb029c3203e03d4771eb7bca1d29ef5c433cde8cdc4482abae11b364cb7cbd50d4c4345b472ea346c87c16a64880e6aeaaaed27a8a0b6e5b46f1b76e9bd6ffab883 (by decide +kernel)
+private theorem part145 : Span 385543859986 440301256704 X Y 13920 96 :=
+  checked choose 0x13050a8d2916025a7044a480fbc9acc383316eb87f8d40444cb839e1ac0fb7c2e0305701c270302d1e04b0dc331c5721d2354ea9cbd881a78e9ac6c00e6b8adc4d4d6dbb68100c80c0b89e0cc2571c54a49353b82dbd41b1880b0313503ce94e86203c870593514ae41885700c0703c040403619d350c834 (by decide +kernel)
+private theorem part146 : Span 385543859986 440301256704 X Y 14016 96 :=
+  checked choose 0x11e90a3052b444caf5feaa46c51e972f05120802b913596a8bc6416a76bbb868a35384c7af0b8f44d5b54dab57b86cf4a71eaef2e87c59c29fde06ee35050c4774cb4978d6bbdcaaa11fa4a2825b486cbd73f188e0d3340f2ed5b4eddc32f26b1fe166c2140340f16c16c2dbdada51ee2136b03a42d29c35 (by decide +kernel)
+private theorem part147 : Span 385543859986 440301256704 X Y 14112 96 :=
+  checked choose 0xa72a920c13c771c4d4393341600c0311c62162af25c5d09c1cf10251b2e10b467142a9b3339c0a1fc3129ce2f2352eab8b20d1ef1dd28cfe75cf6b21b8b5ebba0aa2825aa751c2f55ba7374d4030b572a7a8b87e8bbc6aaaa6b1be308cf20bb7710165acb3c6cc8990096bba3059a284ca64cda4eb90b478 (by decide +kernel)
+private theorem part148 : Span 385543859986 440301256704 X Y 14208 96 :=
+  checked choose 0xd8970580218833a605dc7e0a0d0874e8a7a4ecc4a46c2e80303c096b01b3520a56292a76e63a6dd7f8410313525c871b057094cda61ac560e9059900941f4d6da03c5271c8206c3c4d45703c2da3c7800ef525ea60f0881442cba8180c40f0b0bc03dfea63051b21db8d582e825a64884d40c1b11064036 (by decide +kernel)
+private theorem part149 : Span 385543859986 440301256704 X Y 14304 96 :=
+  checked choose 0x4ebd7d9f1a87f71062d1a5a35a2a8c4a6beb95fd1f06caecd4d7858bec0f3343cb3d7225edd2ac6c4d425c25e2c46ea3531ed5b54cd3790b6eea2b3cae8cdbc13aa6488e93097f4bc1880f352cfbf7c1d6720c430fb574651eb7aa6d30e53a82ab1abdac1e0d4bd6e6cf321c8078aaaa951f07ac5350e4bc (by decide +kernel)
+private theorem part150 : Span 385543859986 440301256704 X Y 14400 57 :=
+  checked choose 0x2cf6c14020e9aa31fe2aea0aa5acaeed2ab6d9352e1c7b4abdb06c170fd7b67d7358d57811b2f54d6adb3ebbae70ac5aeec531ebaeccaef05b7710aa71dc7088bb2eeac535cc2bb (by decide +kernel)
+theorem range06 : Span 385543859986 440301256704 X Y 13824 633 :=
+  (join (join part144 (join part145 part146)) (join (join part147 part148) (join part149 part150)))
+end CollatzConjecture.Row314Gate20Ready

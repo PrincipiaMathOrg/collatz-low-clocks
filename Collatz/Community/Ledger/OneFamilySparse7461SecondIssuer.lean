@@ -1,0 +1,83 @@
+import Collatz.Community.Ledger.OneFamilySparse7461EarlierLower
+import Collatz.Community.Ledger.OneFamilySparse7461InnerPole
+import Collatz.Community.Ledger.OneFamilySparseFourShellsPaths
+
+namespace CollatzConjecture.OneFamilySparse7461SecondIssuer
+open Function TriplingMersenneSupport TriplingOneFamilySparseRequests OneFamilyChainEndToEnd TriplingPaperOccupancyCensus
+open OneFamilySparseSourceTransport OneFamilySparse7461ThreeIssuers
+open private row keeps iter from Collatz.Community.Ledger.OneFamilySparseFourShellsPaths
+open private worst_halving from Collatz.Community.Ledger.TriplingBinarySurvivalRays
+open private lo hi cheap from Collatz.Community.Ledger.OneFamilySparse7461EarlierLower
+open private keep from Collatz.Community.Ledger.OneFamilySparse7461LowerGuard
+open private move from Collatz.Community.Ledger.OneFamilySparse15063Direct
+set_option maxRecDepth 40000
+set_option maxHeartbeats 4000000
+set_option exponentiation.threshold 2048
+
+private def request : RequestRay := ⟨23679,13824,505162,294912⟩
+private def pack := numericGroup00[0]'(by decide)
+private theorem member : request ∈ paperRequests := by
+  rw [original_numeric_rows]
+  apply List.mem_append_right
+  refine List.mem_flatMap.mpr ⟨pack, List.mem_flatten.mpr ⟨numericGroup00, ?_, ?_⟩, ?_⟩
+  · exact List.mem_of_getElem? (i:=0) (show verifiedPackedGroups[0]?=some numericGroup00 from rfl)
+  · exact List.getElem_mem (n:=0) (by decide : 0<numericGroup00.length)
+  · exact List.mem_of_getElem? (i:=4) (show (certifiedReader pack.count pack.start pack.bits)[4]?=some request by decide +kernel)
+
+private theorem buffer {y h d : ℕ} (init : ∀ i ≤ h,y ≤ walk i y)
+    (last : 2^d*y ≤ shortcutStep^[h] y) (size : Nat.size y ≤ h+d) :
+    drops y (Nat.size y) y = false := by
+  apply keep
+  intro i hi
+  by_cases early : i≤h
+  · simpa only [iter] using init i early
+  · let s:=i-h
+    have hs : s≤d := by dsimp [s];omega
+    have line : 2^s*y ≤ 2^s * shortcutStep^[s] (shortcutStep^[h] y) :=
+      (Nat.mul_le_mul_right y (Nat.pow_le_pow_right (by decide : 0 < 2) hs)).trans (last.trans (worst_halving s _))
+    have clock : i=s+h := by dsimp [s];omega
+    rw [clock, Function.iterate_add_apply]
+    exact Nat.le_of_mul_le_mul_left line (by positivity)
+
+private theorem issued (j : ℕ) (small : j<13088111096036837654156) : S (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) := by
+  have filed : parent request (33221042862904739218067535191175071960048597661048879664630512+87958543975197354803680376665225045987964844485896578193686528*j)=(9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) := by dsimp [request,parent];ring
+  rw [←filed]
+  apply sparse_of_request member (by decide) (by dsimp [request,parent];omega)
+  rw [show source request (33221042862904739218067535191175071960048597661048879664630512+87958543975197354803680376665225045987964844485896578193686528*j)=(459247696536795114950565606482804194775711814066339712483852221567+1215938911913128232806077527020071035737626010173034296949522563072*j) by dsimp [request,source];ring]
+  apply buffer (h:=191) (d:=102)
+  · exact keeps 459247696536795114950565606482804194775711814066339712483852221567 1215938911913128232806077527020071035737626010173034296949522563072 191 j (by decide +kernel)
+  · rw [row 459247696536795114950565606482804194775711814066339712483852221567 1215938911913128232806077527020071035737626010173034296949522563072 191 2708631582417505254238113565912718016070323703532769055490858566107249195014915609265676950714446 7171577699648618772147095694966049924389303221641651391313523966955497254335158940848386874188027 j (by decide +kernel) (by decide +kernel)]
+    norm_num
+    omega
+  · apply Nat.size_le.mpr
+    norm_num
+    omega
+
+theorem originalWindow (j : ℕ) (small : j<13088111096036837654156) {P : ℕ → Prop} (inv : ∀ n,P n ↔ P (shortcutStep n))
+    (below : TriplingAgreementBelowWith V P (buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j))) : Q P (buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j)) := by
+  have floor : buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j) ≤ V (buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j)) := by unfold V rank; split <;> omega
+  have cash : V (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) < V (buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j)) := by
+    have honest : V (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) = (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) := rank_at_sparse (issued j small)
+    rw [honest]
+    exact (show (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) < buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j) by unfold buyer;omega).trans_le floor
+  have donor := below (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) (by omega) (by omega) cash
+  let k:=(1004071650731177785224039660277760719+2658455991569831745807614120560689152*j)
+  have dname : OneFamilySparse7461EarlierLower.earlier (1169392512277340058+4611686018427387904*k) = (9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j) := by dsimp [OneFamilySparse7461EarlierLower.earlier,k];ring
+  have bname : OneFamilySparse7461EarlierLower.buyer (1169392512277340058+4611686018427387904*k) = buyer (4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j) := by dsimp [OneFamilySparse7461EarlierLower.buyer,buyer,k];ring
+  have low := lo k
+  have high := hi k
+  have fee := cheap k
+  rw [bname,dname] at low
+  rw [dname] at high
+  rw [bname] at fee
+  have pos : 0<110463675261830217561194497+435631134457159733867102208*k := by omega
+  have paid := interval OneFamilyPaperSourceRule.sourceRule_paperRequests OneFamilyPaperRequestBounds.paper_ray_bounds inv below pos (fee.trans floor)
+  change P _ ↔ P (9*(9797284192784962452278732938299822821881852033415247199655514060106+25940030120813402299862987243094848762402688217024731668256481345536*j)-1) at donor
+  have eqlow := (move inv low).trans (donor.trans ((OneFamilyChainEndToEnd.label_iterate inv 62 _).trans ((Iff.of_eq (congrArg P high)).trans paid)))
+  have eqn : (21698739849496543181958767638552454553498+21778071482940061661655974875633165533184*(212620442393329+562949953421312*j))=(4630463193176280147061728839858683586150303665784283034+12259964326927110866866776217202473468949912977468817408*j) := by ring
+  have eup := OneFamilySparse7461InnerPole.upper75 (212620442393329+562949953421312*j) inv (eqn.symm ▸ below)
+  rw [eqn] at eup
+  exact eqlow.trans eup.symm
+
+#print axioms originalWindow
+end CollatzConjecture.OneFamilySparse7461SecondIssuer
