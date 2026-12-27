@@ -1,0 +1,640 @@
+import Collatz.Community.Ledger.Row314Shared32DirectSections
+import Collatz.Community.Ledger.Row314Common34C0
+import Collatz.Community.Ledger.Row314Common34C1
+import Collatz.Community.Ledger.Row314Common34C15
+import Collatz.Community.Ledger.Row314Common34C16
+import Collatz.Community.Ledger.Row314Common34C20
+import Collatz.Community.Ledger.Row314Common34C27
+import Collatz.Community.Ledger.Row314Common34C3
+import Collatz.Community.Ledger.Row314Common34C30
+import Collatz.Community.Ledger.Row314Common34C33
+import Collatz.Community.Ledger.Row314Common34C34
+import Collatz.Community.Ledger.Row314Common34C39
+import Collatz.Community.Ledger.Row314Common34C40
+import Collatz.Community.Ledger.Row314Common34C54
+import Collatz.Community.Ledger.Row314Common34C56
+import Collatz.Community.Ledger.Row314Common34C59
+import Collatz.Community.Ledger.Row314Common34C6
+import Collatz.Community.Ledger.Row314Common34C8
+import Collatz.Community.Ledger.Row314Common34F10
+import Collatz.Community.Ledger.Row314Exact30ComplementWallet001
+import Collatz.Community.Ledger.Row314Exact30ComplementWallet034
+import Collatz.Community.Ledger.Row314Exact30ComplementWallet091
+import Collatz.Community.Ledger.Row314Exact30PositiveWallet011
+import Collatz.Community.Ledger.Row314Shared54Carry000
+import Collatz.Community.Ledger.Row314Shared54Carry002
+import Collatz.Community.Ledger.Row314Shared54Carry003
+import Collatz.Community.Ledger.Row314Shared54Carry004
+import Collatz.Community.Ledger.Row314Shared54Carry007
+import Collatz.Community.Ledger.Row314Shared54Carry009
+import Collatz.Community.Ledger.Row314Shared54Carry010
+import Collatz.Community.Ledger.Row314Shared54Carry011
+import Collatz.Community.Ledger.Row314Shared54Carry012
+import Collatz.Community.Ledger.Row314Shared54Carry015
+import Collatz.Community.Ledger.Row314Shared54Carry016
+import Collatz.Community.Ledger.Row314Shared54Carry017
+import Collatz.Community.Ledger.Row314Shared54Carry018
+import Collatz.Community.Ledger.Row314Shared54Carry019
+import Collatz.Community.Ledger.Row314Shared54Carry020
+import Collatz.Community.Ledger.Row314Shared54Carry023
+import Collatz.Community.Ledger.Row314Shared54Floor000
+import Collatz.Community.Ledger.Row314Shared54Floor001
+import Collatz.Community.Ledger.Row314Shared54Floor002
+import Collatz.Community.Ledger.Row314Shared54Floor003
+import Collatz.Community.Ledger.Row314Shared54Floor004
+import Collatz.Community.Ledger.Row314Shared54Floor005
+import Collatz.Community.Ledger.Row314Shared54Floor006
+import Collatz.Community.Ledger.Row314Shared54Floor007
+import Collatz.Community.Ledger.Row314Shared54Floor008
+import Collatz.Community.Ledger.Row314Shared54Floor009
+import Collatz.Community.Ledger.Row314Shared54Floor013
+import Collatz.Community.Ledger.Row314Shared54Floor016
+import Collatz.Community.Ledger.Row314Shared54Floor017
+import Collatz.Community.Ledger.Row314Shared54Floor021
+
+namespace CollatzConjecture.Row314Shared32DirectPage0216
+open Row314Shared32DirectBook (Span Price Entry check markedBuyer)
+open Row314Shared32DirectSections (lookup section_paid)
+open Row314DirectAffineCoupons (val)
+set_option maxRecDepth 16000
+set_option maxHeartbeats 8000000
+
+private def p0 : Price := ⟨(37674436402,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet3 k⟩
+private def p1 : Price := ⟨(372019762,1207959552),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet7 k⟩
+private def p2 : Price := ⟨(1460530,603979776),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet5 k⟩
+private def p3 : Price := ⟨(290319321394,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet27 k⟩
+private def p4 : Price := ⟨(693358354,6879707136),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1730 k⟩
+private def p5 : Price := ⟨(82788222610,73383542784),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry81 k⟩
+private def p6 : Price := ⟨(3097042066,7247757312),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry14 k⟩
+private def p7 : Price := ⟨(456942477106,463856467968),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet64 k⟩
+private def p8 : Price := ⟨(420628114,254803968),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry57 k⟩
+private def p9 : Price := ⟨(825412402,1207959552),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet33 k⟩
+private def p10 : Price := ⟨(33142546738,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet18 k⟩
+private def p11 : Price := ⟨(975999538,1207959552),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet35 k⟩
+private def p12 : Price := ⟨(18347083570,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet38 k⟩
+private def p13 : Price := ⟨(1100105362,764411904),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry9 k⟩
+private def p14 : Price := ⟨(145252638056242,237494511599616),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet34 k⟩
+private def p15 : Price := ⟨(674009650,1207959552),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet13 k⟩
+private def p16 : Price := ⟨(3999368242,4831838208),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet10 k⟩
+private def p17 : Price := ⟨(161613874,301989888),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet28 k⟩
+private def p18 : Price := ⟨(2430748306,2293235712),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry534 k⟩
+private def p19 : Price := ⟨(1306436953906,1391569403904),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet97 k⟩
+private def p20 : Price := ⟨(269733682,301989888),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet24 k⟩
+private def p21 : Price := ⟨(1290041348914,1855425871872),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet148 k⟩
+private def p22 : Price := ⟨(671566058290,1855425871872),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet147 k⟩
+private def p23 : Price := ⟨(53090767666,1855425871872),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet149 k⟩
+private def p24 : Price := ⟨(9242551090,19327352832),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet91 k⟩
+private def p25 : Price := ⟨(149900050,1358954496),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry349 k⟩
+private def p26 : Price := ⟨(3138391954,19327352832),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry317 k⟩
+private def p27 : Price := ⟨(120843154,905969664),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry8 k⟩
+private def p28 : Price := ⟨(178062433426,231928233984),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry372 k⟩
+private def p29 : Price := ⟨(13894730290,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet40 k⟩
+private def p30 : Price := ⟨(412706098,603979776),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet73 k⟩
+private def p31 : Price := ⟨(1843185970,9663676416),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet26 k⟩
+private def p32 : Price := ⟨(101322818866,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet205 k⟩
+private def p33 : Price := ⟨(21108399922,77309411328),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet127 k⟩
+private def p34 : Price := ⟨(106480311058,38654705664),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry43 k⟩
+private def p35 : Price := ⟨(6970495762,38654705664),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry98 k⟩
+private def p36 : Price := ⟨(1414434610,14495514624),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet22 k⟩
+private def p37 : Price := ⟨(6246272818,14495514624),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet37 k⟩
+private def p38 : Price := ⟨(11078111026,14495514624),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet20 k⟩
+private def p39 : Price := ⟨(363824434,603979776),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet36 k⟩
+private def p40 : Price := ⟨(454445362,603979776),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet0 k⟩
+private def p41 : Price := ⟨(22383350578,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet186 k⟩
+private def p42 : Price := ⟨(1627863346,2415919104),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet12 k⟩
+private def p43 : Price := ⟨(2521372978,9663676416),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet152 k⟩
+private def p44 : Price := ⟨(5704726834,9663676416),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet331 k⟩
+private def p45 : Price := ⟨(28010759986,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet151 k⟩
+private def p46 : Price := ⟨(2026081935154,3710851743744),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet52 k⟩
+private def p47 : Price := ⟨(100590856498,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet14 k⟩
+private def p48 : Price := ⟨(76687321906,77309411328),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet47 k⟩
+private def p49 : Price := ⟨(9324701074,7247757312),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry203 k⟩
+private def p50 : Price := ⟨(297576082,679477248),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry206 k⟩
+private def p51 : Price := ⟨(524068498,679477248),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry209 k⟩
+private def p52 : Price := ⟨(18988377490,21743271936),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry258 k⟩
+private def p53 : Price := ⟨(1505904274,764411904),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry159 k⟩
+private def p54 : Price := ⟨(16391605042,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet23 k⟩
+private def p55 : Price := ⟨(6039893458,14495514624),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry542 k⟩
+private def p56 : Price := ⟨(33945011506,154618822656),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet86 k⟩
+private def p57 : Price := ⟨(498520882,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet8 k⟩
+private def p58 : Price := ⟨(578518066,1207959552),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet44 k⟩
+private def p59 : Price := ⟨(124428433042,130459631616),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1917 k⟩
+private def p60 : Price := ⟨(80941889170,130459631616),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry195 k⟩
+private def p61 : Price := ⟨(22959830674,43486543872),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry194 k⟩
+private def p62 : Price := ⟨(60897121426,231928233984),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry79 k⟩
+private def p63 : Price := ⟨(215515944082,231928233984),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry320 k⟩
+private def p64 : Price := ⟨(28970190226,57982058496),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry41 k⟩
+private def p65 : Price := ⟨(2125950994,9663676416),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1107 k⟩
+private def p66 : Price := ⟨(206332646194,618475290624),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet120 k⟩
+private def p67 : Price := ⟨(282956534578,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet65 k⟩
+private def p68 : Price := ⟨(38665594162,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet227 k⟩
+private def p69 : Price := ⟨(797778226,3057647616),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet119 k⟩
+private def p70 : Price := ⟨(469288594,1358954496),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry264 k⟩
+private def p71 : Price := ⟨(4147832438578,4947802324992),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet41 k⟩
+private def p72 : Price := ⟨(127701418546,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet30 k⟩
+private def p73 : Price := ⟨(87035427730,115964116992),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry68 k⟩
+private def p74 : Price := ⟨(48380722066,115964116992),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry67 k⟩
+private def p75 : Price := ⟨(125690133394,115964116992),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry499 k⟩
+private def p76 : Price := ⟨(265647725383474,949978046398464),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Exact30PositiveWallets.ray264 k⟩
+private def p77 : Price := ⟨(582307074182962,949978046398464),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Exact30ComplementWallets.ray820 k⟩
+private def p78 : Price := ⟨(17409682,21233664),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry6 k⟩
+private def p79 : Price := ⟨(294156082,603979776),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet216 k⟩
+private def p80 : Price := ⟨(198693347122,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet50 k⟩
+private def p81 : Price := ⟨(2320404274,28991029248),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet143 k⟩
+private def p82 : Price := ⟨(77380298002,77309411328),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry417 k⟩
+private def p83 : Price := ⟨(70029874,1207959552),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet49 k⟩
+private def p84 : Price := ⟨(383570151058,220150628352),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry641 k⟩
+private def p85 : Price := ⟨(36755837074,77309411328),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1255 k⟩
+private def p86 : Price := ⟨(519768082,2717908992),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry192 k⟩
+private def p87 : Price := ⟨(17626785490,86973087744),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1812 k⟩
+private def p88 : Price := ⟨(1128595684402,1236950581248),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet427 k⟩
+private def p89 : Price := ⟨(5042746162,19327352832),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet74 k⟩
+private def p90 : Price := ⟨(12412746802,38654705664),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.wallet338 k⟩
+private def p91 : Price := ⟨(65945167570,86973087744),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Exact30ComplementWallets.ray38 k⟩
+private def p92 : Price := ⟨(43282019890,77309411328),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet96 k⟩
+private def p93 : Price := ⟨(11017479826,86973087744),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1073 k⟩
+private def p94 : Price := ⟨(184238198578,1236950581248),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Exact30ComplementWallets.ray2184 k⟩
+private def p95 : Price := ⟨(824657554,1358954496),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry14 k⟩
+private def p96 : Price := ⟨(63657547570,154618822656),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet29 k⟩
+private def p97 : Price := ⟨(1277642386,1358954496),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry13 k⟩
+private def p98 : Price := ⟨(14026825522,154618822656),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet82 k⟩
+private def p99 : Price := ⟨(48254906386,77309411328),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1916 k⟩
+private def p100 : Price := ⟨(143387140402,154618822656),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet75 k⟩
+private def p101 : Price := ⟨(6391318834,154618822656),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet392 k⟩
+private def p102 : Price := ⟨(28965468466,77309411328),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet21 k⟩
+private def p103 : Price := ⟨(5640606514,7247757312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet524 k⟩
+private def p104 : Price := ⟨(461729170,859963392),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry977 k⟩
+private def p105 : Price := ⟨(21647757106,28991029248),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet167 k⟩
+private def p106 : Price := ⟨(11984080690,28991029248),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet144 k⟩
+private def p107 : Price := ⟨(422833042,905969664),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry382 k⟩
+private def p108 : Price := ⟨(15467923090,115964116992),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry228 k⟩
+private def p109 : Price := ⟨(18246664594,19327352832),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry378 k⟩
+private def p110 : Price := ⟨(214237057330,309237645312),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet190 k⟩
+private def p111 : Price := ⟨(1410693202,10871635968),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1281 k⟩
+private def p112 : Price := ⟨(8452482706,10871635968),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry467 k⟩
+private def p113 : Price := ⟨(11433045394,19327352832),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.carry96 k⟩
+private def p114 : Price := ⟨(6756124978,8153726976),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet72 k⟩
+private def p115 : Price := ⟨(90318884626,115964116992),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry1108 k⟩
+private def p116 : Price := ⟨(6204261394,19327352832),(2^30),by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Common34Coupons.carry864 k⟩
+private def p117 : Price := ⟨(414337330,8153726976),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet71 k⟩
+private def p118 : Price := ⟨(129222917938,154618822656),1,by
+  intro k
+  simpa only [val,Nat.one_mul] using CollatzConjecture.Row314Shared54Coupons.wallet81 k⟩
+private def prices : Array Price := #[p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31, p32, p33, p34, p35, p36, p37, p38, p39, p40, p41, p42, p43, p44, p45, p46, p47, p48, p49, p50, p51, p52, p53, p54, p55, p56, p57, p58, p59, p60, p61, p62, p63, p64, p65, p66, p67, p68, p69, p70, p71, p72, p73, p74, p75, p76, p77, p78, p79, p80, p81, p82, p83, p84, p85, p86, p87, p88, p89, p90, p91, p92, p93, p94, p95, p96, p97, p98, p99, p100, p101, p102, p103, p104, p105, p106, p107, p108, p109, p110, p111, p112, p113, p114, p115, p116, p117, p118]
+private def entries : Array Entry := #[
+  ⟨596,59049,0,11920115819872688313,1180591620717411303424,false,102⟩,
+  ⟨20279,59049,1,405450656059009789455,1180591620717411303424,false,97⟩,
+  ⟨39962,59049,2,3195924785192587562384,4722366482869645213696,false,98⟩,
+  ⟨7157,19683,3,879187738007050580138239,2417851639229258349412352,true,116⟩,
+  ⟨13718,59049,4,66961379226716493,288230376151711744,true,78⟩,
+  ⟨33401,59049,5,5342434796414142855062,9444732965739290427392,false,98⟩,
+  ⟨53084,59049,6,67925432946617917313550,75557863725914323419136,true,104⟩,
+  ⟨2783,59049,3,116697556901165075813390889,2475880078570760549798248448,true,126⟩,
+  ⟨22466,177147,7,9582427128344237525900,75557863725914323419136,false,110⟩,
+  ⟨81515,177147,8,4450352858067073535864984,9671406556917033397649408,false,103⟩,
+  ⟨140564,1594323,9,26646371679535016209773,302231454903657293676544,false,105⟩,
+  ⟨672005,1594323,10,4076486079384131651262570,9671406556917033397649408,false,115⟩,
+  ⟨1203446,4782969,11,77869741493580189693998474,309485009821345068724781056,false,115⟩,
+  ⟨2797769,4782969,12,724125645736114183742368199,1237940039285380274899124224,false,122⟩,
+  ⟨4392092,4782969,0,35524135171809612772148249,38685626227668133590597632,false,117⟩,
+  ⟨317711,531441,13,5781853866874372688688064,9671406556917033397649408,false,103⟩,
+  ⟨494858,1594323,14,1500942675418897303539652,4835703278458516698824704,false,125⟩,
+  ⟨1026299,4782969,3,2125034679117416359126734451,9903520314283042199192993792,true,128⟩,
+  ⟨2620622,4782969,15,21704832468847055035430912051,39614081257132168796771975168,false,122⟩,
+  ⟨4214945,4782969,3,272730673603315973705897801,309485009821345068724781056,true,123⟩,
+  ⟨1557740,1594323,16,19352554950893192954222405728,19807040628566084398385987584,false,123⟩,
+  ⟨42149,531441,17,6136403735931731859994979,77371252455336267181195264,true,111⟩,
+  ⟨219296,1594323,18,1330284217543492538349761,9671406556917033397649408,false,103⟩,
+  ⟨750737,1594323,19,2277043201591251835449760,4835703278458516698824704,false,116⟩,
+  ⟨1282178,1594323,1,124446217421144236855190070,154742504910672534362390528,true,114⟩,
+  ⟨396443,531441,3,7214654838269488747598847,9671406556917033397649408,true,118⟩,
+  ⟨101198,1594323,20,314308470705118468553862326,4951760157141521099596496896,true,117⟩,
+  ⟨632639,4782969,21,4996986871725189637296,37778931862957161709568,false,111⟩,
+  ⟨2226962,4782969,22,17589964159377576873819,37778931862957161709568,false,111⟩,
+  ⟨3821285,4782969,23,30182941447029964110342,37778931862957161709568,false,111⟩,
+  ⟨1164080,4782969,24,73557167740874549729100,302231454903657293676544,false,109⟩,
+  ⟨2758403,4782969,25,174300986042093647621284,302231454903657293676544,false,102⟩,
+  ⟨4352726,4782969,26,275044804343312745513463,302231454903657293676544,false,109⟩,
+  ⟨278345,1594323,27,824455302925913844276,4722366482869645213696,false,97⟩,
+  ⟨809786,1594323,28,19188619711059697990731,37778931862957161709568,true,108⟩,
+  ⟨1341227,1594323,29,8136088831670293818177135,9671406556917033397649408,false,115⟩,
+  ⟨455492,1594323,17,88418726046035475112345571,309485009821345068724781056,true,113⟩,
+  ⟨986933,4782969,1,1021762111927913767221009300,4951760157141521099596496896,false,119⟩,
+  ⟨2581256,4782969,30,334043603871885933385813509,618970019642690137449562112,false,115⟩,
+  ⟨4175579,4782969,31,65962761688572100325805,75557863725914323419136,true,106⟩,
+  ⟨1518374,1594323,32,4605344780108315431180203,4835703278458516698824704,false,117⟩,
+  ⟨160247,177147,33,34174827235361022314836,37778931862957161709568,false,108⟩,
+  ⟨9344,19683,16,1147837920143634841184056,2417851639229258349412352,false,110⟩,
+  ⟨15905,177147,34,3391993865544075736667,37778931862957161709568,false,107⟩,
+  ⟨74954,177147,31,1023038153804573630284336,2417851639229258349412352,true,111⟩,
+  ⟨134003,177147,16,114311793763395400838861,151115727451828646838272,false,106⟩,
+  ⟨35588,177147,35,59294163761157850121,295147905179352825856,false,100⟩,
+  ⟨94637,4782969,7,382722469908491227060748,19342813113834066795298816,false,118⟩,
+  ⟨1688960,4782969,9,104222516497596946596,295147905179352825856,true,95⟩,
+  ⟨3283283,14348907,0,566525065065153525643092542,2475880078570760549798248448,false,123⟩,
+  ⟨8066252,43046721,36,906131786841627848682185,4835703278458516698824704,false,111⟩,
+  ⟨22415159,43046721,37,2518032879661133414957086,4835703278458516698824704,false,111⟩,
+  ⟨36764066,43046721,38,4129933972480638981231987,4835703278458516698824704,false,111⟩,
+  ⟨12849221,14348907,15,2165148226672194556160734,2417851639229258349412352,false,108⟩,
+  ⟨626078,4782969,39,1296345050624596641498779448,9903520314283042199192993792,false,119⟩,
+  ⟨2220401,4782969,40,17959056596558375161053840,38685626227668133590597632,false,111⟩,
+  ⟨3814724,4782969,41,1928391583694651230703314,2417851639229258349412352,false,113⟩,
+  ⟨1157519,4782969,42,37449003072750715230350768,154742504910672534362390528,false,115⟩,
+  ⟨2751842,4782969,1,89029838042974893351147642,154742504910672534362390528,false,114⟩,
+  ⟨4346165,4782969,0,140610673013199071471944484,154742504910672534362390528,false,119⟩,
+  ⟨271784,4782969,11,1099122955606049256516297,19342813113834066795298816,false,111⟩,
+  ⟨1866107,4782969,1,482990548920580577383417860,1237940039285380274899124224,false,117⟩,
+  ⟨3460430,4782969,43,6997165849081046893357755,9671406556917033397649408,true,113⟩,
+  ⟨803225,1594323,9,38066301711313164197845,75557863725914323419136,false,103⟩,
+  ⟨1334666,4782969,20,2698762934895698716624678,9671406556917033397649408,true,108⟩,
+  ⟨2928989,4782969,39,1480641280133677462293621,2417851639229258349412352,false,107⟩,
+  ⟨4523312,4782969,11,585367507595118142830354314,618970019642690137449562112,false,116⟩,
+  ⟨448931,1594323,1,340410645244426366119714,1208925819614629174706176,false,107⟩,
+  ⟨980372,1594323,44,5947087347594422061507520,9671406556917033397649408,true,113⟩,
+  ⟨1511813,4782969,45,3056963177744477731352417,9671406556917033397649408,false,115⟩,
+  ⟨3106136,4782969,46,401968983256543287289738829,618970019642690137449562112,true,126⟩,
+  ⟨4700459,4782969,16,155722834723184639941870304904,158456325028528675187087900672,false,126⟩,
+  ⟨153686,531441,47,349606480391818445744600,1208925819614629174706176,false,115⟩,
+  ⟨330833,531441,16,47036359599793427332082,75557863725914323419136,false,105⟩,
+  ⟨507980,531441,48,1155557026801571228882050,1208925819614629174706176,false,113⟩,
+  ⟨55271,531441,49,3929104019104111298116,37778931862957161709568,false,103⟩,
+  ⟨232418,531441,7,528706601816207953108474,1208925819614629174706176,false,114⟩,
+  ⟨409565,1594323,50,1213127441433703573798,4722366482869645213696,false,95⟩,
+  ⟨941006,1594323,51,2787249602390251978363,4722366482869645213696,false,95⟩,
+  ⟨1472447,1594323,52,34890974106774403063432,37778931862957161709568,false,103⟩,
+  ⟨114320,531441,53,2080451357436989536501253,9671406556917033397649408,false,103⟩,
+  ⟨291467,531441,54,82878961610562510453923,151115727451828646838272,false,109⟩,
+  ⟨468614,531441,55,4164089711286626856250,4722366482869645213696,true,101⟩,
+  ⟨173369,177147,56,591572266121873733878355,604462909807314587353088,false,113⟩,
+  ⟨4970,59049,57,814050074493955092123946,9671406556917033397649408,false,115⟩,
+  ⟨24653,177147,58,21030480521525865753508,151115727451828646838272,false,104⟩,
+  ⟨83702,177147,59,4462649354508463418724,9444732965739290427392,true,102⟩,
+  ⟨142751,177147,60,7610893676421560227855,9444732965739290427392,true,102⟩,
+  ⟨44336,59049,61,7091459419699196637913,9444732965739290427392,true,102⟩,
+  ⟨11531,59049,1,120873651394578696723660746,618970019642690137449562112,false,116⟩,
+  ⟨31214,59049,62,1248157467939283024623,2361183241434822606848,false,104⟩,
+  ⟨50897,59049,63,2035218548417557226905,2361183241434822606848,false,104⟩,
+  ⟨18092,19683,39,1111219324344985942683885,1208925819614629174706176,false,106⟩,
+  ⟨1325,59049,17,868198678983960270309338,38685626227668133590597632,true,110⟩,
+  ⟨21008,59049,64,1680103445012207617249,4722366482869645213696,false,103⟩,
+  ⟨40691,59049,1,6664654041024012332677140,9671406556917033397649408,false,110⟩,
+  ⟨7886,59049,65,39418041940073459221,295147905179352825856,false,98⟩,
+  ⟨27569,531441,66,250858476885074346906152,4835703278458516698824704,false,118⟩,
+  ⟨204716,531441,67,29105618276634061143453,75557863725914323419136,false,111⟩,
+  ⟨381863,531441,68,3474660662524085479455954,4835703278458516698824704,false,114⟩,
+  ⟨86618,177147,69,2364476523474728606993344,4835703278458516698824704,true,104⟩,
+  ⟨145667,1594323,70,842704267776115030,9223372036854775808,false,87⟩,
+  ⟨677108,1594323,71,1026860413981654681652350,2417851639229258349412352,false,120⟩,
+  ⟨1208549,1594323,72,117299901465050077746547416,154742504910672534362390528,true,122⟩,
+  ⟨322814,1594323,73,29880374127715219699,147573952589676412928,false,99⟩,
+  ⟨854255,1594323,74,79071691657607357342,147573952589676412928,false,99⟩,
+  ⟨1385696,1594323,75,128263009187499494984,147573952589676412928,false,99⟩,
+  ⟨499961,1594323,20,388203638704676055350545382,1237940039285380274899124224,true,115⟩,
+  ⟨1031402,1594323,76,190937595001809473113,295147905179352825856,false,113⟩,
+  ⟨1562843,1594323,77,289320230061593748398,295147905179352825856,false,113⟩,
+  ⟨47252,177147,16,5038577323939029542226,18889465931478580854784,false,103⟩,
+  ⟨106301,177147,78,1416883245970652895060,2361183241434822606848,false,89⟩,
+  ⟨165350,177147,79,1128419495141850673839969,1208925819614629174706176,false,106⟩,
+  ⟨14447,59049,30,2423041153882792095686787034,9903520314283042199192993792,true,119⟩,
+  ⟨34130,59049,3,682379554745809971739,1180591620717411303424,true,105⟩,
+  ⟨53813,59049,1,17214561519759153166090,18889465931478580854784,false,101⟩,
+  ⟨3512,19683,1,220895966436391327605157269,1237940039285380274899124224,true,117⟩,
+  ⟨10073,531441,16,1432162014879432401465,75557863725914323419136,false,105⟩,
+  ⟨187220,531441,3,1744444888854312181727960447,4951760157141521099596496896,true,127⟩,
+  ⟨364367,4782969,1,23576608388204763066621248,309485009821345068724781056,false,115⟩,
+  ⟨1958690,4782969,80,253476556657306238616429867,618970019642690137449562112,false,124⟩,
+  ⟨3553013,4782969,58,28737493533637684443726077,38685626227668133590597632,false,112⟩,
+  ⟨895808,1594323,81,43472873776265661360363620,77371252455336267181195264,true,116⟩,
+  ⟨1427249,1594323,16,8657911407672218802595338,9671406556917033397649408,false,112⟩,
+  ⟨69122,177147,82,28791445917913155934,73786976294838206464,false,99⟩,
+  ⟨128171,531441,1,18660145559977931486033268,77371252455336267181195264,false,113⟩,
+  ⟨305318,531441,1,88901126090180041092862622,154742504910672534362390528,false,114⟩,
+  ⟨482465,1594323,7,11706830088367018267805017,38685626227668133590597632,false,119⟩,
+  ⟨1013906,4782969,41,32802718441230750397338675,154742504910672534362390528,false,119⟩,
+  ⟨2608229,4782969,83,321897710462398256371,590295810358705651712,false,96⟩,
+  ⟨4202552,4782969,7,543857553526716426555730707,618970019642690137449562112,false,123⟩,
+  ⟨1545347,1594323,42,299977980587832858625627492,309485009821345068724781056,false,116⟩,
+  ⟨29756,59049,0,2379713294326229130388,4722366482869645213696,false,104⟩,
+  ⟨49439,59049,1,3953835455282777534954,4722366482869645213696,false,99⟩,
+  ⟨16634,177147,84,886865680236797907118,9444732965739290427392,false,98⟩,
+  ⟨75683,177147,54,32280880017199157730003,75557863725914323419136,false,108⟩,
+  ⟨134732,177147,17,28733417296251966101523,37778931862957161709568,true,100⟩,
+  ⟨36317,59049,85,1452210340655872632622,2361183241434822606848,true,104⟩,
+  ⟨56000,59049,20,2293013935241366358942870,2417851639229258349412352,true,106⟩,
+  ⟨5699,59049,1,30587294693574184043572242398,316912650057057350374175801344,false,125⟩,
+  ⟨25382,177147,86,676636123223072791273,4722366482869645213696,false,97⟩,
+  ⟨84431,531441,1,49168564970665218230157874,309485009821345068724781056,false,115⟩,
+  ⟨261578,1594323,87,96848955097906477910,590295810358705651712,false,99⟩,
+  ⟨793019,1594323,88,4697827603479600455693,9444732965739290427392,true,110⟩,
+  ⟨1324460,1594323,89,4113601357620286463580347420,4951760157141521099596496896,false,123⟩,
+  ⟨438725,1594323,90,1330687004435218389132009,4835703278458516698824704,false,114⟩,
+  ⟨970166,1594323,91,359202648590664545337,590295810358705651712,false,99⟩,
+  ⟨1501607,4782969,92,759081531679038253613625,2417851639229258349412352,true,114⟩,
+  ⟨3095930,4782969,15,195629009761098879593883,302231454903657293676544,false,105⟩,
+  ⟨4690253,4782969,17,1185491312249271909944259,1208925819614629174706176,false,105⟩,
+  ⟨143480,531441,93,10199681187029785601077,37778931862957161709568,false,105⟩,
+  ⟨320627,531441,1,22792658474682172837598,37778931862957161709568,false,102⟩,
+  ⟨497774,1594323,94,377446781464901974123973,1208925819614629174706176,true,117⟩,
+  ⟨1029215,1594323,16,24388189208430573927896,37778931862957161709568,false,104⟩,
+  ⟨1560656,1594323,10,4847195454974585885742791399,4951760157141521099596496896,false,124⟩,
+  ⟨45065,177147,95,2402687020417177852256,9444732965739290427392,false,97⟩,
+  ⟨104114,177147,96,693866417791284332673,1180591620717411303424,false,104⟩,
+  ⟨163163,177147,97,8699175664243371470517,9444732965739290427392,false,97⟩,
+  ⟨12260,59049,54,4016101767979770282432224,19342813113834066795298816,false,116⟩,
+  ⟨31943,59049,98,653981633703612034220770,1208925819614629174706176,false,114⟩,
+  ⟨51626,59049,54,528478453454244212894748,604462909807314587353088,false,111⟩,
+  ⟨18821,59049,17,3010401965367404477923,9444732965739290427392,true,98⟩,
+  ⟨38504,59049,99,192457696477515665220,295147905179352825856,false,101⟩,
+  ⟨58187,177147,100,794187998651187037541551,2417851639229258349412352,false,115⟩,
+  ⟨117236,531441,1,65109804079628085151,295147905179352825856,false,95⟩,
+  ⟨294383,1594323,83,7143093660960352302384719,38685626227668133590597632,false,112⟩,
+  ⟨825824,4782969,45,6679434134505465610861309,38685626227668133590597632,false,117⟩,
+  ⟨2420147,4782969,47,78298571508246040564241420,154742504910672534362390528,false,122⟩,
+  ⟨4014470,4782969,3,66498256116976751966739927967,79228162514264337593543950336,true,131⟩,
+  ⟨1357265,1594323,33,32933511146072441362783105,38685626227668133590597632,false,118⟩,
+  ⟨471530,1594323,17,2860374143786425119779227,9671406556917033397649408,true,108⟩,
+  ⟨1002971,4782969,101,63376836764848294295095,302231454903657293676544,false,112⟩,
+  ⟨2597294,4782969,102,164120655066067392187276,302231454903657293676544,true,111⟩,
+  ⟨4191617,4782969,3,33902652591012670730170756,38685626227668133590597632,true,120⟩,
+  ⟨1534412,1594323,54,9307978515064447384879056,9671406556917033397649408,false,115⟩,
+  ⟨176285,531441,20,25664950309020721107375822,77371252455336267181195264,true,111⟩,
+  ⟨353432,531441,33,13172574155297999402950208478,19807040628566084398385987584,true,127⟩,
+  ⟨530579,1594323,103,205988760744653064608461023,618970019642690137449562112,true,117⟩,
+  ⟨1062020,4782969,16,562943454720750628989129548877,2535301200456458802993406410752,false,130⟩,
+  ⟨2656343,4782969,12,22000685232389118176878985001,39614081257132168796771975168,false,127⟩,
+  ⟨4250666,4782969,1,563286063756264124412850373022,633825300114114700748351602688,false,126⟩,
+  ⟨1593461,1594323,104,1208272344739153299950851,1208925819614629174706176,true,97⟩,
+  ⟨2054,531441,81,146028537628291264100,37778931862957161709568,true,105⟩,
+  ⟨179201,531441,105,12739005825280678500622,37778931862957161709568,true,105⟩,
+  ⟨356348,531441,106,25331983112933065737145,37778931862957161709568,true,105⟩,
+  ⟨61103,531441,64,542960954189052542867,4722366482869645213696,false,103⟩,
+  ⟨238250,531441,107,1058541557572800473716,2361183241434822606848,false,96⟩,
+  ⟨415397,531441,108,1845602638051074675999,2361183241434822606848,false,103⟩,
+  ⟨120152,531441,17,136661547670344790748511,604462909807314587353088,true,104⟩,
+  ⟨297299,531441,109,2641790502131117082287,4722366482869645213696,false,103⟩,
+  ⟨474446,531441,16,8431825326175330973706,9444732965739290427392,false,102⟩,
+  ⟨21737,59049,1,13907234126307008613424,37778931862957161709568,false,102⟩,
+  ⟨41420,59049,30,1656263213372462240621,2361183241434822606848,true,97⟩,
+  ⟨8615,19683,16,16535747803616251367224,37778931862957161709568,false,104⟩,
+  ⟨15176,177147,110,51784400162255357517778,604462909807314587353088,false,114⟩,
+  ⟨74225,177147,79,989343893612084192586,2361183241434822606848,true,97⟩,
+  ⟨133274,177147,11,1819038693468526996345994,2417851639229258349412352,true,108⟩,
+  ⟨34859,59049,111,1393909519879704173194,2361183241434822606848,false,98⟩,
+  ⟨54542,59049,96,558328473691642464122061,604462909807314587353088,false,113⟩,
+  ⟨4241,19683,112,31798553171281223474,147573952589676412928,false,94⟩,
+  ⟨10802,19683,71,10366703449750190223034,18889465931478580854784,false,113⟩,
+  ⟨17363,59049,0,88870357832407380486804,302231454903657293676544,false,110⟩,
+  ⟨37046,531441,113,82297819502442047907,1180591620717411303424,false,101⟩,
+  ⟨214193,531441,11,1948992961501508194504394,4835703278458516698824704,false,109⟩,
+  ⟨391340,531441,1,1780447027160506880389642,2417851639229258349412352,false,108⟩,
+  ⟨96095,177147,114,327897087358189181370423,604462909807314587353088,false,104⟩,
+  ⟨155144,531441,16,705846298614169836206374,2417851639229258349412352,false,110⟩,
+  ⟨332291,531441,115,5905456425874697731811,9444732965739290427392,true,105⟩,
+  ⟨509438,531441,116,289718423929209425310160,302231454903657293676544,false,109⟩,
+  ⟨56729,177147,67,3171483587213673281085692961,9903520314283042199192993792,true,128⟩,
+  ⟨115778,177147,117,395059632892335246631878,604462909807314587353088,false,104⟩,
+  ⟨174827,177147,118,149136817373693360604058,151115727451828646838272,false,111⟩,
+  ⟨6428,6561,64,72293488521867904033,73786976294838206464,false,97⟩]
+
+private theorem paths : ∀ i : Fin entries.size, check prices entries[i.val] = true := by decide +kernel
+
+private def cover596_729 : Row314OriginalTernaryCover.Cover := (.split (.split (.split (.split (.leaf 0) (.leaf 1) (.leaf 2)) (.leaf 3) (.split (.leaf 4) (.leaf 5) (.leaf 6))) (.split (.split (.leaf 7) (.split (.leaf 8) (.leaf 9) (.split (.split (.leaf 10) (.leaf 11) (.split (.leaf 12) (.leaf 13) (.leaf 14))) (.leaf 15) (.split (.leaf 16) (.split (.leaf 17) (.leaf 18) (.leaf 19)) (.leaf 20)))) (.split (.split (.leaf 21) (.split (.leaf 22) (.leaf 23) (.leaf 24)) (.leaf 25)) (.split (.split (.leaf 26) (.split (.leaf 27) (.leaf 28) (.leaf 29)) (.split (.leaf 30) (.leaf 31) (.leaf 32))) (.split (.leaf 33) (.leaf 34) (.leaf 35)) (.split (.leaf 36) (.split (.leaf 37) (.leaf 38) (.leaf 39)) (.leaf 40))) (.leaf 41))) (.leaf 42) (.split (.split (.leaf 43) (.leaf 44) (.leaf 45)) (.split (.leaf 46) (.split (.split (.split (.leaf 47) (.leaf 48) (.split (.leaf 49) (.split (.leaf 50) (.leaf 51) (.leaf 52)) (.leaf 53))) (.split (.leaf 54) (.leaf 55) (.leaf 56)) (.split (.leaf 57) (.leaf 58) (.leaf 59))) (.split (.split (.leaf 60) (.leaf 61) (.leaf 62)) (.leaf 63) (.split (.leaf 64) (.leaf 65) (.leaf 66))) (.split (.leaf 67) (.leaf 68) (.split (.leaf 69) (.leaf 70) (.leaf 71)))) (.split (.leaf 72) (.leaf 73) (.leaf 74))) (.split (.split (.leaf 75) (.leaf 76) (.split (.leaf 77) (.leaf 78) (.leaf 79))) (.split (.leaf 80) (.leaf 81) (.leaf 82)) (.leaf 83)))) (.split (.split (.leaf 84) (.split (.leaf 85) (.leaf 86) (.leaf 87)) (.leaf 88)) (.split (.leaf 89) (.leaf 90) (.leaf 91)) (.leaf 92))) (.split (.split (.split (.leaf 93) (.leaf 94) (.leaf 95)) (.split (.leaf 96) (.split (.split (.leaf 97) (.leaf 98) (.leaf 99)) (.leaf 100) (.split (.split (.leaf 101) (.leaf 102) (.leaf 103)) (.split (.leaf 104) (.leaf 105) (.leaf 106)) (.split (.leaf 107) (.leaf 108) (.leaf 109)))) (.split (.leaf 110) (.leaf 111) (.leaf 112))) (.split (.leaf 113) (.leaf 114) (.leaf 115))) (.split (.leaf 116) (.split (.split (.split (.leaf 117) (.leaf 118) (.split (.split (.leaf 119) (.leaf 120) (.leaf 121)) (.leaf 122) (.leaf 123))) (.leaf 124) (.split (.leaf 125) (.leaf 126) (.split (.leaf 127) (.split (.leaf 128) (.leaf 129) (.leaf 130)) (.leaf 131)))) (.leaf 132) (.leaf 133)) (.split (.split (.leaf 134) (.leaf 135) (.leaf 136)) (.leaf 137) (.leaf 138))) (.split (.split (.leaf 139) (.split (.leaf 140) (.split (.leaf 141) (.split (.leaf 142) (.leaf 143) (.leaf 144)) (.split (.leaf 145) (.leaf 146) (.split (.leaf 147) (.leaf 148) (.leaf 149)))) (.split (.leaf 150) (.leaf 151) (.split (.leaf 152) (.leaf 153) (.leaf 154)))) (.split (.leaf 155) (.leaf 156) (.leaf 157))) (.split (.leaf 158) (.leaf 159) (.leaf 160)) (.split (.leaf 161) (.leaf 162) (.split (.leaf 163) (.split (.leaf 164) (.split (.leaf 165) (.split (.leaf 166) (.leaf 167) (.leaf 168)) (.leaf 169)) (.split (.leaf 170) (.split (.leaf 171) (.leaf 172) (.leaf 173)) (.leaf 174))) (.split (.leaf 175) (.leaf 176) (.split (.leaf 177) (.split (.leaf 178) (.leaf 179) (.leaf 180)) (.leaf 181))))))) (.split (.split (.split (.split (.split (.leaf 182) (.leaf 183) (.leaf 184)) (.split (.leaf 185) (.leaf 186) (.leaf 187)) (.split (.leaf 188) (.leaf 189) (.leaf 190))) (.leaf 191) (.leaf 192)) (.leaf 193) (.split (.split (.leaf 194) (.leaf 195) (.leaf 196)) (.leaf 197) (.leaf 198))) (.split (.leaf 199) (.leaf 200) (.split (.leaf 201) (.split (.split (.leaf 202) (.leaf 203) (.leaf 204)) (.leaf 205) (.split (.leaf 206) (.leaf 207) (.leaf 208))) (.split (.leaf 209) (.leaf 210) (.leaf 211)))) (.leaf 212)))
+theorem sector596_729 : Span 596 729 := section_paid cover596_729 paths (by decide +kernel)
+#print axioms sector596_729
+end CollatzConjecture.Row314Shared32DirectPage0216

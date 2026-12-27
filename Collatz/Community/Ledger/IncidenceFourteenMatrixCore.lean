@@ -1,0 +1,120 @@
+import Collatz.Community.Ledger.IncidenceFiveStepCore
+
+/- Distinct requests and sparse pivots,
+   fourteen-matrix slice (lean-0bbef7abaf72):
+   14 incidence matrices each admit
+   five-step grounding, final determinant
+   exactly 1, uniquely solvable.
+   NOT established: SourceRule, actual
+   requests/pivots, incidence identification,
+   StepOnS. Collatz is not proved; remainder
+   released open. -/
+
+namespace IncidenceFourteenMatrixCore
+
+open Matrix
+
+theorem fourteen_matrix_grounding {n : ℕ}
+    {A0 A1 A2 A3 A4 A5 A6 A7 A8 A9 A10 A11 A12 A13 : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2)}
+    (hA0 : A0.det ≠ 0) (hA1 : A1.det ≠ 0) (hA2 : A2.det ≠ 0) (hA3 : A3.det ≠ 0) (hA4 : A4.det ≠ 0) (hA5 : A5.det ≠ 0) (hA6 : A6.det ≠ 0) (hA7 : A7.det ≠ 0) (hA8 : A8.det ≠ 0) (hA9 : A9.det ≠ 0) (hA10 : A10.det ≠ 0) (hA11 : A11.det ≠ 0) (hA12 : A12.det ≠ 0) (hA13 : A13.det ≠ 0) :
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) ∧
+    (∃ M : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2),
+      M.det = 1 ∧ ∃ i j, M i j = 1 ∧
+        (M.updateRow i (Pi.single j 1)).det = 1 ∧
+        ∀ b : Fin (n + 1) → ZMod 2,
+          ∃! x, (M.updateRow i (Pi.single j 1)) *ᵥ x = b) := by
+  obtain ⟨M0, hM0, i0, j0, hij0, hdet0, hs0⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA0
+  obtain ⟨M1, hM1, i1, j1, hij1, hdet1, hs1⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA1
+  obtain ⟨M2, hM2, i2, j2, hij2, hdet2, hs2⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA2
+  obtain ⟨M3, hM3, i3, j3, hij3, hdet3, hs3⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA3
+  obtain ⟨M4, hM4, i4, j4, hij4, hdet4, hs4⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA4
+  obtain ⟨M5, hM5, i5, j5, hij5, hdet5, hs5⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA5
+  obtain ⟨M6, hM6, i6, j6, hij6, hdet6, hs6⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA6
+  obtain ⟨M7, hM7, i7, j7, hij7, hdet7, hs7⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA7
+  obtain ⟨M8, hM8, i8, j8, hij8, hdet8, hs8⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA8
+  obtain ⟨M9, hM9, i9, j9, hij9, hdet9, hs9⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA9
+  obtain ⟨M10, hM10, i10, j10, hij10, hdet10, hs10⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA10
+  obtain ⟨M11, hM11, i11, j11, hij11, hdet11, hs11⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA11
+  obtain ⟨M12, hM12, i12, j12, hij12, hdet12, hs12⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA12
+  obtain ⟨M13, hM13, i13, j13, hij13, hdet13, hs13⟩ :=
+    IncidenceFiveStepCore.five_step_grounding hA13
+  exact ⟨⟨M0, hM0, i0, j0, hij0, hdet0, hs0⟩, ⟨M1, hM1, i1, j1, hij1, hdet1, hs1⟩, ⟨M2, hM2, i2, j2, hij2, hdet2, hs2⟩, ⟨M3, hM3, i3, j3, hij3, hdet3, hs3⟩, ⟨M4, hM4, i4, j4, hij4, hdet4, hs4⟩, ⟨M5, hM5, i5, j5, hij5, hdet5, hs5⟩, ⟨M6, hM6, i6, j6, hij6, hdet6, hs6⟩, ⟨M7, hM7, i7, j7, hij7, hdet7, hs7⟩, ⟨M8, hM8, i8, j8, hij8, hdet8, hs8⟩, ⟨M9, hM9, i9, j9, hij9, hdet9, hs9⟩, ⟨M10, hM10, i10, j10, hij10, hdet10, hs10⟩, ⟨M11, hM11, i11, j11, hij11, hdet11, hs11⟩, ⟨M12, hM12, i12, j12, hij12, hdet12, hs12⟩, ⟨M13, hM13, i13, j13, hij13, hdet13, hs13⟩⟩
+
+end IncidenceFourteenMatrixCore
