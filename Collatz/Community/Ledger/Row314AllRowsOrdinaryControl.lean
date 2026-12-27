@@ -1,0 +1,85 @@
+import Collatz.Community.Ledger.Row314VolunteerAffineByteReplay
+
+namespace CollatzConjecture.Row314AllRowsOrdinaryControl
+open Function
+open Row314VolunteerAffineByteReplay (replay replay_sound)
+
+set_option autoImplicit false
+set_option maxRecDepth 80000
+set_option maxHeartbeats 6000000
+set_option exponentiation.threshold 4096
+
+def offset : ℕ := 0x236b5159ddc4c170602b911c71ec7df91bcb5f0a78b0541d8daebc843b67e9fd28161bd1036880fd7d7ab194ae54c7a8dd0712e18729843808a02d9eff16b932c3c68891fc9bb65864aacc03e1730578c02dcb2bb3e7bd63bcd98301e5cdba67a2191751e593841ebef31096b4ec877af20358a6acac9ae163b1c6cc20e407d8c3b6a062e36ee752026a9197d89524d14eb7b28088db09bc26ff630b6cc75e4197a88d2ff71d366227fe54b40b95494e07a7922412213ba600faf7d661def7b2b35ac21f76f0db629130dd1aac078
+def period : ℕ := 2^1650
+def common (n : ℕ) : ℕ := 0x1cefb43aa5df0f10a6d84d1fd68d36af2b660348b9582d66560623fe1118afdb3611c21c4f6cb05d6984b5241bbbb0fba2ea21988c93033ce4d35b5223f6f0a345962bb3f18c31ec86c85f679f2c64f9c2bcc6e572d2e56b32d4c1aa9c61b22820bf68abbe3b5f37f008104e57b5add0ee4de56d535b7240e7dbed96d5c5cab03360e269ff179fafe3a4b952f05e3d9041a13d8e2cee30b169a3a689579b957208cee9836e1a798+0x344932177cc854ce2b564a628ff4549af0cb90f747140ec23d29010b7215f1f19e177c27496e3389b4a4be43e776129991a268a614f741a37b06a6746163e474a0febb5625473ffe6776279b838d74e1019cdb4479a067d07c90989f26cdacb10401fae5afc4e2d4a9c000c6823fb055d6df9f8b456142927b5f7cb6a85a5906ddc7cf4d112417b534b435d279a9fc675b0a58a85406faf4fb1a1621a120f67b62b515b9f1824f1*n
+def buyer (u s n : ℕ) : ℕ := 82+576*(u+s*(offset+period*n))
+private def first (u s : ℕ) : ℕ := 82+576*(u+s*offset)
+private def stride (s : ℕ) : ℕ := 576*s*period
+
+private theorem form (u s n : ℕ) : buyer u s n = first u s + stride s*n := by
+  unfold buyer first stride
+  ring
+
+private theorem upper_form (u s n : ℕ) :
+    9*buyer u s n-1 = (9*first u s-1)+(9*stride s)*n := by
+  rw [form, Nat.mul_add, ← Nat.mul_assoc]
+  have hp : 0 < first u s := by unfold first; omega
+  omega
+
+private theorem follow {P : ℕ → Prop} (inv : ∀ x, P x ↔ P (shortcutStep x)) (h x : ℕ) :
+    P x ↔ P (shortcutStep^[h] x) := by
+  induction h with
+  | zero => rfl
+  | succ h ih => rw [Function.iterate_succ_apply']; exact ih.trans (inv _)
+
+private theorem b08_lower_checked :
+    replay 1664 (first 35 256) (stride 256) = some (0x1cefb43aa5df0f10a6d84d1fd68d36af2b660348b9582d66560623fe1118afdb3611c21c4f6cb05d6984b5241bbbb0fba2ea21988c93033ce4d35b5223f6f0a345962bb3f18c31ec86c85f679f2c64f9c2bcc6e572d2e56b32d4c1aa9c61b22820bf68abbe3b5f37f008104e57b5add0ee4de56d535b7240e7dbed96d5c5cab03360e269ff179fafe3a4b952f05e3d9041a13d8e2cee30b169a3a689579b957208cee9836e1a798,0x344932177cc854ce2b564a628ff4549af0cb90f747140ec23d29010b7215f1f19e177c27496e3389b4a4be43e776129991a268a614f741a37b06a6746163e474a0febb5625473ffe6776279b838d74e1019cdb4479a067d07c90989f26cdacb10401fae5afc4e2d4a9c000c6823fb055d6df9f8b456142927b5f7cb6a85a5906ddc7cf4d112417b534b435d279a9fc675b0a58a85406faf4fb1a1621a120f67b62b515b9f1824f1) := by decide +kernel
+
+theorem b08_lower (n : ℕ) : shortcutStep^[1664] (buyer 35 256 n) = common n := by
+  rw [form]
+  exact replay_sound _ _ _ _ _ b08_lower_checked n
+
+private theorem b08_upper_checked :
+    replay 1664 (9*first 35 256-1) (9*stride 256) = some (0x1cefb43aa5df0f10a6d84d1fd68d36af2b660348b9582d66560623fe1118afdb3611c21c4f6cb05d6984b5241bbbb0fba2ea21988c93033ce4d35b5223f6f0a345962bb3f18c31ec86c85f679f2c64f9c2bcc6e572d2e56b32d4c1aa9c61b22820bf68abbe3b5f37f008104e57b5add0ee4de56d535b7240e7dbed96d5c5cab03360e269ff179fafe3a4b952f05e3d9041a13d8e2cee30b169a3a689579b957208cee9836e1a798,0x344932177cc854ce2b564a628ff4549af0cb90f747140ec23d29010b7215f1f19e177c27496e3389b4a4be43e776129991a268a614f741a37b06a6746163e474a0febb5625473ffe6776279b838d74e1019cdb4479a067d07c90989f26cdacb10401fae5afc4e2d4a9c000c6823fb055d6df9f8b456142927b5f7cb6a85a5906ddc7cf4d112417b534b435d279a9fc675b0a58a85406faf4fb1a1621a120f67b62b515b9f1824f1) := by decide +kernel
+
+theorem b08_upper (n : ℕ) : shortcutStep^[1664] (9*buyer 35 256 n-1) = common n := by
+  rw [upper_form]
+  exact replay_sound _ _ _ _ _ b08_upper_checked n
+
+theorem b08_original (n : ℕ) {P : ℕ → Prop} (inv : ∀ x, P x ↔ P (shortcutStep x)) :
+    P (buyer 35 256 n) ↔ P (9*buyer 35 256 n-1) := by
+  have lo := follow inv 1664 (buyer 35 256 n)
+  have hi := follow inv 1664 (9*buyer 35 256 n-1)
+  rw [b08_lower] at lo
+  rw [b08_upper] at hi
+  exact lo.trans hi.symm
+
+private theorem run140_lower_checked :
+    replay 1798 (first 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104) (stride 5575186299632655785383929568162090376495104) = some (0x1cefb43aa5df0f10a6d84d1fd68d36af2b660348b9582d66560623fe1118afdb3611c21c4f6cb05d6984b5241bbbb0fba2ea21988c93033ce4d35b5223f6f0a345962bb3f18c31ec86c85f679f2c64f9c2bcc6e572d2e56b32d4c1aa9c61b22820bf68abbe3b5f37f008104e57b5add0ee4de56d535b7240e7dbed96d5c5cab03360e269ff179fafe3a4b952f05e3d9041a13d8e2cee30b169a3a689579b957208cee9836e1a798,0x344932177cc854ce2b564a628ff4549af0cb90f747140ec23d29010b7215f1f19e177c27496e3389b4a4be43e776129991a268a614f741a37b06a6746163e474a0febb5625473ffe6776279b838d74e1019cdb4479a067d07c90989f26cdacb10401fae5afc4e2d4a9c000c6823fb055d6df9f8b456142927b5f7cb6a85a5906ddc7cf4d112417b534b435d279a9fc675b0a58a85406faf4fb1a1621a120f67b62b515b9f1824f1) := by decide +kernel
+
+theorem run140_lower (n : ℕ) : shortcutStep^[1798] (buyer 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104 n) = common n := by
+  rw [form]
+  exact replay_sound _ _ _ _ _ run140_lower_checked n
+
+private theorem run140_upper_checked :
+    replay 1798 (9*first 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104-1) (9*stride 5575186299632655785383929568162090376495104) = some (0x1cefb43aa5df0f10a6d84d1fd68d36af2b660348b9582d66560623fe1118afdb3611c21c4f6cb05d6984b5241bbbb0fba2ea21988c93033ce4d35b5223f6f0a345962bb3f18c31ec86c85f679f2c64f9c2bcc6e572d2e56b32d4c1aa9c61b22820bf68abbe3b5f37f008104e57b5add0ee4de56d535b7240e7dbed96d5c5cab03360e269ff179fafe3a4b952f05e3d9041a13d8e2cee30b169a3a689579b957208cee9836e1a798,0x344932177cc854ce2b564a628ff4549af0cb90f747140ec23d29010b7215f1f19e177c27496e3389b4a4be43e776129991a268a614f741a37b06a6746163e474a0febb5625473ffe6776279b838d74e1019cdb4479a067d07c90989f26cdacb10401fae5afc4e2d4a9c000c6823fb055d6df9f8b456142927b5f7cb6a85a5906ddc7cf4d112417b534b435d279a9fc675b0a58a85406faf4fb1a1621a120f67b62b515b9f1824f1) := by decide +kernel
+
+theorem run140_upper (n : ℕ) : shortcutStep^[1798] (9*buyer 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104 n-1) = common n := by
+  rw [upper_form]
+  exact replay_sound _ _ _ _ _ run140_upper_checked n
+
+theorem run140_original (n : ℕ) {P : ℕ → Prop} (inv : ∀ x, P x ↔ P (shortcutStep x)) :
+    P (buyer 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104 n) ↔ P (9*buyer 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104 n-1) := by
+  have lo := follow inv 1798 (buyer 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104 n)
+  have hi := follow inv 1798 (9*buyer 753300206466140733690421210512984776522315 5575186299632655785383929568162090376495104 n-1)
+  rw [run140_lower] at lo
+  rw [run140_upper] at hi
+  exact lo.trans hi.symm
+
+#print axioms b08_lower
+#print axioms b08_upper
+#print axioms b08_original
+#print axioms run140_lower
+#print axioms run140_upper
+#print axioms run140_original
+end CollatzConjecture.Row314AllRowsOrdinaryControl

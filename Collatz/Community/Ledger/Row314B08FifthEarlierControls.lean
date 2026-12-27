@@ -1,0 +1,77 @@
+import Collatz.Community.Ledger.Row314B08FifthEarlier
+import Collatz.Community.Ledger.Row314VolunteerAffineByteReplay
+
+namespace CollatzConjecture.Row314B08FifthEarlierControls
+
+open Axis36OddGate (N Agree)
+open Axis36ReturnPrice (buyer)
+open Row314B08SixArms (Y2 Y3)
+open Row314B08GateFourInterior (BuyerExclusion)
+open Row314CriticalOriginal (old)
+open Row314CommonRank (Below)
+open Row314VolunteerAffineByteReplay (replay replay_sound)
+set_option autoImplicit false
+set_option maxRecDepth 12000
+set_option maxHeartbeats 5000000
+
+def v30450 (k : ℕ) := 30450+85070591730234615865843651857942052864*k
+def w30450 (k : ℕ) := 30449+85070591730234615865843651857942052864*k
+
+theorem words30450_0 :
+    replay 125 35391528426125 98874270742940552890416918001049005962704191488 = some (1307,3649600726280146254718103955713167842) ∧
+    replay 125 318513295481917 889868436686464976013752262009441053664337723392 = some (1307,3649600726280146254718103955713167842) := by decide +kernel
+
+theorem words30450_1 :
+    replay 126 318523755835120 889868436686464976013752262009441053664337723392 = some (5879,16423203268260658146231467800709255289) ∧
+    replay 126 2866619659337225 8008815930178184784123770358084969482979039510528 = some (5879,16423203268260658146231467800709255289) := by decide +kernel
+
+theorem paths30450 (k : ℕ) : ShortcutMeets (N (v30450 k)) (Y2 (w30450 k)) ∧ ShortcutMeets (Y2 (v30450 k)) (Y3 (w30450 k)) := by
+  constructor
+  · rw [show N (v30450 k) = 35391528426125+98874270742940552890416918001049005962704191488*k by unfold N v30450; omega,
+        show Y2 (w30450 k) = 318513295481917+889868436686464976013752262009441053664337723392*k by unfold Y2 N w30450; omega]
+    exact ⟨125,125,(replay_sound _ _ _ _ _ words30450_0.1 k).trans
+      (replay_sound _ _ _ _ _ words30450_0.2 k).symm⟩
+  · rw [show Y2 (v30450 k) = 318523755835120+889868436686464976013752262009441053664337723392*k by unfold Y2 N v30450; omega,
+        show Y3 (w30450 k) = 2866619659337225+8008815930178184784123770358084969482979039510528*k by unfold Y3 N w30450; omega]
+    exact ⟨126,126,(replay_sound _ _ _ _ _ words30450_1.1 k).trans
+      (replay_sound _ _ _ _ _ words30450_1.2 k).symm⟩
+theorem original30450 (excluded : BuyerExclusion) (k : ℕ) {P : ℕ → Prop}
+    (inv : ∀ n, P n ↔ P (shortcutStep n))
+    (below : Below old P (buyer (v30450 k))) : Agree P (buyer (v30450 k)) :=
+  Row314B08FifthEarlier.original (v := v30450 k) (w := w30450 k) (y := Y2 (v30450 k))
+    excluded (by unfold w30450 v30450; omega)
+    (Or.inr (Or.inl rfl)) (Or.inl (paths30450 k)) inv below
+
+#print axioms paths30450
+#print axioms original30450
+def v21383 (k : ℕ) := 21383+1569275433846670190958947355801916604025588861116008628224*k
+def w21383 (k : ℕ) := 684273+50216813883093446110686315385661331328818843555712276103168*k
+
+theorem words21383_0 :
+    replay 117 24853303704836 1823908367869692349209116290530106553606439015259551445424283844608 = some (234848,17234752145642077018849583071897935785907192612037205164032) ∧
+    replay 122 7157743268080189 525285609946471396572225491672670687438654436394750816282193747247104 = some (234848,17234752145642077018849583071897935785907192612037205164032) := by decide +kernel
+
+theorem words21383_1 :
+    replay 190 223679733343519 16415175310827231142882046614770958982457951137335963008818554601472 = some (911,66555937033867822607895549241096482953017615834735226163) ∧
+    replay 195 64419689412721673 4727570489518242569150029425054036186947889927552757346539743725223936 = some (911,66555937033867822607895549241096482953017615834735226163) := by decide +kernel
+
+theorem paths21383 (k : ℕ) : ShortcutMeets (N (v21383 k)) (Y2 (w21383 k)) ∧ ShortcutMeets (Y2 (v21383 k)) (Y3 (w21383 k)) := by
+  constructor
+  · rw [show N (v21383 k) = 24853303704836+1823908367869692349209116290530106553606439015259551445424283844608*k by unfold N v21383; omega,
+        show Y2 (w21383 k) = 7157743268080189+525285609946471396572225491672670687438654436394750816282193747247104*k by unfold Y2 N w21383; omega]
+    exact ⟨117,122,(replay_sound _ _ _ _ _ words21383_0.1 k).trans
+      (replay_sound _ _ _ _ _ words21383_0.2 k).symm⟩
+  · rw [show Y2 (v21383 k) = 223679733343519+16415175310827231142882046614770958982457951137335963008818554601472*k by unfold Y2 N v21383; omega,
+        show Y3 (w21383 k) = 64419689412721673+4727570489518242569150029425054036186947889927552757346539743725223936*k by unfold Y3 N w21383; omega]
+    exact ⟨190,195,(replay_sound _ _ _ _ _ words21383_1.1 k).trans
+      (replay_sound _ _ _ _ _ words21383_1.2 k).symm⟩
+theorem original21383 (excluded : BuyerExclusion) (k : ℕ) {P : ℕ → Prop}
+    (inv : ∀ n, P n ↔ P (shortcutStep n))
+    (below : Below old P (buyer (v21383 k))) : Agree P (buyer (v21383 k)) :=
+  Row314B08FifthEarlier.original (v := v21383 k) (w := w21383 k) (y := Y2 (v21383 k))
+    excluded (by unfold w21383 v21383; omega)
+    (Or.inr (Or.inl rfl)) (Or.inl (paths21383 k)) inv below
+
+#print axioms paths21383
+#print axioms original21383
+end CollatzConjecture.Row314B08FifthEarlierControls
