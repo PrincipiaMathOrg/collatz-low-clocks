@@ -1,0 +1,57 @@
+import Collatz.Community.Ledger.OneFamilySparseTenBandRows0
+import Collatz.Community.Ledger.OneFamilySparseTenBandRows1
+import Collatz.Community.Ledger.OneFamilySparseTenBandRows2
+import Collatz.Community.Ledger.OneFamilySparseTenBandRows3
+import Collatz.Community.Ledger.OneFamilySparseTenBandRows4
+namespace CollatzConjecture.OneFamilySparseTenBand
+open TriplingPaperOccupancyCensus TriplingOneFamilySparseRequests TriplingMersenneSupport OneFamilySparseDeadCylinder
+
+private theorem join (gg : List (List PackedChunk)) :
+    (gg.flatten.flatMap readChunk).all checkRay = gg.all passGroup := by
+  induction gg with
+  | nil => rfl
+  | cons g gs ih =>
+    simp only [List.flatten_cons,List.flatMap_append,List.all_append,
+      List.all_cons,ih,passGroup,List.all_flatMap]
+    rfl
+
+private theorem whole_cons (g : List PackedChunk) (gs : List (List PackedChunk))
+    (head : passGroup g = true) (tail : gs.all passGroup = true) :
+    (g::gs).all passGroup = true := Bool.and_eq_true_iff.mpr ⟨head,tail⟩
+
+private theorem all_groups : verifiedPackedGroups.all passGroup = true := by
+  unfold verifiedPackedGroups
+  refine whole_cons numericGroup00 _ rows00 ?_
+  refine whole_cons numericGroup01 _ rows01 ?_
+  refine whole_cons numericGroup02 _ rows02 ?_
+  refine whole_cons numericGroup03 _ rows03 ?_
+  refine whole_cons numericGroup04 _ rows04 ?_
+  refine whole_cons numericGroup05 _ rows05 ?_
+  refine whole_cons numericGroup06 _ rows06 ?_
+  refine whole_cons numericGroup07 _ rows07 ?_
+  refine whole_cons numericGroup08 _ rows08 ?_
+  refine whole_cons numericGroup09 _ rows09 ?_
+  refine whole_cons numericGroup10 _ rows10 ?_
+  refine whole_cons numericGroup11 _ rows11 ?_
+  refine whole_cons numericGroup12 _ rows12 ?_
+  refine whole_cons numericGroup13 _ rows13 ?_
+  refine whole_cons numericGroup14 _ rows14 ?_
+  refine whole_cons numericGroup15 _ rows15 ?_
+  refine whole_cons numericGroup16 _ rows16 ?_
+  refine whole_cons numericGroup17 _ rows17 ?_
+  refine whole_cons numericGroup18 _ rows18 ?_
+  rfl
+
+private theorem joined (xs : List RequestRay) (gg : List (List PackedChunk)) (heads : xs.all checkRay = true)
+    (all_groups : gg.all passGroup = true) :
+    (xs ++ gg.flatten.flatMap readChunk).all checkRay = true := by
+  rw [List.all_append,join,heads,all_groups]; rfl
+
+theorem catalogue : paperRequests.all checkRay = true :=
+  (congrArg (fun xs : List RequestRay => xs.all checkRay) original_numeric_rows).trans
+    (joined initialRequests verifiedPackedGroups (by decide +kernel) all_groups)
+
+
+
+#print axioms catalogue
+end CollatzConjecture.OneFamilySparseTenBand

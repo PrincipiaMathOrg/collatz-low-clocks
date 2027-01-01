@@ -1,0 +1,58 @@
+import Collatz.Community.Ledger.OneFamilySparse14310FrontCharge
+
+namespace CollatzConjecture.OneFamilySparse14310QuarterCharge
+open TriplingOneFamilySparseRequests OneFamilyChainEndToEnd
+open OneFamilySparse14310FrontPorts (Ticket Valid)
+open OneFamilySparse14310FrontCharge (reading)
+open OneFamilySparse14310Earlier (buyer)
+set_option maxRecDepth 50000
+set_option maxHeartbeats 6000000
+
+def tickets : List Ticket := [
+  ⟨257827521, 344373768, 13810803103158693887, 18446744073709551616, 737283337234635034379, 984770902183611232881, 64, 3⟩,
+  ⟨332009777, 344373768, 17784453881467699199, 18446744073709551616, 949414846528733205881, 984770902183611232881, 64, 3⟩,
+  ⟨272260425, 3099363912, 12963481624404410367, 147573952589676412928, 778555655900932088972, 8862938119652501095929, 67, 3⟩,
+  ⟨374222433, 3099363912, 17818328283837349887, 147573952589676412928, 1070126117814316229183, 8862938119652501095929, 67, 3⟩,
+  ⟨2383819481, 3099363912, 113503826310603325439, 147573952589676412928, 6816767940964103548574, 8862938119652501095929, 67, 3⟩,
+  ⟨1072591905, 9298091736, 68094241915575664639, 590295810358705651712, 3067182801292403398007, 26588814358957503287787, 69, 3⟩,
+  ⟨1694761385, 9298091736, 107593103381428436991, 590295810358705651712, 4846338059513779496792, 26588814358957503287787, 69, 3⟩,
+  ⟨3997363449, 9298091736, 253775394317529415679, 590295810358705651712, 11430856750075382701730, 26588814358957503287787, 69, 3⟩,
+  ⟨7607623457, 9298091736, 482975257852623618047, 590295810358705651712, 21754752864008112639191, 26588814358957503287787, 69, 3⟩,
+  ⟨9280916777, 9298091736, 589205446190400733183, 590295810358705651712, 26539700863747192909256, 26588814358957503287787, 69, 3⟩,
+  ⟨1432872833, 83682825624, 80859490493338877951, 4722366482869645213696, 4097441803209496808483, 239299329230617529590083, 72, 3⟩,
+  ⟨46090111649, 83682825624, 2600944660056514756607, 4722366482869645213696, 131799239803867034429255, 239299329230617529590083, 72, 3⟩,
+  ⟨46211395169, 83682825624, 2607788898710045458431, 4722366482869645213696, 132146062043272923372095, 239299329230617529590083, 72, 3⟩,
+  ⟨64545690089, 83682825624, 3642424849057591328767, 4722366482869645213696, 184574794504883647259360, 239299329230617529590083, 72, 3⟩,
+  ⟨387112093841, 753145430616, 19418137350447777710079, 37778931862957161709568, 1106985378452090797436069, 2153693963075557766310747, 75, 3⟩
+]
+theorem validated : tickets.all (fun t=>decide (Valid t))=true := by decide +kernel
+
+theorem original (q : Ticket) (mem : q∈tickets) (k : ℕ) {P : ℕ → Prop}
+    (inv : ∀ n,P n ↔ P (shortcutStep n)) (below : TriplingAgreementBelowWith V P (buyer (q.r+q.stride*k))) :
+    Q P (buyer (q.r+q.stride*k)) :=
+  OneFamilySparse14310FrontPorts.original_of_valid q
+    (of_decide_eq_true (List.all_eq_true.mp validated q mem)) k inv below
+
+def accepted (B : ℕ) : Prop := ∃ t∈tickets,reading t B
+
+theorem funded {B : ℕ} (hit : accepted B) {P : ℕ → Prop} (inv : ∀ n,P n ↔ P (shortcutStep n))
+    (below : TriplingAgreementBelowWith V P B) : Q P B := by
+  obtain ⟨t,mem,hit⟩ := hit
+  exact OneFamilySparse14310FrontCharge.original inv t
+    (of_decide_eq_true (List.all_eq_true.mp validated t mem)) hit below
+
+theorem residual : OneFamilyResidual.StepOn TriplingFullHorizonResidual.Residual4 ↔
+    OneFamilyResidual.StepOn (fun B => TriplingFullHorizonResidual.Residual4 B ∧ ¬accepted B) := by
+  constructor
+  · intro done P inv B pos live res below
+    exact done P inv B pos live res.1 below
+  · intro remaining P inv B pos live res below
+    by_cases hit : accepted B
+    · exact funded hit inv below
+    · exact remaining P inv B pos live ⟨res,hit⟩ below
+
+#print axioms validated
+#print axioms original
+#print axioms funded
+#print axioms residual
+end CollatzConjecture.OneFamilySparse14310QuarterCharge
