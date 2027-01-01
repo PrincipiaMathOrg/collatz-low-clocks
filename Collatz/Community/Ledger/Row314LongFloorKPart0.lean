@@ -1,0 +1,132 @@
+import Collatz.Community.Ledger.Row314LongFloorKCore
+namespace CollatzConjecture.Row314LongFloorK.Part0
+open Row314Shared54Coupons (priced)
+open Row314DirectAffineCoupons (stock)
+set_option maxRecDepth 12000
+set_option maxHeartbeats 5000000
+
+private theorem wallet38806 (k : ℕ) : stock (92565738503048486749350039346 + 34226566206162193840410986545152 * k) = (92565738503048486749350039346 + 34226566206162193840410986545152 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨205714,419904⟩,Row314JointCheap.book729_357,.of729_357,Row314JointCheap.book729_357[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(817384883236430192429 + 302231454903657293676544 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b243_223,.of243_223,Row314FootRank.b243_223[19]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (205714+419904*(817384883236430192429 + 302231454903657293676544 * k)) % 42467328 = 81475282 % 42467328
+    omega
+  · change (92565738503048486749350039346 + 34226566206162193840410986545152 * k) = 55480114+113246208*(817384883236430192429 + 302231454903657293676544 * k)
+    omega
+
+
+private theorem funded38806 : Paid 38806 :=
+  of_fee_one _ (92565738503048486749350039346, 34226566206162193840410986545152) 87 false (fun j => wallet38806 j) (by decide +kernel)
+
+private theorem wallet171001 (k : ℕ) : stock (26105059983911742039012357869362 + 2190500237194380405786303138889728 * k) = (26105059983911742039012357869362 + 2190500237194380405786303138889728 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨345682,419904⟩,Row314JointCheap.book729_600,.of729_600,Row314JointCheap.book729_600[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(230515974397233168628589 + 19342813113834066795298816 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b243_178,.of243_178,Row314FootRank.b243_178[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (345682+419904*(230515974397233168628589 + 19342813113834066795298816 * k)) % 37748736 = 65431954 % 37748736
+    omega
+  · change (26105059983911742039012357869362 + 2190500237194380405786303138889728 * k) = 93228850+113246208*(230515974397233168628589 + 19342813113834066795298816 * k)
+    omega
+
+
+private theorem funded171001 : Paid 171001 :=
+  of_fee_one _ (26105059983911742039012357869362, 2190500237194380405786303138889728) 93 false (fun j => wallet171001 j) (by decide +kernel)
+
+private theorem wallet801739 (k : ℕ) : stock (17211565039538727714586969368370 + 308039095855459744563698878906368 * k) = (17211565039538727714586969368370 + 308039095855459744563698878906368 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inr
+  apply Or.inl
+  refine ⟨Row314JointInterior.b41472_6834,.b41472_6834Path,Row314JointInterior.b41472_6834[3]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+  change (17211565039538727714586969368370 + 308039095855459744563698878906368 * k) % 4174708211712 = 9037378086706 % 4174708211712
+  omega
+
+
+private theorem funded801739 : Paid 801739 :=
+  of_fee_one _ (17211565039538727714586969368370, 308039095855459744563698878906368) 87 true (fun j => wallet801739 j) (by decide +kernel)
+
+private theorem wallet1015557 (k : ℕ) : stock (25233520357451914680005786674 + 356526731314189519170947776512 * k) = (25233520357451914680005786674 + 356526731314189519170947776512 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨546706,419904⟩,Row314JointCheap.book729_220,.of729_220,Row314JointCheap.book729_220[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(2673840030824016431172 + 37778931862957161709568 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b81_28,.of81_28,Row314FootRank.b81_28[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (546706+419904*(2673840030824016431172 + 37778931862957161709568 * k)) % 147456 = 198802 % 147456
+    omega
+  · change (25233520357451914680005786674 + 356526731314189519170947776512 * k) = 12287026+9437184*(2673840030824016431172 + 37778931862957161709568 * k)
+    omega
+
+
+private theorem funded1015557 : Paid 1015557 :=
+  of_fee_one _ (25233520357451914680005786674, 356526731314189519170947776512) 82 false (fun j => wallet1015557 j) (by decide +kernel)
+
+private theorem wallet1205454 (k : ℕ) : stock (15335364450900972670093946704690 + 182541686432865033815525261574144 * k) = (15335364450900972670093946704690 + 182541686432865033815525261574144 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨470098,419904⟩,Row314JointCheap.book729_87,.of729_87,Row314JointCheap.book729_87[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(50781052810950321191197 + 604462909807314587353088 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b243_147,.of243_147,Row314FootRank.b243_147[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (470098+419904*(50781052810950321191197 + 604462909807314587353088 * k)) % 9437184 = 15154066 % 9437184
+    omega
+  · change (15335364450900972670093946704690 + 182541686432865033815525261574144 * k) = 338088754+301989888*(50781052810950321191197 + 604462909807314587353088 * k)
+    omega
+
+
+private theorem funded1205454 : Paid 1205454 :=
+  of_fee_one _ (15335364450900972670093946704690, 182541686432865033815525261574144) 91 false (fun j => wallet1205454 j) (by decide +kernel)
+
+private theorem wallet2513009 (k : ℕ) : stock (3996201706520302925715691240498 + 22817710804108129226940657696768 * k) = (3996201706520302925715691240498 + 22817710804108129226940657696768 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨546706,419904⟩,Row314JointCheap.book729_220,.of729_220,Row314JointCheap.book729_220[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(423452770076359952896508 + 2417851639229258349412352 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b243_130,.of243_130,Row314FootRank.b243_130[8]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (546706+419904*(423452770076359952896508 + 2417851639229258349412352 * k)) % 42467328 = 65222290 % 42467328
+    omega
+  · change (3996201706520302925715691240498 + 22817710804108129226940657696768 * k) = 12287026+9437184*(423452770076359952896508 + 2417851639229258349412352 * k)
+    omega
+
+
+private theorem funded2513009 : Paid 2513009 :=
+  of_fee_one _ (3996201706520302925715691240498, 22817710804108129226940657696768) 88 true (fun j => wallet2513009 j) (by decide +kernel)
+
+private theorem wallet2566817 (k : ℕ) : stock (12245302451897256810647445709618 + 68453132412324387680821973090304 * k) = (12245302451897256810647445709618 + 68453132412324387680821973090304 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨735634,419904⟩,Row314JointCheap.book729_548,.of729_548,Row314JointCheap.book729_548[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(2595117876666865202723066 + 14507109835375550096474112 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b729_87,.of729_87,Row314FootRank.b729_87[5]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (735634+419904*(2595117876666865202723066 + 14507109835375550096474112 * k)) % 84934656 = 95094802 % 84934656
+    omega
+  · change (12245302451897256810647445709618 + 68453132412324387680821973090304 * k) = 8266546+4718592*(2595117876666865202723066 + 14507109835375550096474112 * k)
+    omega
+
+
+private theorem funded2566817 : Paid 2566817 :=
+  of_fee_one _ (12245302451897256810647445709618, 68453132412324387680821973090304) 88 false (fun j => wallet2566817 j) (by decide +kernel)
+
+private theorem wallet3048650 (k : ℕ) : stock (2423990484882381729150871151410 + 11408855402054064613470328848384 * k) = (2423990484882381729150871151410 + 11408855402054064613470328848384 * k) := by
+  apply priced (by omega) (by unfold Row314OwnThreeFourFive.Raised; omega)
+  apply Or.inl
+  apply Or.inl
+  refine ⟨⟨735634,419904⟩,Row314JointCheap.book729_548,.of729_548,Row314JointCheap.book729_548[0]'(by decide +kernel), List.getElem_mem (by decide +kernel),(513710548587879971218292 + 2417851639229258349412352 * k),?_,?_⟩
+  · refine ⟨Row314FootRank.b243_184,.of243_184,Row314FootRank.b243_184[13]'(by decide +kernel), List.getElem_mem (by decide +kernel),?_⟩
+    change (735634+419904*(513710548587879971218292 + 2417851639229258349412352 * k)) % 42467328 = 74659474 % 42467328
+    omega
+  · change (2423990484882381729150871151410 + 11408855402054064613470328848384 * k) = 8266546+4718592*(513710548587879971218292 + 2417851639229258349412352 * k)
+    omega
+
+
+private theorem funded3048650 : Paid 3048650 :=
+  of_fee_one _ (2423990484882381729150871151410, 11408855402054064613470328848384) 87 false (fun j => wallet3048650 j) (by decide +kernel)
+
+def cells : List ℕ := [38806, 171001, 801739, 1015557, 1205454, 2513009, 2566817, 3048650]
+theorem funded : ∀ v ∈ cells, Paid v := by
+  simp only [cells, List.forall_mem_cons]
+  exact ⟨funded38806, funded171001, funded801739, funded1015557, funded1205454, funded2513009, funded2566817, funded3048650, fun _ h => by cases h⟩
+
+#print axioms funded
+end CollatzConjecture.Row314LongFloorK.Part0

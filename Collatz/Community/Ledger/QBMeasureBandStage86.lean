@@ -1,0 +1,234 @@
+import Collatz.Community.Ledger.QBMeasureBandStage85
+
+
+/- [lean-e] Q(B) stage 86: further band algebra for qbM inside
+[1, 3/2].  Forty-eight adjacent bands union to the wide band;
+distributive laws for closed, strict and half-open bands.
+M wrappers keep M = qbM explicit, not established here.
+Collatz not proved. -/
+
+namespace CollatzConjecture.QBMeasure
+
+
+theorem qbM_band_union_forty_eight_chain {x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 x32 x33 x34 x35 x36 x37 x38 x39 x40 x41 x42 x43 x44 x45 x46 x47 x48 : ℝ}
+    (hx0x1 : x0 ≤ x1) (hx1x2 : x1 ≤ x2) (hx2x3 : x2 ≤ x3) (hx3x4 : x3 ≤ x4) (hx4x5 : x4 ≤ x5) (hx5x6 : x5 ≤ x6) (hx6x7 : x6 ≤ x7) (hx7x8 : x7 ≤ x8) (hx8x9 : x8 ≤ x9) (hx9x10 : x9 ≤ x10) (hx10x11 : x10 ≤ x11) (hx11x12 : x11 ≤ x12) (hx12x13 : x12 ≤ x13) (hx13x14 : x13 ≤ x14) (hx14x15 : x14 ≤ x15) (hx15x16 : x15 ≤ x16) (hx16x17 : x16 ≤ x17) (hx17x18 : x17 ≤ x18) (hx18x19 : x18 ≤ x19) (hx19x20 : x19 ≤ x20) (hx20x21 : x20 ≤ x21) (hx21x22 : x21 ≤ x22) (hx22x23 : x22 ≤ x23) (hx23x24 : x23 ≤ x24) (hx24x25 : x24 ≤ x25) (hx25x26 : x25 ≤ x26) (hx26x27 : x26 ≤ x27) (hx27x28 : x27 ≤ x28) (hx28x29 : x28 ≤ x29) (hx29x30 : x29 ≤ x30) (hx30x31 : x30 ≤ x31) (hx31x32 : x31 ≤ x32) (hx32x33 : x32 ≤ x33) (hx33x34 : x33 ≤ x34) (hx34x35 : x34 ≤ x35) (hx35x36 : x35 ≤ x36) (hx36x37 : x36 ≤ x37) (hx37x38 : x37 ≤ x38) (hx38x39 : x38 ≤ x39) (hx39x40 : x39 ≤ x40) (hx40x41 : x40 ≤ x41) (hx41x42 : x41 ≤ x42) (hx42x43 : x42 ≤ x43) (hx43x44 : x43 ≤ x44) (hx44x45 : x44 ≤ x45) (hx45x46 : x45 ≤ x46) (hx46x47 : x46 ≤ x47) (hx47x48 : x47 ≤ x48) :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x0 ≤ qbM θ ∧ qbM θ ≤ x1} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x1 ≤ qbM θ ∧ qbM θ ≤ x2} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x2 ≤ qbM θ ∧ qbM θ ≤ x3} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x3 ≤ qbM θ ∧ qbM θ ≤ x4} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x4 ≤ qbM θ ∧ qbM θ ≤ x5} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x5 ≤ qbM θ ∧ qbM θ ≤ x6} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x6 ≤ qbM θ ∧ qbM θ ≤ x7} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x7 ≤ qbM θ ∧ qbM θ ≤ x8} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x8 ≤ qbM θ ∧ qbM θ ≤ x9} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x9 ≤ qbM θ ∧ qbM θ ≤ x10} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x10 ≤ qbM θ ∧ qbM θ ≤ x11} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x11 ≤ qbM θ ∧ qbM θ ≤ x12} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x12 ≤ qbM θ ∧ qbM θ ≤ x13} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x13 ≤ qbM θ ∧ qbM θ ≤ x14} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x14 ≤ qbM θ ∧ qbM θ ≤ x15} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x15 ≤ qbM θ ∧ qbM θ ≤ x16} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x16 ≤ qbM θ ∧ qbM θ ≤ x17} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x17 ≤ qbM θ ∧ qbM θ ≤ x18} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x18 ≤ qbM θ ∧ qbM θ ≤ x19} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x19 ≤ qbM θ ∧ qbM θ ≤ x20} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x20 ≤ qbM θ ∧ qbM θ ≤ x21} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x21 ≤ qbM θ ∧ qbM θ ≤ x22} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x22 ≤ qbM θ ∧ qbM θ ≤ x23} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x23 ≤ qbM θ ∧ qbM θ ≤ x24} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x24 ≤ qbM θ ∧ qbM θ ≤ x25} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x25 ≤ qbM θ ∧ qbM θ ≤ x26} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x26 ≤ qbM θ ∧ qbM θ ≤ x27} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x27 ≤ qbM θ ∧ qbM θ ≤ x28} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x28 ≤ qbM θ ∧ qbM θ ≤ x29} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x29 ≤ qbM θ ∧ qbM θ ≤ x30} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x30 ≤ qbM θ ∧ qbM θ ≤ x31} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x31 ≤ qbM θ ∧ qbM θ ≤ x32} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x32 ≤ qbM θ ∧ qbM θ ≤ x33} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x33 ≤ qbM θ ∧ qbM θ ≤ x34} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x34 ≤ qbM θ ∧ qbM θ ≤ x35} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x35 ≤ qbM θ ∧ qbM θ ≤ x36} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x36 ≤ qbM θ ∧ qbM θ ≤ x37} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x37 ≤ qbM θ ∧ qbM θ ≤ x38} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x38 ≤ qbM θ ∧ qbM θ ≤ x39} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x39 ≤ qbM θ ∧ qbM θ ≤ x40} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x40 ≤ qbM θ ∧ qbM θ ≤ x41} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x41 ≤ qbM θ ∧ qbM θ ≤ x42} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x42 ≤ qbM θ ∧ qbM θ ≤ x43} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x43 ≤ qbM θ ∧ qbM θ ≤ x44} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x44 ≤ qbM θ ∧ qbM θ ≤ x45} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x45 ≤ qbM θ ∧ qbM θ ≤ x46} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x46 ≤ qbM θ ∧ qbM θ ≤ x47} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x47 ≤ qbM θ ∧ qbM θ ≤ x48} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x0 ≤ qbM θ ∧ qbM θ ≤ x48} := by
+
+  rw [qbM_band_union_forty_seven_chain hx0x1 hx1x2 hx2x3 hx3x4 hx4x5 hx5x6 hx6x7 hx7x8 hx8x9 hx9x10 hx10x11 hx11x12 hx12x13 hx13x14 hx14x15 hx15x16 hx16x17 hx17x18 hx18x19 hx19x20 hx20x21 hx21x22 hx22x23 hx23x24 hx24x25 hx25x26 hx26x27 hx27x28 hx28x29 hx29x30 hx30x31 hx31x32 hx32x33 hx33x34 hx34x35 hx35x36 hx36x37 hx37x38 hx38x39 hx39x40 hx40x41 hx41x42 hx42x43 hx43x44 hx44x45 hx45x46 hx46x47]
+
+  exact qbM_band_union_adjacent (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans hx0x1 hx1x2) hx2x3) hx3x4) hx4x5) hx5x6) hx6x7) hx7x8) hx8x9) hx9x10) hx10x11) hx11x12) hx12x13) hx13x14) hx14x15) hx15x16) hx16x17) hx17x18) hx18x19) hx19x20) hx20x21) hx21x22) hx22x23) hx23x24) hx24x25) hx25x26) hx26x27) hx27x28) hx28x29) hx29x30) hx30x31) hx31x32) hx32x33) hx33x34) hx34x35) hx35x36) hx36x37) hx37x38) hx38x39) hx39x40) hx40x41) hx41x42) hx42x43) hx43x44) hx44x45) hx45x46) hx46x47) hx47x48
+
+theorem qbM_band_inter_band_union_half_open_left_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_union_band_inter_half_open_left_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_inter_band_union_half_open_right_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_union_band_inter_half_open_right_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_inter_half_open_right_union_band_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_union_half_open_right_inter_band_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_inter_half_open_right_union_strict_band_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem qbM_band_union_half_open_right_inter_strict_band_distrib {a b : ℝ}:
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b}) ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+theorem M_band_union_forty_eight_chain_of_eq_qbM {M : ℝ → ℝ}
+    (hM : ∀ θ : ℝ, 1 ≤ θ → θ ≤ 3 / 2 → M θ = qbM θ)
+    {x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 x32 x33 x34 x35 x36 x37 x38 x39 x40 x41 x42 x43 x44 x45 x46 x47 x48 : ℝ}
+    (hx0x1 : x0 ≤ x1) (hx1x2 : x1 ≤ x2) (hx2x3 : x2 ≤ x3) (hx3x4 : x3 ≤ x4) (hx4x5 : x4 ≤ x5) (hx5x6 : x5 ≤ x6) (hx6x7 : x6 ≤ x7) (hx7x8 : x7 ≤ x8) (hx8x9 : x8 ≤ x9) (hx9x10 : x9 ≤ x10) (hx10x11 : x10 ≤ x11) (hx11x12 : x11 ≤ x12) (hx12x13 : x12 ≤ x13) (hx13x14 : x13 ≤ x14) (hx14x15 : x14 ≤ x15) (hx15x16 : x15 ≤ x16) (hx16x17 : x16 ≤ x17) (hx17x18 : x17 ≤ x18) (hx18x19 : x18 ≤ x19) (hx19x20 : x19 ≤ x20) (hx20x21 : x20 ≤ x21) (hx21x22 : x21 ≤ x22) (hx22x23 : x22 ≤ x23) (hx23x24 : x23 ≤ x24) (hx24x25 : x24 ≤ x25) (hx25x26 : x25 ≤ x26) (hx26x27 : x26 ≤ x27) (hx27x28 : x27 ≤ x28) (hx28x29 : x28 ≤ x29) (hx29x30 : x29 ≤ x30) (hx30x31 : x30 ≤ x31) (hx31x32 : x31 ≤ x32) (hx32x33 : x32 ≤ x33) (hx33x34 : x33 ≤ x34) (hx34x35 : x34 ≤ x35) (hx35x36 : x35 ≤ x36) (hx36x37 : x36 ≤ x37) (hx37x38 : x37 ≤ x38) (hx38x39 : x38 ≤ x39) (hx39x40 : x39 ≤ x40) (hx40x41 : x40 ≤ x41) (hx41x42 : x41 ≤ x42) (hx42x43 : x42 ≤ x43) (hx43x44 : x43 ≤ x44) (hx44x45 : x44 ≤ x45) (hx45x46 : x45 ≤ x46) (hx46x47 : x46 ≤ x47) (hx47x48 : x47 ≤ x48) :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x0 ≤ M θ ∧ M θ ≤ x1} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x1 ≤ M θ ∧ M θ ≤ x2} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x2 ≤ M θ ∧ M θ ≤ x3} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x3 ≤ M θ ∧ M θ ≤ x4} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x4 ≤ M θ ∧ M θ ≤ x5} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x5 ≤ M θ ∧ M θ ≤ x6} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x6 ≤ M θ ∧ M θ ≤ x7} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x7 ≤ M θ ∧ M θ ≤ x8} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x8 ≤ M θ ∧ M θ ≤ x9} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x9 ≤ M θ ∧ M θ ≤ x10} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x10 ≤ M θ ∧ M θ ≤ x11} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x11 ≤ M θ ∧ M θ ≤ x12} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x12 ≤ M θ ∧ M θ ≤ x13} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x13 ≤ M θ ∧ M θ ≤ x14} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x14 ≤ M θ ∧ M θ ≤ x15} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x15 ≤ M θ ∧ M θ ≤ x16} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x16 ≤ M θ ∧ M θ ≤ x17} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x17 ≤ M θ ∧ M θ ≤ x18} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x18 ≤ M θ ∧ M θ ≤ x19} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x19 ≤ M θ ∧ M θ ≤ x20} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x20 ≤ M θ ∧ M θ ≤ x21} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x21 ≤ M θ ∧ M θ ≤ x22} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x22 ≤ M θ ∧ M θ ≤ x23} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x23 ≤ M θ ∧ M θ ≤ x24} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x24 ≤ M θ ∧ M θ ≤ x25} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x25 ≤ M θ ∧ M θ ≤ x26} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x26 ≤ M θ ∧ M θ ≤ x27} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x27 ≤ M θ ∧ M θ ≤ x28} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x28 ≤ M θ ∧ M θ ≤ x29} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x29 ≤ M θ ∧ M θ ≤ x30} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x30 ≤ M θ ∧ M θ ≤ x31} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x31 ≤ M θ ∧ M θ ≤ x32} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x32 ≤ M θ ∧ M θ ≤ x33} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x33 ≤ M θ ∧ M θ ≤ x34} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x34 ≤ M θ ∧ M θ ≤ x35} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x35 ≤ M θ ∧ M θ ≤ x36} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x36 ≤ M θ ∧ M θ ≤ x37} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x37 ≤ M θ ∧ M θ ≤ x38} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x38 ≤ M θ ∧ M θ ≤ x39} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x39 ≤ M θ ∧ M θ ≤ x40} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x40 ≤ M θ ∧ M θ ≤ x41} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x41 ≤ M θ ∧ M θ ≤ x42} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x42 ≤ M θ ∧ M θ ≤ x43} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x43 ≤ M θ ∧ M θ ≤ x44} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x44 ≤ M θ ∧ M θ ≤ x45} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x45 ≤ M θ ∧ M θ ≤ x46} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x46 ≤ M θ ∧ M θ ≤ x47} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x47 ≤ M θ ∧ M θ ≤ x48} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x0 ≤ M θ ∧ M θ ≤ x48} := by
+
+  rw [M_band_eq_qbM_band_of_eq_qbM hM x0 x1, M_band_eq_qbM_band_of_eq_qbM hM x1 x2, M_band_eq_qbM_band_of_eq_qbM hM x2 x3, M_band_eq_qbM_band_of_eq_qbM hM x3 x4, M_band_eq_qbM_band_of_eq_qbM hM x4 x5, M_band_eq_qbM_band_of_eq_qbM hM x5 x6, M_band_eq_qbM_band_of_eq_qbM hM x6 x7, M_band_eq_qbM_band_of_eq_qbM hM x7 x8, M_band_eq_qbM_band_of_eq_qbM hM x8 x9, M_band_eq_qbM_band_of_eq_qbM hM x9 x10, M_band_eq_qbM_band_of_eq_qbM hM x10 x11, M_band_eq_qbM_band_of_eq_qbM hM x11 x12, M_band_eq_qbM_band_of_eq_qbM hM x12 x13, M_band_eq_qbM_band_of_eq_qbM hM x13 x14, M_band_eq_qbM_band_of_eq_qbM hM x14 x15, M_band_eq_qbM_band_of_eq_qbM hM x15 x16, M_band_eq_qbM_band_of_eq_qbM hM x16 x17, M_band_eq_qbM_band_of_eq_qbM hM x17 x18, M_band_eq_qbM_band_of_eq_qbM hM x18 x19, M_band_eq_qbM_band_of_eq_qbM hM x19 x20, M_band_eq_qbM_band_of_eq_qbM hM x20 x21, M_band_eq_qbM_band_of_eq_qbM hM x21 x22, M_band_eq_qbM_band_of_eq_qbM hM x22 x23, M_band_eq_qbM_band_of_eq_qbM hM x23 x24, M_band_eq_qbM_band_of_eq_qbM hM x24 x25, M_band_eq_qbM_band_of_eq_qbM hM x25 x26, M_band_eq_qbM_band_of_eq_qbM hM x26 x27, M_band_eq_qbM_band_of_eq_qbM hM x27 x28, M_band_eq_qbM_band_of_eq_qbM hM x28 x29, M_band_eq_qbM_band_of_eq_qbM hM x29 x30, M_band_eq_qbM_band_of_eq_qbM hM x30 x31, M_band_eq_qbM_band_of_eq_qbM hM x31 x32, M_band_eq_qbM_band_of_eq_qbM hM x32 x33, M_band_eq_qbM_band_of_eq_qbM hM x33 x34, M_band_eq_qbM_band_of_eq_qbM hM x34 x35, M_band_eq_qbM_band_of_eq_qbM hM x35 x36, M_band_eq_qbM_band_of_eq_qbM hM x36 x37, M_band_eq_qbM_band_of_eq_qbM hM x37 x38, M_band_eq_qbM_band_of_eq_qbM hM x38 x39, M_band_eq_qbM_band_of_eq_qbM hM x39 x40, M_band_eq_qbM_band_of_eq_qbM hM x40 x41, M_band_eq_qbM_band_of_eq_qbM hM x41 x42, M_band_eq_qbM_band_of_eq_qbM hM x42 x43, M_band_eq_qbM_band_of_eq_qbM hM x43 x44, M_band_eq_qbM_band_of_eq_qbM hM x44 x45, M_band_eq_qbM_band_of_eq_qbM hM x45 x46, M_band_eq_qbM_band_of_eq_qbM hM x46 x47, M_band_eq_qbM_band_of_eq_qbM hM x47 x48, M_band_eq_qbM_band_of_eq_qbM hM x0 x48]
+
+  exact qbM_band_union_forty_eight_chain hx0x1 hx1x2 hx2x3 hx3x4 hx4x5 hx5x6 hx6x7 hx7x8 hx8x9 hx9x10 hx10x11 hx11x12 hx12x13 hx13x14 hx14x15 hx15x16 hx16x17 hx17x18 hx18x19 hx19x20 hx20x21 hx21x22 hx22x23 hx23x24 hx24x25 hx25x26 hx26x27 hx27x28 hx28x29 hx29x30 hx30x31 hx31x32 hx32x33 hx33x34 hx34x35 hx35x36 hx36x37 hx37x38 hx38x39 hx39x40 hx40x41 hx41x42 hx42x43 hx43x44 hx44x45 hx45x46 hx46x47 hx47x48
+
+theorem M_band_inter_band_union_half_open_left_distrib_of_eq_qbM
+    {M : ℝ → ℝ}
+    (hM : ∀ θ : ℝ, 1 ≤ θ → θ ≤ 3 / 2 → M θ = qbM θ)
+    {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ b} ∩
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ b} ∪ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < M θ ∧ M θ ≤ b}) =
+      ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ b}) ∪
+        ({θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ b} ∩ {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < M θ ∧ M θ ≤ b}) := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_union, Set.mem_setOf_eq]
+  tauto
+
+end CollatzConjecture.QBMeasure
+
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_union_forty_eight_chain
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_inter_band_union_half_open_left_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_union_band_inter_half_open_left_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_inter_band_union_half_open_right_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_union_band_inter_half_open_right_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_inter_half_open_right_union_band_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_union_half_open_right_inter_band_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_inter_half_open_right_union_strict_band_distrib
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_union_half_open_right_inter_strict_band_distrib
+
+#print axioms CollatzConjecture.QBMeasure.M_band_union_forty_eight_chain_of_eq_qbM
+
+#print axioms CollatzConjecture.QBMeasure.M_band_inter_band_union_half_open_left_distrib_of_eq_qbM

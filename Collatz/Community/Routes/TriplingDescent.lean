@@ -1,5 +1,7 @@
 import Collatz.Ledger.TriplingJointReturnClosure
 import Collatz.Reduction
+import Collatz.Ledger.Row314CircuitFrontier
+import Collatz.Ledger.Row314BuyerTransfers
 
 /-!
 # Tripling descent route
@@ -25,6 +27,24 @@ route.
 -/
 
 namespace CollatzConjecture.Routes.TriplingDescent
+
+/-- The common-rank conclusion after removing funded Floor chains and
+comparisons proved by cancellation of affine chains at the original caller. -/
+theorem collatz_of_circuit_frontier {L : ℕ} (big : 2^77<L)
+    (one : Row314CircuitFrontier.HeightOne L ReachesOne)
+    (two : Row314CircuitFrontier.HeightTwo L ReachesOne) :
+    ∀ n : ℕ, 0<n → ∃ m, collatzStep^[m] n = 1 :=
+  Row314CircuitFrontier.collatz_of_remaining big one two
+
+
+/-- The current one-rank route retains the two callbacks separately so their
+proofs can be checked at the same caller weight. -/
+theorem collatz_of_buyer_transfers {L : ℕ} (big : 2^77<L)
+    (one : Row314BuyerTransfers.HeightOne L ReachesOne)
+    (two : Row314BuyerTransfers.HeightTwo L ReachesOne) :
+    ∀ n : ℕ, 0<n → ∃ m, collatzStep^[m] n = 1 :=
+  Row314BuyerTransfers.collatz_of_callbacks big one two
+
 
 /-- A remaining base whose finite parameters lie in ordering `k` and depth band `j`. -/
 def JointBranch (k j b : ℕ) : Prop :=

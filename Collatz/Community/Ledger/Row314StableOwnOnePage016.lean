@@ -1,0 +1,314 @@
+import Collatz.Community.Ledger.Row314StableOwnOneData016
+
+namespace CollatzConjecture.Row314StableOwnOne
+open Row314JointOwnOne
+open ThreeLowPairRank (Q)
+open ThreeRow224Price (Live)
+open Row314OwnOneFullGradeTable (grade)
+open private meet from Collatz.Community.Ledger.Row314CompSixCore
+set_option maxHeartbeats 30000000
+set_option maxRecDepth 100000
+theorem ray729_560 (z : ℕ) : CoveredAt (560+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(560+729*z)=322642+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=112) (j:=77) (by decide +kernel)
+  have start : 322642+419904*z=742546+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨742546,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=tickets729_560) (unchanged (.book729_560)) (by decide +kernel) (z-1) live canPay below
+
+theorem ray729_562 (z : ℕ) : CoveredAt (562+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(562+729*z)=323794+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=57) (j:=171) (by decide +kernel)
+  have start : 323794+419904*z=743698+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨743698,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_562) safe729_562 check729_562 (z-1) live canPay below
+
+theorem ray729_572 (z : ℕ) : CoveredAt (572+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(572+729*z)=329554+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=114) (j:=76) (by decide +kernel)
+  have start : 329554+419904*z=749458+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨749458,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_572) safe729_572 check729_572 (z-1) live canPay below
+
+theorem ray729_597 (z : ℕ) : CoveredAt (597+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(597+729*z)=343954+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=36) (j:=106) (by decide +kernel)
+  have start : 343954+419904*z=763858+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨763858,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_597) safe729_597 check729_597 (z-1) live canPay below
+
+theorem ray729_598 (z : ℕ) : CoveredAt (598+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(598+729*z)=344530+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=120) (j:=66) (by decide +kernel)
+  have start : 344530+419904*z=764434+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨764434,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_598) safe729_598 check729_598 (z-1) live canPay below
+
+theorem ray729_609 (z : ℕ) : CoveredAt (609+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(609+729*z)=350866+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=125) (j:=82) (by decide +kernel)
+  have start : 350866+419904*z=770770+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨770770,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_609) safe729_609 check729_609 (z-1) live canPay below
+
+theorem ray729_619 (z : ℕ) : CoveredAt (619+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(619+729*z)=356626+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=32) (j:=32) (by decide +kernel)
+  by_cases first1 : z=1
+  · subst z
+    exact meet inv (i:=93) (j:=82) (by decide +kernel)
+  have start : 356626+419904*z=1196434+419904*(z-2) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨1196434,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_619) safe729_619 check729_619 (z-2) live canPay below
+
+theorem ray729_655 (z : ℕ) : CoveredAt (655+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(655+729*z)=377362+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=150) (j:=47) (by decide +kernel)
+  by_cases first1 : z=1
+  · subst z
+    exact meet inv (i:=82) (j:=147) (by decide +kernel)
+  have start : 377362+419904*z=1217170+419904*(z-2) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨1217170,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_655) safe729_655 check729_655 (z-2) live canPay below
+
+theorem ray729_662 (z : ℕ) : CoveredAt (662+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(662+729*z)=381394+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=42) (j:=134) (by decide +kernel)
+  have start : 381394+419904*z=801298+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨801298,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_662) safe729_662 check729_662 (z-1) live canPay below
+
+theorem ray729_677 (z : ℕ) : CoveredAt (677+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(677+729*z)=390034+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=46) (j:=127) (by decide +kernel)
+  have start : 390034+419904*z=809938+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨809938,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_677) safe729_677 check729_677 (z-1) live canPay below
+
+theorem ray729_679 (z : ℕ) : CoveredAt (679+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(679+729*z)=391186+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=65) (j:=62) (by decide +kernel)
+  have start : 391186+419904*z=811090+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨811090,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_679) safe729_679 check729_679 (z-1) live canPay below
+
+theorem ray729_684 (z : ℕ) : CoveredAt (684+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(684+729*z)=394066+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=92) (j:=108) (by decide +kernel)
+  have start : 394066+419904*z=813970+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨813970,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_684) safe729_684 check729_684 (z-1) live canPay below
+
+theorem ray729_709 (z : ℕ) : CoveredAt (709+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(709+729*z)=408466+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=71) (j:=125) (by decide +kernel)
+  have start : 408466+419904*z=828370+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨828370,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_709) safe729_709 check729_709 (z-1) live canPay below
+
+theorem ray729_716 (z : ℕ) : CoveredAt (716+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(716+729*z)=412498+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=64) (j:=129) (by decide +kernel)
+  have start : 412498+419904*z=832402+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨832402,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_716) safe729_716 check729_716 (z-1) live canPay below
+
+theorem ray729_726 (z : ℕ) : CoveredAt (726+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(726+729*z)=418258+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=70) (j:=127) (by decide +kernel)
+  have start : 418258+419904*z=838162+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨838162,419904⟩) (clock:=6) (level:=2) (period:=1)
+    (rs:=replace729_726) safe729_726 check729_726 (z-1) live canPay below
+
+theorem ray729_7 (z : ℕ) : CoveredAt (7+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(7+729*z)=4114+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=19) (j:=46) (by decide +kernel)
+  have start : 4114+419904*z=424018+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨424018,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_7) safe729_7 check729_7 (z-1) live canPay below
+
+theorem ray729_10 (z : ℕ) : CoveredAt (10+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(10+729*z)=5842+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=42) (j:=34) (by decide +kernel)
+  have start : 5842+419904*z=425746+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨425746,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_10) safe729_10 check729_10 (z-1) live canPay below
+
+theorem ray729_13 (z : ℕ) : CoveredAt (13+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(13+729*z)=7570+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=80) (j:=50) (by decide +kernel)
+  have start : 7570+419904*z=427474+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨427474,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=tickets729_13) (unchanged (.book729_13)) (by decide +kernel) (z-1) live canPay below
+
+theorem ray729_21 (z : ℕ) : CoveredAt (21+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(21+729*z)=12178+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=38) (j:=87) (by decide +kernel)
+  by_cases first1 : z=1
+  · subst z
+    exact meet inv (i:=42) (j:=42) (by decide +kernel)
+  have start : 12178+419904*z=851986+419904*(z-2) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨851986,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_21) safe729_21 check729_21 (z-2) live canPay below
+
+theorem ray729_22 (z : ℕ) : CoveredAt (22+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(22+729*z)=12754+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=49) (j:=68) (by decide +kernel)
+  have start : 12754+419904*z=432658+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨432658,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_22) safe729_22 check729_22 (z-1) live canPay below
+
+theorem ray729_30 (z : ℕ) : CoveredAt (30+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(30+729*z)=17362+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=44) (j:=63) (by decide +kernel)
+  have start : 17362+419904*z=437266+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨437266,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_30) safe729_30 check729_30 (z-1) live canPay below
+
+theorem ray729_55 (z : ℕ) : CoveredAt (55+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(55+729*z)=31762+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=82) (j:=50) (by decide +kernel)
+  have start : 31762+419904*z=451666+419904*(z-1) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨451666,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_55) safe729_55 check729_55 (z-1) live canPay below
+
+theorem ray729_56 (z : ℕ) : CoveredAt (56+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(56+729*z)=32338+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=90) (j:=117) (by decide +kernel)
+  by_cases first1 : z=1
+  · subst z
+    exact meet inv (i:=101) (j:=74) (by decide +kernel)
+  have start : 32338+419904*z=872146+419904*(z-2) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨872146,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_56) safe729_56 check729_56 (z-2) live canPay below
+
+theorem ray729_60 (z : ℕ) : CoveredAt (60+729*z) := by
+  intro P L ceiling fee included inv _ live canPay below
+  have begin : 82+576*(60+729*z)=34642+419904*z := by omega
+  rw [begin] at live canPay below ⊢
+  by_cases first0 : z=0
+  · subst z
+    exact meet inv (i:=25) (j:=25) (by decide +kernel)
+  by_cases first1 : z=1
+  · subst z
+    exact meet inv (i:=76) (j:=95) (by decide +kernel)
+  have start : 34642+419904*z=874450+419904*(z-2) := by omega
+  rw [start] at live canPay below ⊢
+  exact leaf included inv (f:=⟨874450,419904⟩) (clock:=6) (level:=3) (period:=1)
+    (rs:=replace729_60) safe729_60 check729_60 (z-2) live canPay below
+
+end CollatzConjecture.Row314StableOwnOne

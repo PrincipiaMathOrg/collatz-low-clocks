@@ -1,0 +1,273 @@
+import Collatz.Community.Ledger.QBMeasureBandStage69
+
+
+/- [lean-e] Q(B) stage 70: further band algebra for qbM inside
+[1, 3/2].  Thirty-two adjacent bands union to the wide band;
+strict bands absorbed by containing strict half-lines, bands and
+half-open bands intersected with a strict half-line give the
+half-open or strict band, and strict half-lines union the adjacent
+half-open band give the closed half-line.
+M wrappers keep M = qbM explicit, not established here.
+Collatz not proved. -/
+
+namespace CollatzConjecture.QBMeasure
+
+
+theorem qbM_band_union_thirty_two_chain {a b c d e f g h i j k l m n o p q r s t u v w x y z aa ab ac ad ae af ag : ℝ}
+    (hab : a ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hde : d ≤ e) (hef : e ≤ f) (hfg : f ≤ g) (hgh : g ≤ h) (hhi : h ≤ i) (hij : i ≤ j) (hjk : j ≤ k) (hkl : k ≤ l) (hlm : l ≤ m) (hmn : m ≤ n) (hno : n ≤ o) (hop : o ≤ p) (hpq : p ≤ q) (hqr : q ≤ r) (hrs : r ≤ s) (hst : s ≤ t) (htu : t ≤ u) (huv : u ≤ v) (hvw : v ≤ w) (hwx : w ≤ x) (hxy : x ≤ y) (hyz : y ≤ z) (hzaa : z ≤ aa) (haaab : aa ≤ ab) (habac : ab ≤ ac) (hacad : ac ≤ ad) (hadae : ad ≤ ae) (haeaf : ae ≤ af) (hafag : af ≤ ag) :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | b ≤ qbM θ ∧ qbM θ ≤ c} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | c ≤ qbM θ ∧ qbM θ ≤ d} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | d ≤ qbM θ ∧ qbM θ ≤ e} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | e ≤ qbM θ ∧ qbM θ ≤ f} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | f ≤ qbM θ ∧ qbM θ ≤ g} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | g ≤ qbM θ ∧ qbM θ ≤ h} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | h ≤ qbM θ ∧ qbM θ ≤ i} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | i ≤ qbM θ ∧ qbM θ ≤ j} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | j ≤ qbM θ ∧ qbM θ ≤ k} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | k ≤ qbM θ ∧ qbM θ ≤ l} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | l ≤ qbM θ ∧ qbM θ ≤ m} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | m ≤ qbM θ ∧ qbM θ ≤ n} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | n ≤ qbM θ ∧ qbM θ ≤ o} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | o ≤ qbM θ ∧ qbM θ ≤ p} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | p ≤ qbM θ ∧ qbM θ ≤ q} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | q ≤ qbM θ ∧ qbM θ ≤ r} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | r ≤ qbM θ ∧ qbM θ ≤ s} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | s ≤ qbM θ ∧ qbM θ ≤ t} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | t ≤ qbM θ ∧ qbM θ ≤ u} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | u ≤ qbM θ ∧ qbM θ ≤ v} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | v ≤ qbM θ ∧ qbM θ ≤ w} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | w ≤ qbM θ ∧ qbM θ ≤ x} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x ≤ qbM θ ∧ qbM θ ≤ y} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | y ≤ qbM θ ∧ qbM θ ≤ z} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | z ≤ qbM θ ∧ qbM θ ≤ aa} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | aa ≤ qbM θ ∧ qbM θ ≤ ab} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ab ≤ qbM θ ∧ qbM θ ≤ ac} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ac ≤ qbM θ ∧ qbM θ ≤ ad} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ad ≤ qbM θ ∧ qbM θ ≤ ae} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ae ≤ qbM θ ∧ qbM θ ≤ af} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | af ≤ qbM θ ∧ qbM θ ≤ ag} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ ag} := by
+
+  rw [qbM_band_union_thirty_one_chain hab hbc hcd hde hef hfg hgh hhi hij hjk hkl hlm hmn hno hop hpq hqr hrs hst htu huv hvw hwx hxy hyz hzaa haaab habac hacad hadae haeaf]
+
+  exact qbM_band_union_adjacent (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans (le_trans hab hbc) hcd) hde) hef) hfg) hgh) hhi) hij) hjk) hkl) hlm) hmn) hno) hop) hpq) hqr) hrs) hst) htu) huv) hvw) hwx) hxy) hyz) hzaa) haaab) habac) hacad) hadae) haeaf) hafag
+
+theorem qbM_strict_band_union_strict_sublevel_right_eq_strict_sublevel {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ < b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ < b} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, -, h2⟩ | ⟨hθ, h1⟩)
+    · exact ⟨hθ, h2⟩
+    · exact ⟨hθ, h1⟩
+  · rintro ⟨hθ, h1⟩
+    exact Or.inr ⟨hθ, h1⟩
+
+theorem qbM_strict_band_union_strict_superlevel_left_eq_strict_superlevel {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, h1, -⟩ | ⟨hθ, h1⟩)
+    · exact ⟨hθ, h1⟩
+    · exact ⟨hθ, h1⟩
+  · rintro ⟨hθ, h1⟩
+    exact Or.inr ⟨hθ, h1⟩
+
+theorem qbM_band_inter_strict_sublevel_right_eq_half_open_right {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ < b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_setOf_eq]
+  constructor
+  · rintro ⟨⟨hθ, h1, -⟩, -, h2⟩
+    exact ⟨hθ, h1, h2⟩
+  · rintro ⟨hθ, h1, h2⟩
+    exact ⟨⟨hθ, h1, le_of_lt h2⟩, hθ, h2⟩
+
+theorem qbM_band_inter_strict_superlevel_left_eq_half_open_left {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ ≤ b} ∩
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b} := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_setOf_eq]
+  constructor
+  · rintro ⟨⟨hθ, -, h2⟩, -, h1⟩
+    exact ⟨hθ, h1, h2⟩
+  · rintro ⟨hθ, h1, h2⟩
+    exact ⟨⟨hθ, le_of_lt h1, h2⟩, hθ, h1⟩
+
+theorem qbM_half_open_left_inter_strict_sublevel_right_eq_strict_band {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b} ∩
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ < b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b} := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_setOf_eq]
+  constructor
+  · rintro ⟨⟨hθ, h1, -⟩, -, h2⟩
+    exact ⟨hθ, h1, h2⟩
+  · rintro ⟨hθ, h1, h2⟩
+    exact ⟨⟨hθ, h1, le_of_lt h2⟩, hθ, h2⟩
+
+theorem qbM_half_open_right_inter_strict_superlevel_left_eq_strict_band {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} ∩
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b} := by
+  ext θ
+  simp only [Set.mem_inter_iff, Set.mem_setOf_eq]
+  constructor
+  · rintro ⟨⟨hθ, -, h2⟩, -, h1⟩
+    exact ⟨hθ, h1, h2⟩
+  · rintro ⟨hθ, h1, h2⟩
+    exact ⟨⟨hθ, le_of_lt h1, h2⟩, hθ, h1⟩
+
+theorem qbM_sublevel_union_strict_band_eq_sublevel {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ ≤ b} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ ≤ b} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, h1⟩ | ⟨hθ, -, h2⟩)
+    · exact ⟨hθ, h1⟩
+    · exact ⟨hθ, le_of_lt h2⟩
+  · rintro ⟨hθ, h1⟩
+    exact Or.inl ⟨hθ, h1⟩
+
+theorem qbM_superlevel_union_strict_band_eq_superlevel {a b : ℝ} :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ < b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, h1⟩ | ⟨hθ, h1, -⟩)
+    · exact ⟨hθ, h1⟩
+    · exact ⟨hθ, le_of_lt h1⟩
+  · rintro ⟨hθ, h1⟩
+    exact Or.inl ⟨hθ, h1⟩
+
+theorem qbM_strict_sublevel_union_half_open_left_eq_sublevel {a b : ℝ} (h : a < b):
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ < b} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ ∧ qbM θ ≤ b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | qbM θ ≤ b} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, h1⟩ | ⟨hθ, -, h2⟩)
+    · exact ⟨hθ, le_of_lt h1⟩
+    · exact ⟨hθ, h2⟩
+  · rintro ⟨hθ, h1⟩
+    by_cases hlt : qbM θ < b
+    · exact Or.inl ⟨hθ, hlt⟩
+    · exact Or.inr ⟨hθ, lt_of_lt_of_le h (le_of_not_gt hlt), h1⟩
+
+theorem qbM_strict_superlevel_union_half_open_right_eq_superlevel {a b : ℝ} (h : a < b):
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < qbM θ} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ ∧ qbM θ < b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ qbM θ} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, h1⟩ | ⟨hθ, h1, -⟩)
+    · exact ⟨hθ, le_of_lt h1⟩
+    · exact ⟨hθ, h1⟩
+  · rintro ⟨hθ, h1⟩
+    by_cases hlt : a < qbM θ
+    · exact Or.inl ⟨hθ, hlt⟩
+    · exact Or.inr ⟨hθ, h1, lt_of_le_of_lt (le_of_not_gt hlt) h⟩
+
+theorem M_band_union_thirty_two_chain_of_eq_qbM {M : ℝ → ℝ}
+    (hM : ∀ θ : ℝ, 1 ≤ θ → θ ≤ 3 / 2 → M θ = qbM θ)
+    {a b c d e f g h i j k l m n o p q r s t u v w x y z aa ab ac ad ae af ag : ℝ}
+    (hab : a ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hde : d ≤ e) (hef : e ≤ f) (hfg : f ≤ g) (hgh : g ≤ h) (hhi : h ≤ i) (hij : i ≤ j) (hjk : j ≤ k) (hkl : k ≤ l) (hlm : l ≤ m) (hmn : m ≤ n) (hno : n ≤ o) (hop : o ≤ p) (hpq : p ≤ q) (hqr : q ≤ r) (hrs : r ≤ s) (hst : s ≤ t) (htu : t ≤ u) (huv : u ≤ v) (hvw : v ≤ w) (hwx : w ≤ x) (hxy : x ≤ y) (hyz : y ≤ z) (hzaa : z ≤ aa) (haaab : aa ≤ ab) (habac : ab ≤ ac) (hacad : ac ≤ ad) (hadae : ad ≤ ae) (haeaf : ae ≤ af) (hafag : af ≤ ag) :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ b} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | b ≤ M θ ∧ M θ ≤ c} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | c ≤ M θ ∧ M θ ≤ d} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | d ≤ M θ ∧ M θ ≤ e} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | e ≤ M θ ∧ M θ ≤ f} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | f ≤ M θ ∧ M θ ≤ g} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | g ≤ M θ ∧ M θ ≤ h} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | h ≤ M θ ∧ M θ ≤ i} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | i ≤ M θ ∧ M θ ≤ j} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | j ≤ M θ ∧ M θ ≤ k} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | k ≤ M θ ∧ M θ ≤ l} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | l ≤ M θ ∧ M θ ≤ m} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | m ≤ M θ ∧ M θ ≤ n} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | n ≤ M θ ∧ M θ ≤ o} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | o ≤ M θ ∧ M θ ≤ p} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | p ≤ M θ ∧ M θ ≤ q} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | q ≤ M θ ∧ M θ ≤ r} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | r ≤ M θ ∧ M θ ≤ s} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | s ≤ M θ ∧ M θ ≤ t} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | t ≤ M θ ∧ M θ ≤ u} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | u ≤ M θ ∧ M θ ≤ v} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | v ≤ M θ ∧ M θ ≤ w} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | w ≤ M θ ∧ M θ ≤ x} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | x ≤ M θ ∧ M θ ≤ y} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | y ≤ M θ ∧ M θ ≤ z} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | z ≤ M θ ∧ M θ ≤ aa} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | aa ≤ M θ ∧ M θ ≤ ab} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ab ≤ M θ ∧ M θ ≤ ac} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ac ≤ M θ ∧ M θ ≤ ad} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ad ≤ M θ ∧ M θ ≤ ae} ∪
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | ae ≤ M θ ∧ M θ ≤ af} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | af ≤ M θ ∧ M θ ≤ ag} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a ≤ M θ ∧ M θ ≤ ag} := by
+
+  rw [M_band_eq_qbM_band_of_eq_qbM hM a b, M_band_eq_qbM_band_of_eq_qbM hM b c, M_band_eq_qbM_band_of_eq_qbM hM c d, M_band_eq_qbM_band_of_eq_qbM hM d e, M_band_eq_qbM_band_of_eq_qbM hM e f, M_band_eq_qbM_band_of_eq_qbM hM f g, M_band_eq_qbM_band_of_eq_qbM hM g h, M_band_eq_qbM_band_of_eq_qbM hM h i, M_band_eq_qbM_band_of_eq_qbM hM i j, M_band_eq_qbM_band_of_eq_qbM hM j k, M_band_eq_qbM_band_of_eq_qbM hM k l, M_band_eq_qbM_band_of_eq_qbM hM l m, M_band_eq_qbM_band_of_eq_qbM hM m n, M_band_eq_qbM_band_of_eq_qbM hM n o, M_band_eq_qbM_band_of_eq_qbM hM o p, M_band_eq_qbM_band_of_eq_qbM hM p q, M_band_eq_qbM_band_of_eq_qbM hM q r, M_band_eq_qbM_band_of_eq_qbM hM r s, M_band_eq_qbM_band_of_eq_qbM hM s t, M_band_eq_qbM_band_of_eq_qbM hM t u, M_band_eq_qbM_band_of_eq_qbM hM u v, M_band_eq_qbM_band_of_eq_qbM hM v w, M_band_eq_qbM_band_of_eq_qbM hM w x, M_band_eq_qbM_band_of_eq_qbM hM x y, M_band_eq_qbM_band_of_eq_qbM hM y z, M_band_eq_qbM_band_of_eq_qbM hM z aa, M_band_eq_qbM_band_of_eq_qbM hM aa ab, M_band_eq_qbM_band_of_eq_qbM hM ab ac, M_band_eq_qbM_band_of_eq_qbM hM ac ad, M_band_eq_qbM_band_of_eq_qbM hM ad ae, M_band_eq_qbM_band_of_eq_qbM hM ae af, M_band_eq_qbM_band_of_eq_qbM hM af ag, M_band_eq_qbM_band_of_eq_qbM hM a ag]
+
+  exact qbM_band_union_thirty_two_chain hab hbc hcd hde hef hfg hgh hhi hij hjk hkl hlm hmn hno hop hpq hqr hrs hst htu huv hvw hwx hxy hyz hzaa haaab habac hacad hadae haeaf hafag
+
+theorem M_strict_sublevel_union_half_open_left_eq_sublevel_of_eq_qbM
+    {M : ℝ → ℝ}
+    (hM : ∀ θ : ℝ, 1 ≤ θ → θ ≤ 3 / 2 → M θ = qbM θ)
+    {a b : ℝ} (h : a < b) :
+    {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | M θ < b} ∪
+        {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | a < M θ ∧ M θ ≤ b} =
+      {θ ∈ Set.Icc (1 : ℝ) (3 / 2) | M θ ≤ b} := by
+  ext θ
+  simp only [Set.mem_union, Set.mem_setOf_eq]
+  constructor
+  · rintro (⟨hθ, h1⟩ | ⟨hθ, -, h2⟩)
+    · exact ⟨hθ, le_of_lt h1⟩
+    · exact ⟨hθ, h2⟩
+  · rintro ⟨hθ, h1⟩
+    by_cases hlt : M θ < b
+    · exact Or.inl ⟨hθ, hlt⟩
+    · exact Or.inr ⟨hθ, lt_of_lt_of_le h (le_of_not_gt hlt), h1⟩
+
+end CollatzConjecture.QBMeasure
+
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_union_thirty_two_chain
+
+#print axioms CollatzConjecture.QBMeasure.qbM_strict_band_union_strict_sublevel_right_eq_strict_sublevel
+
+#print axioms CollatzConjecture.QBMeasure.qbM_strict_band_union_strict_superlevel_left_eq_strict_superlevel
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_inter_strict_sublevel_right_eq_half_open_right
+
+#print axioms CollatzConjecture.QBMeasure.qbM_band_inter_strict_superlevel_left_eq_half_open_left
+
+#print axioms CollatzConjecture.QBMeasure.qbM_half_open_left_inter_strict_sublevel_right_eq_strict_band
+
+#print axioms CollatzConjecture.QBMeasure.qbM_half_open_right_inter_strict_superlevel_left_eq_strict_band
+
+#print axioms CollatzConjecture.QBMeasure.qbM_sublevel_union_strict_band_eq_sublevel
+
+#print axioms CollatzConjecture.QBMeasure.qbM_superlevel_union_strict_band_eq_superlevel
+
+#print axioms CollatzConjecture.QBMeasure.qbM_strict_sublevel_union_half_open_left_eq_sublevel
+
+#print axioms CollatzConjecture.QBMeasure.qbM_strict_superlevel_union_half_open_right_eq_superlevel
+
+#print axioms CollatzConjecture.QBMeasure.M_band_union_thirty_two_chain_of_eq_qbM
+
+#print axioms CollatzConjecture.QBMeasure.M_strict_sublevel_union_half_open_left_eq_sublevel_of_eq_qbM

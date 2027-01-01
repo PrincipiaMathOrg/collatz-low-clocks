@@ -1,0 +1,11 @@
+import Collatz.Community.Ledger.Row314RunOneSourceIssuerBlock1A
+import Collatz.Community.Ledger.Row314RunOneSourceIssuerBlock1B
+import Collatz.Community.Ledger.Row314RunOneSourceIssuerBlock1C
+
+namespace CollatzConjecture.Row314RunOneSourceIssuerBlock1
+open Row314RunOneSourceIssuerTest
+
+theorem complete : Good 1632 1632 :=
+  (join Row314RunOneSourceIssuerBlock1A.complete (join Row314RunOneSourceIssuerBlock1B.complete Row314RunOneSourceIssuerBlock1C.complete))
+
+end CollatzConjecture.Row314RunOneSourceIssuerBlock1

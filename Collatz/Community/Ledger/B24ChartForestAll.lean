@@ -1,0 +1,23 @@
+import Collatz.Community.Ledger.B24ChartForest0
+import Collatz.Community.Ledger.B24ChartForest1
+import Collatz.Community.Ledger.B24ChartForest2
+import Collatz.Community.Ledger.B24ChartForest3
+import Collatz.Community.Ledger.B24ChartForest4
+import Collatz.Community.Ledger.B24ChartForest5
+import Collatz.Community.Ledger.B24ChartForest6
+import Collatz.Community.Ledger.B24ChartForest7
+import Collatz.Community.Ledger.B24ChartForest8
+import Collatz.Community.Ledger.B24ChartForest9
+
+/-! B24 cover: the 61 forest chunks joined into one `Result` on the whole ray. -/
+namespace CollatzConjecture.B24ChartForest
+open NativeUpperPathAPI (Tree Wallet Form value upper verify)
+open B24ChartForms (buyer pool)
+open Row314BinaryJoin (Result)
+set_option maxRecDepth 80000
+set_option maxHeartbeats 50000000
+theorem all {P H : ℕ→Prop} (inv : ∀ n,P n↔P (shortcutStep n)) (fund : ∀ x,H x→Wallet pool P x) :
+    Result H (fun z=>P (value buyer z)) (fun z=>P (value (upper buyer) z)) 0 1 :=
+  (Row314BinaryJoin.fork (r:=0) (p:=1) (Row314BinaryJoin.fork (r:=0) (p:=2) (Row314BinaryJoin.fork (r:=0) (p:=4) (Row314BinaryJoin.fork (r:=0) (p:=8) (Row314BinaryJoin.fork (r:=0) (p:=16) (Row314BinaryJoin.fork (r:=0) (p:=32) (proof0d6 inv fund) (proof32d6 inv fund)) (Row314BinaryJoin.fork (r:=16) (p:=32) (proof16d6 inv fund) (proof48d6 inv fund))) (Row314BinaryJoin.fork (r:=8) (p:=16) (Row314BinaryJoin.fork (r:=8) (p:=32) (proof8d6 inv fund) (proof40d6 inv fund)) (Row314BinaryJoin.fork (r:=24) (p:=32) (proof24d6 inv fund) (proof56d6 inv fund)))) (Row314BinaryJoin.fork (r:=4) (p:=8) (Row314BinaryJoin.fork (r:=4) (p:=16) (Row314BinaryJoin.fork (r:=4) (p:=32) (proof4d6 inv fund) (proof36d6 inv fund)) (Row314BinaryJoin.fork (r:=20) (p:=32) (proof20d6 inv fund) (proof52d6 inv fund))) (Row314BinaryJoin.fork (r:=12) (p:=16) (Row314BinaryJoin.fork (r:=12) (p:=32) (proof12d6 inv fund) (proof44d6 inv fund)) (Row314BinaryJoin.fork (r:=28) (p:=32) (proof28d6 inv fund) (proof60d6 inv fund))))) (Row314BinaryJoin.fork (r:=2) (p:=4) (Row314BinaryJoin.fork (r:=2) (p:=8) (Row314BinaryJoin.fork (r:=2) (p:=16) (Row314BinaryJoin.fork (r:=2) (p:=32) (proof2d6 inv fund) (proof34d6 inv fund)) (Row314BinaryJoin.fork (r:=18) (p:=32) (proof18d6 inv fund) (proof50d6 inv fund))) (Row314BinaryJoin.fork (r:=10) (p:=16) (Row314BinaryJoin.fork (r:=10) (p:=32) (proof10d6 inv fund) (proof42d6 inv fund)) (Row314BinaryJoin.fork (r:=26) (p:=32) (proof26d6 inv fund) (proof58d6 inv fund)))) (Row314BinaryJoin.fork (r:=6) (p:=8) (Row314BinaryJoin.fork (r:=6) (p:=16) (Row314BinaryJoin.fork (r:=6) (p:=32) (proof6d6 inv fund) (proof38d6 inv fund)) (Row314BinaryJoin.fork (r:=22) (p:=32) (proof22d6 inv fund) (proof54d6 inv fund))) (Row314BinaryJoin.fork (r:=14) (p:=16) (Row314BinaryJoin.fork (r:=14) (p:=32) (proof14d6 inv fund) (proof46d6 inv fund)) (proof30d5 inv fund))))) (Row314BinaryJoin.fork (r:=1) (p:=2) (Row314BinaryJoin.fork (r:=1) (p:=4) (Row314BinaryJoin.fork (r:=1) (p:=8) (Row314BinaryJoin.fork (r:=1) (p:=16) (Row314BinaryJoin.fork (r:=1) (p:=32) (proof1d6 inv fund) (proof33d6 inv fund)) (Row314BinaryJoin.fork (r:=17) (p:=32) (proof17d6 inv fund) (proof49d6 inv fund))) (Row314BinaryJoin.fork (r:=9) (p:=16) (Row314BinaryJoin.fork (r:=9) (p:=32) (proof9d6 inv fund) (proof41d6 inv fund)) (Row314BinaryJoin.fork (r:=25) (p:=32) (proof25d6 inv fund) (proof57d6 inv fund)))) (Row314BinaryJoin.fork (r:=5) (p:=8) (Row314BinaryJoin.fork (r:=5) (p:=16) (Row314BinaryJoin.fork (r:=5) (p:=32) (proof5d6 inv fund) (proof37d6 inv fund)) (Row314BinaryJoin.fork (r:=21) (p:=32) (proof21d6 inv fund) (proof53d6 inv fund))) (Row314BinaryJoin.fork (r:=13) (p:=16) (Row314BinaryJoin.fork (r:=13) (p:=32) (proof13d6 inv fund) (proof45d6 inv fund)) (Row314BinaryJoin.fork (r:=29) (p:=32) (proof29d6 inv fund) (proof61d6 inv fund))))) (Row314BinaryJoin.fork (r:=3) (p:=4) (Row314BinaryJoin.fork (r:=3) (p:=8) (Row314BinaryJoin.fork (r:=3) (p:=16) (Row314BinaryJoin.fork (r:=3) (p:=32) (proof3d6 inv fund) (proof35d6 inv fund)) (Row314BinaryJoin.fork (r:=19) (p:=32) (proof19d6 inv fund) (proof51d6 inv fund))) (Row314BinaryJoin.fork (r:=11) (p:=16) (proof11d5 inv fund) (proof27d5 inv fund))) (Row314BinaryJoin.fork (r:=7) (p:=8) (Row314BinaryJoin.fork (r:=7) (p:=16) (Row314BinaryJoin.fork (r:=7) (p:=32) (proof7d6 inv fund) (proof39d6 inv fund)) (Row314BinaryJoin.fork (r:=23) (p:=32) (proof23d6 inv fund) (proof55d6 inv fund))) (Row314BinaryJoin.fork (r:=15) (p:=16) (Row314BinaryJoin.fork (r:=15) (p:=32) (proof15d6 inv fund) (proof47d6 inv fund)) (Row314BinaryJoin.fork (r:=31) (p:=32) (proof31d6 inv fund) (proof63d6 inv fund)))))))
+#print axioms all
+end CollatzConjecture.B24ChartForest
